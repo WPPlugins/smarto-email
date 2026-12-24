@@ -1,0 +1,6872 @@
+# Copyright (C) 2026 WP Smarto
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smarto Email 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smarto-email\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-16T07:55:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smarto-email\n"
+
+#. Plugin Name of the plugin
+#: smarto-email.php
+msgid "Smarto Email – Email Builder, WooCommerce Email Customizer & Newsletter"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:65
+#: includes/Admin/Menu.php:112
+#: includes/Admin/Menu.php:113
+msgid "Smarto Email"
+msgstr ""
+
+#. Description of the plugin
+#: smarto-email.php
+msgid "Design your site's emails in a visual builder: drag and drop blocks, one-click looks, ready templates, live preview and test sends."
+msgstr ""
+
+#. Author of the plugin
+#: smarto-email.php
+msgid "WP Smarto"
+msgstr ""
+
+#. Author URI of the plugin
+#: smarto-email.php
+msgid "https://wpsmarto.com/"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:66
+msgid "Design emails and templates with Smarto Email."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:77
+msgid "Email id from list-emails."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:81
+msgid "The design: { settings, rows }, as design-guide explains."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:85
+msgid "Subject line. Merge tags work."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:89
+msgid "Name of the email, only the site owner sees it."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:104
+msgid "Design guide"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:105
+msgid "How to write an email design for this site: the document format, every block with its attributes, looks, the brand kit and the merge tags. Read it before creating or changing a design."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:112
+msgid "List emails"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:113
+msgid "Emails designed in Smarto Email, newest edit first, with a search."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:126
+msgid "Get an email"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:127
+msgid "One email with its subject and its whole design."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:135
+msgid "Create an email"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:136
+msgid "Saves a new email from a design, or from a template slug of list-templates, and gives the link to open it in the builder. Answers with the problems found in the design."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:143
+msgid "Start from this template slug instead of a design."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:151
+msgid "Change an email"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:152
+msgid "Saves a new name, subject or whole design for an email. The version before stays in its history and can be restored in the builder. Answers with the problems found in the design."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:165
+msgid "Check a design"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:166
+msgid "Checks a design or a saved email without saving: problems, unknown merge tags, the size against the limit of some inboxes, and the plain text version. Set html to also get the HTML."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:178
+msgid "List templates"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:179
+msgid "The templates on this site: the ones made here first, then the starters, optionally one category."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:188
+msgid "Get a template"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:189
+msgid "One template with its subject and its whole design, as a starting point."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:197
+msgid "Save as a template"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:198
+msgid "Keeps a copy of an email as a template of this site, so new emails can start from it."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:210
+#: src/features/campaigns/CampaignsScreen.js:159
+#: src/features/campaigns/CampaignsScreen.js:550
+#: src/features/site-emails/SiteEmailsScreen.js:86
+#: src/features/site-emails/SiteEmailsScreen.js:241
+msgid "Send a test"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:211
+msgid "Sends one test of an email to one address, by default the address of the person using the AI app. The subject starts with [Test]."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:329
+#: includes/Abilities/Abilities.php:434
+msgid "That template was not found. Use a slug from list-templates."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:372
+msgid "Send a title, a subject or a document to change."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:396
+msgid "Send a document or the id of an email."
+msgstr ""
+
+#: includes/Abilities/Abilities.php:473
+#: includes/Core/Settings.php:101
+#: includes/Emails/Rest_Routes.php:215
+#: includes/Newsletter/Campaigns_Routes.php:182
+#: includes/Newsletter/Form.php:180
+#: includes/Newsletter/Subscribers_Routes.php:367
+#: includes/Newsletter/Subscription.php:39
+#: includes/SiteEmails/Rest_Routes.php:160
+msgid "Enter a valid email address."
+msgstr ""
+
+#. translators: %s: subject line of the email.
+#: includes/Abilities/Abilities.php:477
+#: includes/Emails/Rest_Routes.php:224
+#: includes/Newsletter/Dispatcher.php:183
+#: includes/SiteEmails/Rest_Routes.php:169
+#, php-format
+msgid "[Test] %s"
+msgstr ""
+
+#: includes/Abilities/Abilities.php:517
+msgid "The email has no subject yet."
+msgstr ""
+
+#: includes/Abilities/Check.php:40
+msgid "The design must be an object with settings and rows."
+msgstr ""
+
+#: includes/Abilities/Check.php:47
+msgid "Rows without columns were left out."
+msgstr ""
+
+#. translators: 1: setting name, 2: value that was saved.
+#: includes/Abilities/Check.php:53
+#, php-format
+msgid "settings.%1$s was changed to \"%2$s\" (allowed values are in design-guide)."
+msgstr ""
+
+#: includes/Abilities/Check.php:57
+msgid "The design has no rows yet."
+msgstr ""
+
+#. translators: %s: place of the block in the design.
+#: includes/Abilities/Check.php:86
+#, php-format
+msgid "%s has no type and was left out."
+msgstr ""
+
+#. translators: 1: place of the block, 2: block type.
+#: includes/Abilities/Check.php:92
+#, php-format
+msgid "%1$s: there is no block \"%2$s\" on this site, so it is never sent. Use a type from design-guide."
+msgstr ""
+
+#. translators: 1: place of the block, 2: attribute name, 3: block type.
+#: includes/Abilities/Check.php:102
+#, php-format
+msgid "%1$s: \"%2$s\" is not an attribute of %3$s and was left out."
+msgstr ""
+
+#. translators: 1: place of the block, 2: attribute name, 3: value that was saved.
+#: includes/Abilities/Check.php:107
+#, php-format
+msgid "%1$s: \"%2$s\" was changed to \"%3$s\" (allowed values are in design-guide)."
+msgstr ""
+
+#. translators: %s: name of a missing value.
+#: includes/Abilities/Rest_Abilities.php:88
+#, php-format
+msgid "\"%s\" is missing."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:127
+msgid "Copy an email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:127
+msgid "Makes a copy of an email."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:128
+msgid "Delete an email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:128
+msgid "Deletes an email for good. Campaigns and automations that use it stop working."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:129
+msgid "List versions"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:129
+msgid "Earlier versions of an email: id, date, author."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:130
+msgid "Get a version"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:130
+msgid "One earlier version of an email with its design. To restore it, save its document with update-email."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:133
+msgid "Rename a template"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:133
+msgid "Changes the name or description of a template made on this site (its id is the number in its slug)."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:134
+msgid "Delete a template"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:134
+msgid "Deletes a template made on this site. Emails made from it stay."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:137
+msgid "List site emails"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:137
+msgid "The emails WordPress and WooCommerce send, each with whether your design is on and the id of its design email."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:138
+msgid "Design a site email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:138
+msgid "Makes the design of one site email editable and answers with its email id. Change it with update-email, then switch it on with switch-site-email."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:139
+msgid "Preview a site email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:139
+msgid "The site email as it would go out with sample data."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:140
+msgid "Test a site email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:140
+msgid "Sends one test of a site email to one address."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:141
+msgid "Switch a site email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:141
+msgid "Turns your design of a site email on or off. While on, the site sends that email in your design."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:142
+msgid "Reset a site email"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:142
+msgid "Throws away your design of a site email; it goes back to the starting design."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:145
+msgid "Get the brand kit"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:145
+msgid "Company name, address, logo, colors, font and social profiles."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:146
+msgid "Change the brand kit"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:146
+msgid "Saves the given keys of the brand kit: company_name, address, logo_url, logo_alt, logo_width, font, colors, social."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:147
+msgid "Apply the brand"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:147
+msgid "Puts the brand colors, font and logo on existing emails: scope \"brand\" (emails using the Your brand look) or \"all\". Each changed email keeps a version from before."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:150
+msgid "List the email log"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:150
+msgid "Emails the site sent, newest first: status (sent or failed), search in subject and recipient, page."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:151
+msgid "Get a log entry"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:151
+msgid "One sent email with its headers and content when the content was kept."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:152
+msgid "Send a logged email again"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:152
+msgid "Sends a logged email again to the same recipients."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:153
+msgid "Delete a log entry"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:153
+msgid "Deletes one entry of the log."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:154
+msgid "Clear the email log"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:154
+msgid "Deletes every entry of the log."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:157
+msgid "List untracked people"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:157
+msgid "Addresses whose opens and clicks are never counted."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:158
+msgid "Stop tracking an address"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:158
+msgid "Opens and clicks of this address are never counted."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:159
+msgid "Track an address again"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:159
+msgid "Takes an address off the untracked list."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:169
+msgid "Values of your own fields by key, see list-fields."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:172
+msgid "List subscribers"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:172
+msgid "People with their status, lists and fields: filter by status (subscribed, pending, unsubscribed), list id, segment id or a search."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:173
+#: src/features/subscribers/SubscribersScreen.js:50
+msgid "Add a subscriber"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:173
+msgid "Adds a person as subscribed, without a confirmation email. Only add people who agreed to get emails."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:174
+msgid "Change a subscriber"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:174
+msgid "Changes the address, name, lists, fields or status (subscribed, unsubscribed) of a person."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:175
+msgid "Delete a subscriber"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:175
+msgid "Deletes a person and their list memberships for good."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:176
+#: src/features/subscribers/SubscribersScreen.js:156
+msgid "Import subscribers"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:176
+msgid "Adds up to 500 people at once: rows of { email, first_name, last_name, fields }, put on the given lists. Only import people who agreed to get emails."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:177
+msgid "List subscriber fields"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:177
+msgid "Your own subscriber fields: key, label, type (text, number, date)."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:178
+msgid "Save subscriber fields"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:178
+msgid "Saves the whole list of your own fields as items of { key, label, type }. A field left out is deleted with its values."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:181
+msgid "List the lists"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:181
+msgid "Subscriber lists with how many people are on each."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:182
+msgid "Create a list"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:182
+msgid "Adds a subscriber list."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:183
+msgid "Change a list"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:183
+msgid "Renames a list or changes its description."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:184
+msgid "Delete a list"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:184
+msgid "Deletes a list. The people stay subscribers."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:190
+msgid "Rules of { field, op, value }. Fields: list (in, not_in, list id), signed_up (within, not_within days; after, before YYYY-MM-DD), source (is, is_not), email (contains, not_contains), name (has, missing), campaign (sent, not_sent, campaign id), cf_<field key> for your own fields. More fields when an add-on adds them."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:196
+msgid "List segments"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:196
+msgid "Saved segments with their rules and how many subscribed people fit."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:197
+msgid "Count a segment"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:197
+msgid "How many subscribed people fit some rules, without saving."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:198
+msgid "Create a segment"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:198
+msgid "Saves a segment: a name, match all or any, and rules."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:199
+msgid "Change a segment"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:199
+msgid "Changes the name, match or rules of a segment."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:200
+msgid "Delete a segment"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:200
+msgid "Deletes a segment. Campaigns waiting for it must get another one first."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:210
+msgid "List campaigns"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:210
+msgid "Campaigns with status, audience and numbers (sent, opened, clicked)."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:211
+msgid "Get a campaign report"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:211
+msgid "One campaign with its numbers and failed addresses."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:212
+msgid "Create a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:212
+msgid "Saves a campaign as a draft: name, subject, email_id (the design), lists (empty means every subscribed person) and an optional segment_id. Nothing is sent."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:213
+msgid "Change a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:213
+msgid "Changes a draft campaign."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:214
+msgid "Test a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:214
+msgid "Sends one test of a campaign to one address."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:215
+msgid "Send or schedule a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:215
+msgid "Sends a draft campaign to its audience now, or at \"at\" (YYYY-MM-DDTHH:MM in the time of the site). Emails that left cannot be taken back."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:216
+msgid "Pause a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:216
+msgid "Pauses a sending campaign, or cancels the schedule of a scheduled one."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:217
+msgid "Go on with a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:217
+msgid "Goes on sending a paused campaign, or tries the failed emails of a sent one again."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:218
+msgid "Copy a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:218
+msgid "Makes a draft copy of a campaign."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:219
+msgid "Delete a campaign"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:219
+msgid "Deletes a campaign that is not sending, with its report."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:222
+msgid "Get the settings"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:222
+msgid "The settings of Smarto Email: sender, log, tracking, double opt-in, campaign speed, pages and user sync."
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:223
+msgid "Change the settings"
+msgstr ""
+
+#: includes/Abilities/Rest_Abilities.php:223
+msgid "Saves the given keys of get-settings. Turning on tracking or switching off double opt-in changes what subscribers get; ask the person first."
+msgstr ""
+
+#: includes/Admin/Menu.php:122
+#: includes/Emails/Post_Type.php:39
+#: src/features/emails/EmailsScreen.js:98
+msgid "Emails"
+msgstr ""
+
+#: includes/Admin/Menu.php:123
+#: src/features/site-emails/SiteEmailsScreen.js:179
+msgid "Site emails"
+msgstr ""
+
+#: includes/Admin/Menu.php:124
+#: src/features/templates/TemplatesScreen.js:154
+msgid "Templates"
+msgstr ""
+
+#: includes/Admin/Menu.php:125
+#: src/features/campaigns/CampaignsScreen.js:473
+msgid "Campaigns"
+msgstr ""
+
+#: includes/Admin/Menu.php:126
+#: src/features/subscribers/SubscribersScreen.js:669
+#: src/features/subscribers/SubscribersScreen.js:704
+msgid "Subscribers"
+msgstr ""
+
+#: includes/Admin/Menu.php:127
+#: includes/MergeTags/Groups/Brand.php:28
+#: src/features/brand/BrandScreen.js:177
+msgid "Brand"
+msgstr ""
+
+#: includes/Admin/Menu.php:128
+#: src/features/log/LogScreen.js:284
+#: src/features/settings/SettingsScreen.js:130
+msgid "Email log"
+msgstr ""
+
+#: includes/Admin/Menu.php:129
+#: src/builder/Inspector.js:236
+#: src/features/settings/SettingsScreen.js:93
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:145
+msgid "The Smarto Email admin app is missing its build folder. Reinstall the plugin."
+msgstr ""
+
+#: includes/Admin/Pro_Preview.php:84
+#: src/features/pro/AutomationsPreview.js:84
+msgid "Automations"
+msgstr ""
+
+#: includes/Blocks/countdown/Block.php:50
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Blocks/countdown/Block.php:51
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Blocks/countdown/Block.php:52
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Blocks/countdown/Block.php:111
+#: src/blocks/countdown/index.js:37
+#: src/features/subscribers/Segments.js:43
+msgid "days"
+msgstr ""
+
+#: includes/Blocks/countdown/Block.php:111
+#: src/blocks/countdown/index.js:37
+msgid "hours"
+msgstr ""
+
+#: includes/Blocks/countdown/Block.php:111
+#: src/blocks/countdown/index.js:37
+msgid "minutes"
+msgstr ""
+
+#: includes/Blocks/countdown/Block.php:111
+#: src/blocks/countdown/index.js:37
+msgid "seconds"
+msgstr ""
+
+#: includes/Blocks/social/Block.php:48
+#: src/blocks/social/index.js:29
+msgid "Website"
+msgstr ""
+
+#: includes/Blocks/social/Block.php:49
+#: includes/Emails/Post_Type.php:40
+#: src/blocks/social/index.js:30
+#: src/builder/Inspector.js:207
+#: src/features/log/LogScreen.js:66
+#: src/features/log/LogScreen.js:100
+msgid "Email"
+msgstr ""
+
+#: includes/Blocks/video/Block.php:40
+msgid "Play the video"
+msgstr ""
+
+#: includes/Blocks/video/Block.php:68
+msgid "Watch the video"
+msgstr ""
+
+#: includes/Brand/Kit.php:182
+msgid "Your brand"
+msgstr ""
+
+#: includes/Core/Settings.php:119
+msgid "This email does not exist anymore."
+msgstr ""
+
+#: includes/Core/Settings.php:130
+msgid "This list does not exist anymore."
+msgstr ""
+
+#: includes/Emails/Repository.php:114
+#: includes/Emails/Repository.php:158
+#: src/builder/Toolbar.js:76
+#: src/features/templates/TemplatesScreen.js:136
+msgid "Untitled email"
+msgstr ""
+
+#. translators: %s: name of the email that was copied.
+#. translators: %s: name of the campaign that is copied.
+#: includes/Emails/Repository.php:238
+#: includes/Newsletter/Campaigns_Routes.php:214
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/Emails/Repository.php:254
+msgid "The email could not be deleted."
+msgstr ""
+
+#: includes/Emails/Repository.php:303
+msgid "That email no longer exists."
+msgstr ""
+
+#: includes/Emails/Rest_Routes.php:84
+#: includes/Templates/Own.php:208
+msgid "That template was not found."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:58
+msgid "WooCommerce: emails to customers"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:59
+msgid "WooCommerce: emails to the store team"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:96
+#: includes/SiteEmails/Types.php:132
+msgid "Reset password link"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:97
+#: includes/SiteEmails/Types.php:122
+msgid "Set password link"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:102
+msgid "Switched off in WooCommerce, so it is not sent at all. Switch it on under WooCommerce, Settings, Emails."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:109
+msgid "The customer"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:109
+msgid "The addresses set in WooCommerce"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Adapter.php:168
+msgid "WooCommerce order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/blocks/email-content/Block.php:76
+#: src/integrations/woocommerce/email-content.js:9
+msgid "The content WooCommerce wrote for this email shows here."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/blocks/order-addresses/Block.php:37
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:36
+#: src/integrations/woocommerce/order-addresses.js:10
+#: src/integrations/woocommerce/order-addresses.js:33
+msgid "Billing address"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/blocks/order-addresses/Block.php:40
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:37
+#: src/integrations/woocommerce/order-addresses.js:13
+#: src/integrations/woocommerce/order-addresses.js:35
+msgid "Shipping address"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/blocks/order-extras/Block.php:53
+msgid "Downloads"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/blocks/order-extras/Block.php:83
+#: src/integrations/woocommerce/order-extras.js:15
+msgid "Pay instructions of the payment method show here, such as bank details for a bank transfer."
+msgstr ""
+
+#. translators: %s: product SKU
+#: includes/integrations/plugins/woocommerce/blocks/order-items/Block.php:49
+#: includes/integrations/plugins/woocommerce/blocks/order-items/Block.php:94
+#: src/integrations/woocommerce/order-items.js:23
+#, php-format,js-format
+msgid "SKU: %s"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:26
+msgid "Order number"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:27
+msgid "Order date"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:28
+msgid "Order total"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:29
+msgid "Order status"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:30
+#: includes/integrations/plugins/woocommerce/Order_View.php:241
+msgid "Payment method"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:31
+msgid "Shipping method"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:32
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:78
+msgid "Customer first name"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:33
+msgid "Customer last name"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:34
+msgid "Customer full name"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:35
+msgid "Customer email"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:38
+msgid "Note the customer left at checkout"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:39
+msgid "Order page link"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:40
+msgid "Payment page link"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:41
+msgid "Order link for the store team"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:52
+msgid "Note added to the order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:53
+msgid "Refunded amount"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:64
+msgid "Heading set in WooCommerce"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:65
+msgid "Subject set in WooCommerce"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:66
+msgid "Additional content set in WooCommerce"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:77
+#: includes/SiteEmails/Types.php:72
+#: includes/SiteEmails/Types.php:75
+msgid "Username"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:79
+msgid "My account page link"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:187
+msgid "Processing"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:188
+#: includes/integrations/plugins/woocommerce/Order_View.php:242
+msgid "Card"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:189
+msgid "Standard delivery"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:196
+msgid "Please leave the parcel with the neighbor if I am out."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:200
+msgid "Your parcel left our warehouse today and should arrive within three days."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:202
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:127
+msgid "Thanks for your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:203
+msgid "Your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_Tags.php:204
+msgid "Thanks for shopping with us."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:206
+msgid "Canvas weekend bag"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:213
+#: src/blocks/divider/index.js:14
+#: src/blocks/footer/index.js:36
+#: src/blocks/heading/index.js:43
+#: src/blocks/menu/index.js:72
+#: src/blocks/text/index.js:30
+msgid "Color"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:214
+msgid "Olive"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:220
+msgid "Leather key ring"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:231
+msgid "Subtotal"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:236
+msgid "Shipping"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Order_View.php:246
+msgid "Total"
+msgstr ""
+
+#. translators: %s: lowest price of a product that has several prices.
+#: includes/integrations/plugins/woocommerce/Product_View.php:169
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#. translators: %s: what a coupon takes off, such as 10% or $5.00.
+#: includes/integrations/plugins/woocommerce/Product_View.php:203
+#, php-format
+msgid "%s off your order."
+msgstr ""
+
+#. translators: %s: a date.
+#: includes/integrations/plugins/woocommerce/Product_View.php:207
+#, php-format
+msgid "Valid until %s."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Product_View.php:210
+msgid "Free shipping included."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:29
+msgid "New order #{{order_number}} on {{site_name}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:30
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:96
+msgid "Order #{{order_number}} was cancelled"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:31
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:106
+msgid "Order #{{order_number}} failed"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:32
+msgid "We have your {{site_name}} order #{{order_number}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:33
+msgid "Your {{site_name}} order #{{order_number}} is confirmed"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:34
+msgid "Your {{site_name}} order #{{order_number}} is complete"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:35
+msgid "Your {{site_name}} order #{{order_number}} was refunded"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:36
+msgid "A refund for your {{site_name}} order #{{order_number}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:37
+msgid "Details of your {{site_name}} order #{{order_number}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:38
+msgid "A note about your {{site_name}} order #{{order_number}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:39
+msgid "The payment for your {{site_name}} order #{{order_number}} did not go through"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:40
+msgid "Your {{site_name}} order #{{order_number}} was cancelled"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:41
+#: includes/SiteEmails/Types.php:130
+msgid "Reset your {{site_name}} password"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:42
+#: includes/SiteEmails/Types.php:121
+#: includes/SiteEmails/Types.php:412
+msgid "Your {{site_name}} account is ready"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:72
+msgid "Hi {{customer_first_name}},"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:73
+msgid "Thanks for shopping with {{site_name}}."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:74
+msgid "View your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:75
+msgid "Open the order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:76
+msgid "Order #{{order_number}}, placed on {{order_date}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:86
+msgid "New order #{{order_number}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:87
+msgid "{{customer_full_name}} placed an order on {{order_date}}. The total is <strong>{{order_total}}</strong>."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:97
+msgid "The order of {{customer_full_name}} from {{order_date}} was cancelled."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:107
+msgid "The payment for the order of {{customer_full_name}} did not go through."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:116
+msgid "We have your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:118
+msgid "Thanks for your order. It is on hold until we confirm that the payment arrived."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:129
+msgid "We have your order and are getting it ready. Here is what you bought."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:139
+msgid "Your order is complete"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:141
+msgid "We have finished your order. We hope you enjoy it."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:152
+msgid "Your refund is on its way"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:154
+msgid "We refunded <strong>{{refund_amount}}</strong> for your order #{{order_number}}. It can take a few days to show on your statement."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:162
+msgid "Your order details"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:164
+msgid "Here are the details of your order #{{order_number}} from {{order_date}}. If it still needs a payment, the button takes you to the payment page."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:165
+msgid "Open your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:173
+msgid "A note about your order"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:175
+msgid "We added a note to your order #{{order_number}}:"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:184
+msgid "Your payment did not go through"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:186
+msgid "We could not take the payment for your order #{{order_number}}. Your items are still saved, so you can try again."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:187
+msgid "Try the payment again"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:195
+msgid "Your order was cancelled"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:197
+msgid "Your order #{{order_number}} from {{order_date}} was cancelled. If you paid for it already and have a question, reply to this email."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:205
+#: includes/SiteEmails/Designs.php:120
+#: src/features/brand/BrandScreen.js:123
+msgid "Reset your password"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:206
+#: includes/SiteEmails/Designs.php:121
+msgid "Someone asked for a new password for the account <strong>{{username}}</strong> on {{site_name}}."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:207
+#: includes/SiteEmails/Designs.php:122
+#: src/features/brand/BrandScreen.js:126
+msgid "Choose a new password"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:208
+msgid "If this was not you, ignore this email and nothing will change."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:215
+#: includes/SiteEmails/Designs.php:109
+msgid "Welcome to {{site_name}}"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:217
+msgid "Your account is ready. Your username is <strong>{{username}}</strong>."
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:218
+msgid "Open your account"
+msgstr ""
+
+#: includes/integrations/plugins/woocommerce/Starting_Designs.php:219
+msgid "In your account you can see your orders, change your addresses and update your password."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Log/Alerts.php:64
+#, php-format
+msgid "An email from %s was not sent."
+msgstr ""
+
+#. translators: %s: recipient addresses.
+#: includes/Log/Alerts.php:67
+#, php-format
+msgid "To: %s"
+msgstr ""
+
+#. translators: %s: subject line.
+#: includes/Log/Alerts.php:69
+#, php-format
+msgid "Subject: %s"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/Log/Alerts.php:71
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#. translators: %s: address of the email log.
+#: includes/Log/Alerts.php:74
+#, php-format
+msgid "See the email log: %s"
+msgstr ""
+
+#: includes/Log/Alerts.php:76
+msgid "You get this alert once an hour at most, also when more emails fail."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Log/Alerts.php:82
+#, php-format
+msgid "[%s] An email was not sent"
+msgstr ""
+
+#: includes/Log/Resender.php:80
+msgid "The content of this email was not kept, so it cannot be sent again."
+msgstr ""
+
+#: includes/Log/Resender.php:84
+msgid "This email has no recipient."
+msgstr ""
+
+#. translators: %s: error message from the mail system.
+#: includes/Log/Resender.php:118
+#: includes/Sending/Sender.php:100
+#, php-format
+msgid "The email was not sent: %s"
+msgstr ""
+
+#: includes/Log/Resender.php:119
+#: includes/Sending/Sender.php:101
+msgid "The email was not sent. Check the mail setup of this site."
+msgstr ""
+
+#: includes/Log/Rest_Routes.php:154
+msgid "That log entry no longer exists."
+msgstr ""
+
+#: includes/MergeTags/Groups/Brand.php:32
+#: src/features/brand/BrandScreen.js:199
+msgid "Company name"
+msgstr ""
+
+#: includes/MergeTags/Groups/Brand.php:41
+msgid "Company address"
+msgstr ""
+
+#: includes/MergeTags/Groups/Site.php:27
+#: src/features/log/LogScreen.js:24
+msgid "Site"
+msgstr ""
+
+#: includes/MergeTags/Groups/Site.php:31
+msgid "Site name"
+msgstr ""
+
+#: includes/MergeTags/Groups/Site.php:39
+msgid "Site address"
+msgstr ""
+
+#: includes/MergeTags/Groups/Site.php:47
+msgid "Admin email"
+msgstr ""
+
+#: includes/MergeTags/Groups/Site.php:55
+msgid "Current year"
+msgstr ""
+
+#: includes/MergeTags/Groups/User.php:28
+msgid "Recipient"
+msgstr ""
+
+#: includes/MergeTags/Groups/User.php:30
+#: includes/Newsletter/Form.php:96
+#: includes/Newsletter/Privacy.php:76
+#: src/editor-blocks/form/index.js:79
+#: src/features/subscribers/SignupForm.js:179
+#: src/features/subscribers/SubscribersScreen.js:63
+msgid "First name"
+msgstr ""
+
+#: includes/MergeTags/Groups/User.php:31
+#: includes/Newsletter/Form.php:99
+#: includes/Newsletter/Privacy.php:77
+#: src/editor-blocks/form/index.js:80
+#: src/features/subscribers/SignupForm.js:187
+#: src/features/subscribers/SubscribersScreen.js:64
+msgid "Last name"
+msgstr ""
+
+#: includes/MergeTags/Groups/User.php:32
+msgid "Display name"
+msgstr ""
+
+#: includes/MergeTags/Groups/User.php:33
+#: includes/Newsletter/Form.php:101
+#: includes/Newsletter/Privacy.php:75
+#: src/editor-blocks/form/index.js:78
+#: src/features/subscribers/Segments.js:59
+#: src/features/subscribers/SignupForm.js:172
+#: src/features/subscribers/SubscribersScreen.js:61
+msgid "Email address"
+msgstr ""
+
+#: includes/Newsletter/Campaigns_Routes.php:62
+#: includes/Newsletter/Campaigns_Routes.php:108
+msgid "Give the campaign a name."
+msgstr ""
+
+#: includes/Newsletter/Campaigns_Routes.php:66
+msgid "The campaign could not be saved."
+msgstr ""
+
+#: includes/Newsletter/Campaigns_Routes.php:104
+msgid "A campaign can only be changed while it is a draft."
+msgstr ""
+
+#: includes/Newsletter/Campaigns_Routes.php:126
+msgid "Pause the campaign before you delete it."
+msgstr ""
+
+#: includes/Newsletter/Confirmation.php:93
+msgid "Subscription confirmation"
+msgstr ""
+
+#. translators: {{site_name}} is replaced when the email is sent; keep it as it is.
+#: includes/Newsletter/Confirmation.php:129
+msgid "Confirm your subscription to {{site_name}}"
+msgstr ""
+
+#: includes/Newsletter/Confirmation.php:139
+msgid "Confirm your subscription"
+msgstr ""
+
+#. translators: {{site_name}} is replaced when the email is sent; keep it as it is.
+#: includes/Newsletter/Confirmation.php:142
+msgid "You asked to get emails from {{site_name}}. Confirm that this is your address and you are on the list."
+msgstr ""
+
+#: includes/Newsletter/Confirmation.php:144
+msgid "Confirm subscription"
+msgstr ""
+
+#: includes/Newsletter/Confirmation.php:146
+msgid "If this was not you, ignore this email. You will not get anything else from us."
+msgstr ""
+
+#. translators: %s: address of the unsubscribe page.
+#: includes/Newsletter/Delivery.php:60
+#, php-format
+msgid "Unsubscribe: %s"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Newsletter/Delivery.php:80
+#, php-format
+msgid "You get this email because you subscribed at %s."
+msgstr ""
+
+#: includes/Newsletter/Delivery.php:81
+#: includes/Newsletter/Pages.php:101
+#: includes/Newsletter/Pages.php:138
+#: src/features/settings/SettingsScreen.js:268
+#: src/features/subscribers/SubscribersScreen.js:455
+msgid "Unsubscribe"
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:52
+msgid "This campaign was already started."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:62
+msgid "Choose a time that is at least a minute from now."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:293
+msgid "Give the campaign a subject line first."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:296
+msgid "Choose the email this campaign sends first."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:299
+#: src/features/campaigns/CampaignsScreen.js:451
+msgid "Nobody who is subscribed fits the lists and the segment of this campaign right now."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:299
+msgid "Nobody is subscribed to the chosen lists yet."
+msgstr ""
+
+#: includes/Newsletter/Dispatcher.php:325
+msgid "That campaign no longer exists."
+msgstr ""
+
+#: includes/Newsletter/Fields.php:91
+msgid "Give every field a name."
+msgstr ""
+
+#. translators: %s: name of a field.
+#: includes/Newsletter/Fields.php:96
+#, php-format
+msgid "The field \"%s\" needs another short name for its merge tag. Use letters and numbers."
+msgstr ""
+
+#. translators: %s: name of a field.
+#: includes/Newsletter/Fields.php:100
+#, php-format
+msgid "Two fields share the short name of \"%s\". Change one of them."
+msgstr ""
+
+#. translators: %d: number of fields.
+#: includes/Newsletter/Fields.php:110
+#, php-format
+msgid "A site can have at most %d fields."
+msgstr ""
+
+#: includes/Newsletter/Form.php:130
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/Newsletter/Form.php:133
+msgid "What you want to get"
+msgstr ""
+
+#: includes/Newsletter/Form.php:144
+#: src/editor-blocks/form/index.js:98
+#: src/features/subscribers/SignupForm.js:213
+msgid "Subscribe"
+msgstr ""
+
+#: includes/Newsletter/Form.php:183
+msgid "Tick the box to agree before you subscribe."
+msgstr ""
+
+#: includes/Newsletter/Form.php:189
+msgid "Choose at least one thing you want to get."
+msgstr ""
+
+#: includes/Newsletter/Form.php:193
+msgid "Too many sign-ups from here. Try again in a few minutes."
+msgstr ""
+
+#: includes/Newsletter/Form.php:216
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/Newsletter/Form.php:230
+msgid "Thank you. Check your inbox and confirm your subscription."
+msgstr ""
+
+#: includes/Newsletter/Form.php:231
+msgid "Thank you. You are subscribed."
+msgstr ""
+
+#: includes/Newsletter/Lists_Routes.php:97
+msgid "Give the list a name."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:50
+msgid "Thank you"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:50
+msgid "That did not work"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:61
+#: src/features/settings/SettingsScreen.js:238
+msgid "Thank you for confirming. You are on the list now."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:63
+#: includes/Newsletter/Pages.php:70
+msgid "You are subscribed"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:72
+#: includes/Newsletter/Pages.php:94
+#: includes/Newsletter/Pages.php:123
+#: includes/Newsletter/Pages.php:131
+msgid "You are unsubscribed"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:72
+msgid "This address was unsubscribed, so the confirmation link is not in use anymore."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:84
+#: src/features/subscribers/SubscribersScreen.js:446
+msgid "Subscribe again"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/Newsletter/Pages.php:89
+#: src/features/settings/SettingsScreen.js:247
+#, php-format,js-format
+msgid "You will stop getting emails from %s."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:90
+#: src/features/settings/SettingsScreen.js:256
+msgid "You will not get these emails anymore. Changed your mind?"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:97
+#: includes/Newsletter/Pages.php:134
+msgid "Unsubscribe?"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:104
+msgid "This link is from a preview or a test and belongs to nobody, so nothing changes here."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:118
+msgid "You are subscribed again"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:118
+msgid "Good to have you back."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:131
+msgid "This address does not get these emails. Changed your mind?"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:158
+msgid "Opens and clicks are not counted"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:159
+msgid "From now on the emails you get from this site carry nothing that counts whether you open them or which links you use."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:162
+msgid "Count them again"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:168
+msgid "Opens and clicks are counted again"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:168
+msgid "Your choice is saved. You can change it any time through the unsubscribe link of an email."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:181
+msgid "Count my opens and clicks again"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:187
+msgid "Keep the emails, but do not count my opens and clicks"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:197
+msgid "This link does not work anymore"
+msgstr ""
+
+#: includes/Newsletter/Pages.php:197
+msgid "It may be old or incomplete. Open the link from the newest email you got."
+msgstr ""
+
+#: includes/Newsletter/Pages.php:302
+msgid "Go to the site"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:37
+#: includes/Newsletter/Privacy.php:51
+msgid "Smarto Email subscriber"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:78
+#: src/features/campaigns/CampaignsScreen.js:500
+#: src/features/subscribers/SubscribersScreen.js:68
+#: src/features/subscribers/SubscribersScreen.js:306
+#: src/features/subscribers/SubscribersScreen.js:407
+msgid "Status"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:79
+#: src/features/subscribers/Segments.js:35
+#: src/features/subscribers/SubscribersScreen.js:409
+msgid "Signed up"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:80
+msgid "Confirmed"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:81
+#: src/features/campaigns/CampaignsScreen.js:285
+#: src/features/subscribers/SubscribersScreen.js:16
+#: src/features/subscribers/SubscribersScreen.js:233
+msgid "Unsubscribed"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:82
+#: src/editor-blocks/form/index.js:47
+#: src/features/subscribers/SignupForm.js:224
+#: src/features/subscribers/SubscribersScreen.js:90
+#: src/features/subscribers/SubscribersScreen.js:408
+#: src/features/subscribers/SubscribersScreen.js:670
+msgid "Lists"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:101
+msgid "Newsletter subscription"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:109
+msgid "Email tracking"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:113
+msgid "Opens and clicks"
+msgstr ""
+
+#: includes/Newsletter/Privacy.php:114
+msgid "Not counted for this address"
+msgstr ""
+
+#: includes/Newsletter/Segments_Routes.php:64
+msgid "You have reached the number of segments one site can hold. Delete one you no longer use first."
+msgstr ""
+
+#. translators: %s: names of campaigns.
+#: includes/Newsletter/Segments_Routes.php:100
+#, php-format
+msgid "This segment is used by a campaign that is not sent yet: %s. Change that campaign first."
+msgstr ""
+
+#: includes/Newsletter/Segments_Routes.php:142
+msgid "Give the segment a name."
+msgstr ""
+
+#: includes/Newsletter/Segments_Routes.php:146
+msgid "Add at least one complete rule to the segment."
+msgstr ""
+
+#: includes/Newsletter/Segments_Routes.php:172
+msgid "That segment no longer exists."
+msgstr ""
+
+#: includes/Newsletter/Subscribers_Routes.php:92
+msgid "This address is already in your subscribers."
+msgstr ""
+
+#: includes/Newsletter/Subscribers_Routes.php:130
+msgid "Another subscriber already has this address."
+msgstr ""
+
+#. translators: %d: number of rows.
+#: includes/Newsletter/Subscribers_Routes.php:178
+#, php-format
+msgid "Send at most %d rows at a time."
+msgstr ""
+
+#: includes/Newsletter/Subscribers_Routes.php:376
+msgid "That subscriber no longer exists."
+msgstr ""
+
+#: includes/Newsletter/Subscription.php:51
+msgid "The subscriber could not be saved."
+msgstr ""
+
+#: includes/Newsletter/Tags.php:40
+#: src/blocks/footer/index.js:26
+msgid "Unsubscribe link"
+msgstr ""
+
+#: includes/Newsletter/Tags.php:41
+#: includes/Newsletter/Tags.php:49
+#: src/features/settings/SettingsScreen.js:198
+msgid "Newsletter"
+msgstr ""
+
+#: includes/Newsletter/Tags.php:48
+#: includes/SiteEmails/Types.php:169
+#: includes/SiteEmails/Types.php:214
+#: includes/SiteEmails/Types.php:271
+msgid "Confirmation link"
+msgstr ""
+
+#: includes/Newsletter/Tags.php:58
+msgid "Subscriber fields"
+msgstr ""
+
+#: includes/Newsletter/Tags.php:86
+msgid "Sample text"
+msgstr ""
+
+#: includes/Renderer/Fonts.php:27
+msgid "Sans serif"
+msgstr ""
+
+#: includes/Renderer/Fonts.php:31
+msgid "Serif"
+msgstr ""
+
+#: includes/Renderer/Fonts.php:35
+msgid "Monospace"
+msgstr ""
+
+#: includes/Saved/Store.php:48
+msgid "That could not be saved."
+msgstr ""
+
+#. translators: %d: number of saved rows and blocks.
+#: includes/Saved/Store.php:55
+#, php-format
+msgid "You have %d saved rows and blocks. Delete one to save another."
+msgstr ""
+
+#: includes/Saved/Store.php:64
+msgid "Saved row"
+msgstr ""
+
+#: includes/Saved/Store.php:64
+msgid "Saved block"
+msgstr ""
+
+#: includes/Saved/Store.php:128
+msgid "That saved item no longer exists."
+msgstr ""
+
+#: includes/Sending/Sender.php:74
+#: includes/Tracking/Rest_Routes.php:50
+msgid "That email address is not valid."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:102
+msgid "If this was not you, write to us at <a href=\"mailto:{{admin_email}}\">{{admin_email}}</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:110
+msgid "An account was made for you. Your username is <strong>{{username}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:111
+msgid "Choose a password to finish setting it up."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:112
+msgid "Set your password"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:113
+msgid "After that you can log in at <a href=\"{{login_url}}\">{{login_url}}</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:123
+msgid "If this was not you, ignore this email and nothing will change. The request came from the IP address {{request_ip}}."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:130
+msgid "Your password was changed"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:131
+msgid "The password of the account <strong>{{username}}</strong> on {{site_name}} was changed."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:132
+#: includes/SiteEmails/Designs.php:321
+#: includes/SiteEmails/Designs.php:331
+msgid "Log in"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:140
+msgid "Your email address was changed"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:141
+msgid "The email of the account <strong>{{username}}</strong> on {{site_name}} was changed."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:142
+#: includes/SiteEmails/Designs.php:170
+msgid "Old address: {{old_email}}<br>New address: <strong>{{new_email}}</strong>"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:150
+#: includes/SiteEmails/Types.php:178
+msgid "New user registered"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:151
+msgid "A new account was made on {{site_name}}."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:152
+msgid "Username: <strong>{{username}}</strong><br>Email: {{account_email}}"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:153
+msgid "See all users"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:160
+#: includes/SiteEmails/Types.php:187
+msgid "A user changed their password"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:161
+msgid "<strong>{{username}}</strong> ({{account_email}}) set a new password on {{site_name}}."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:168
+msgid "The admin email was changed"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:169
+msgid "The admin email of {{site_name}} was changed."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:171
+msgid "If you did not expect this, log in and check the settings of the site."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:178
+#: includes/SiteEmails/Types.php:326
+msgid "New comment on \"{{post_title}}\""
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:179
+msgid "<strong>{{comment_author}}</strong> ({{comment_author_email}}) wrote:"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:183
+msgid "See the comment"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:184
+msgid "<a href=\"{{trash_url}}\">Move it to the trash</a> or <a href=\"{{spam_url}}\">mark it as spam</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:191
+msgid "A comment is waiting for approval"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:192
+msgid "<strong>{{comment_author}}</strong> ({{comment_author_email}}) commented on <a href=\"{{post_url}}\">{{post_title}}</a>:"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:196
+msgid "Approve the comment"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:197
+msgid "<a href=\"{{trash_url}}\">Move it to the trash</a>, <a href=\"{{spam_url}}\">mark it as spam</a> or <a href=\"{{moderation_url}}\">see everything that is waiting</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:204
+msgid "Confirm your new email address"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:205
+msgid "You asked to change the email of the account <strong>{{username}}</strong> on {{site_name}} to <strong>{{new_email}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:206
+#: includes/SiteEmails/Designs.php:216
+msgid "Confirm the new address"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:207
+msgid "If you did not ask for this, ignore this email and nothing will change."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:214
+#: includes/SiteEmails/Types.php:208
+msgid "Confirm the new admin email"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:215
+msgid "<strong>{{username}}</strong> asked to change the admin email of {{site_name}} to <strong>{{new_email}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:217
+msgid "The old address stays in use until you confirm. If this is a mistake, ignore this email."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:224
+#: includes/SiteEmails/Types.php:220
+msgid "WordPress update report"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:229
+#: includes/SiteEmails/Designs.php:241
+msgid "See the updates"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:236
+#: includes/SiteEmails/Types.php:236
+msgid "Plugin and theme update report"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:248
+msgid "Your site is having a technical issue"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:249
+msgid "WordPress caught an error on {{site_name}}. Recovery mode lets you log in safely and fix it."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:250
+msgid "Enter recovery mode"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:251
+msgid "This is the message from WordPress about the error:"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:259
+msgid "Confirm your request"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:260
+msgid "A request was made on {{site_name}} for this email address: <strong>{{request_description}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:261
+msgid "Confirm the request"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:262
+msgid "If you did not ask for this, ignore this email and nothing will happen."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:269
+msgid "Your personal data is ready"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:270
+msgid "The copy of your personal data on {{site_name}} that you asked for is ready."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:271
+msgid "Download your data"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:272
+msgid "For your privacy the file is deleted on {{expiration_date}}, so download it before then."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:279
+msgid "Your personal data was erased"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:280
+msgid "Your request to erase your personal data on {{site_name}} is done."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:281
+msgid "If you have questions, write to us at <a href=\"mailto:{{admin_email}}\">{{admin_email}}</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:288
+msgid "A privacy request was confirmed"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:289
+msgid "<strong>{{request_email}}</strong> confirmed this request on {{site_name}}: <strong>{{request_description}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:290
+msgid "See the request"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:291
+msgid "The request waits there until you carry it out."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:298
+msgid "Activate your account"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:299
+msgid "Your username on {{site_name}} is <strong>{{username}}</strong>. Activate the account to finish signing up."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:300
+msgid "Activate the account"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:301
+#: includes/SiteEmails/Designs.php:311
+msgid "After that you get another email with your login details."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:308
+msgid "Activate your site"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:309
+msgid "You asked for the site <strong>{{new_site_title}}</strong> at {{new_site_url}}. Activate it to finish signing up."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:310
+msgid "Activate the site"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:318
+msgid "Your account is ready"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:319
+msgid "Your account on {{site_name}} is active."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:320
+#: includes/SiteEmails/Designs.php:330
+msgid "Username: <strong>{{username}}</strong><br>Password: {{password}}"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:328
+msgid "Your site is ready"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:329
+msgid "Your new site <strong>{{new_site_title}}</strong> is set up at <a href=\"{{new_site_url}}\">{{new_site_url}}</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:338
+msgid "You are invited"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:339
+msgid "You are invited to join <strong>{{site_name}}</strong> as: <strong>{{role_name}}</strong>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:340
+msgid "Accept the invitation"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:341
+msgid "You log in with the account you already have. If you do not want to join, ignore this email. The invitation ends after a few days."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:348
+msgid "A new site was activated"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:349
+msgid "Site: <strong>{{new_site_title}}</strong><br>Address: <a href=\"{{new_site_url}}\">{{new_site_url}}</a><br>IP address: {{remote_ip}}"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:350
+#: includes/SiteEmails/Designs.php:370
+msgid "See the site"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:351
+#: includes/SiteEmails/Designs.php:361
+msgid "You can turn these notices off in the <a href=\"{{settings_url}}\">network settings</a>."
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:358
+msgid "A new user was activated"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:359
+msgid "Username: <strong>{{username}}</strong><br>Email: {{account_email}}<br>IP address: {{remote_ip}}"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:360
+msgid "See the user"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:368
+#: includes/SiteEmails/Types.php:468
+msgid "A site was added to the network"
+msgstr ""
+
+#: includes/SiteEmails/Designs.php:369
+msgid "Site: <strong>{{new_site_title}}</strong><br>Address: <a href=\"{{new_site_url}}\">{{new_site_url}}</a><br>Admin of the site: {{username}}"
+msgstr ""
+
+#. translators: the tags are replaced when the email is sent; keep them as they are.
+#: includes/SiteEmails/Designs.php:428
+msgid "This email was sent by <a href=\"{{site_url}}\">{{company_name}}</a>."
+msgstr ""
+
+#: includes/SiteEmails/Rest_Routes.php:229
+msgid "That email was not found."
+msgstr ""
+
+#: includes/SiteEmails/Rest_Routes.php:238
+msgid "This design is empty. Add a block to it or reset it."
+msgstr ""
+
+#: includes/SiteEmails/Tags.php:28
+msgid "This email"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:36
+msgid "Accounts"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:37
+msgid "Notices to the site admin"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:38
+msgid "Privacy requests"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:39
+msgid "Comments"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:40
+msgid "Network of sites"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:41
+msgid "Everything else"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:73
+msgid "Login page link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:76
+msgid "Name on the account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:77
+#: includes/SiteEmails/Types.php:388
+#: includes/SiteEmails/Types.php:402
+#: includes/SiteEmails/Types.php:462
+msgid "Email on the account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:80
+msgid "Old email address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:81
+#: includes/SiteEmails/Types.php:168
+#: includes/SiteEmails/Types.php:213
+msgid "New email address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:84
+msgid "Post title"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:85
+msgid "Post link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:86
+msgid "Comment author"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:87
+msgid "Comment author email"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:88
+msgid "Comment text"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:89
+msgid "Comment link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:90
+msgid "Approve link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:91
+msgid "Trash link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:92
+msgid "Spam link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:93
+msgid "Moderation page link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:103
+msgid "Hello world"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:107
+msgid ""
+"Thanks for writing this, it cleared things up for me.\n"
+"One question: does it also work on older versions?"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:118
+msgid "New account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:119
+msgid "Sent to a person when an account is made for them, with a link to set a password."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:120
+#: includes/SiteEmails/Types.php:385
+#: includes/SiteEmails/Types.php:399
+#: includes/SiteEmails/Types.php:411
+msgid "The new user"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:127
+msgid "Password reset"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:128
+msgid "Sent when someone asks for a new password on the login page."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:129
+#: includes/SiteEmails/Types.php:144
+msgid "The user"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:133
+msgid "IP address of the request"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:142
+msgid "Password changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:143
+msgid "Sent to a user after the password of their account was changed."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:145
+msgid "Your {{site_name}} password was changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:151
+msgid "Email address changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:152
+msgid "Sent to the old address after the email of an account was changed."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:153
+msgid "The user, at the old address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:154
+msgid "The email on your {{site_name}} account was changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:163
+msgid "Confirm a new email address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:164
+msgid "Sent to the new address when a user changes the email of their account, with a link to confirm it."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:165
+msgid "The user, at the new address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:166
+msgid "Confirm your new email address on {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:179
+msgid "Tells the site admin that a new account was made."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:180
+#: includes/SiteEmails/Types.php:189
+#: includes/SiteEmails/Types.php:222
+#: includes/SiteEmails/Types.php:238
+#: includes/SiteEmails/Types.php:251
+#: includes/SiteEmails/Types.php:309
+msgid "The site admin"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:181
+#: includes/SiteEmails/Types.php:460
+msgid "New user on {{site_name}}: {{username}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:188
+msgid "Tells the site admin that a user set a new password after a reset."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:190
+msgid "Password changed on {{site_name}}: {{username}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:196
+msgid "Site admin email changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:197
+msgid "Sent to the old admin address after the admin email of the site was changed."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:198
+msgid "The old admin address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:199
+msgid "The admin email of {{site_name}} was changed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:209
+msgid "Sent to the new address when the admin email of the site is changed, with a link to confirm it."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:210
+msgid "The new admin address"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:211
+msgid "Confirm the new admin email of {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:221
+msgid "Sent after WordPress updated itself in the background, or tried to and could not."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:225
+#: includes/SiteEmails/Types.php:241
+msgid "Subject WordPress gave the report"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:226
+#: includes/SiteEmails/Types.php:242
+msgid "Text of the report"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:230
+msgid "Your site was updated automatically"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:231
+msgid ""
+"These updates were installed:\n"
+"\n"
+"- Example plugin, version 2.4.1\n"
+"- Example theme, version 1.8\n"
+"\n"
+"No action is needed."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:237
+msgid "Sent after plugins or themes were updated in the background, or an update failed."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:249
+msgid "Site error and recovery mode"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:250
+msgid "Sent when the site hits a fatal error, with a link to log in safely and fix it."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:252
+msgid "{{site_name}} is having a technical issue"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:254
+msgid "Recovery mode link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:255
+msgid "Message from WordPress about the error"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:260
+msgid ""
+"WordPress caught an error with one of your plugins, Example plugin.\n"
+"\n"
+"Error details: an error of type E_ERROR was caused in line 12 of the file example.php."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:265
+msgid "Confirm a privacy request"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:266
+msgid "Asks a person to confirm their request to export or erase their personal data."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:267
+#: includes/SiteEmails/Types.php:281
+#: includes/SiteEmails/Types.php:296
+msgid "The person who made the request"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:268
+msgid "Confirm your request on {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:270
+#: includes/SiteEmails/Types.php:313
+msgid "What was requested"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:274
+msgid "Export Personal Data"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:279
+msgid "Personal data export"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:280
+msgid "Sends a person the link to download the copy of their personal data."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:282
+msgid "Your personal data from {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:284
+msgid "Download link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:285
+msgid "Date the file is deleted"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:294
+msgid "Personal data erased"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:295
+msgid "Tells a person that their personal data was erased."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:297
+msgid "Your personal data on {{site_name}} was erased"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:299
+msgid "Privacy policy link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:307
+msgid "Privacy request confirmed"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:308
+msgid "Tells the site admin that a person confirmed their privacy request, so it can be carried out."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:310
+msgid "Privacy request confirmed on {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:312
+msgid "Email of the person"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:314
+msgid "Link to the request"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:323
+msgid "New comment"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:324
+msgid "Tells the author of a post that a comment was published on it."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:325
+msgid "The post author"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:333
+msgid "Comment waiting for approval"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:334
+msgid "Asks the site admin to approve, trash or mark a held comment as spam."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:335
+msgid "The site admin and the post author"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:336
+msgid "Please moderate: \"{{post_title}}\""
+msgstr ""
+
+#: includes/SiteEmails/Types.php:343
+msgid "All other plain emails"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:344
+msgid "Puts one design around every plain text email this site sends, from WordPress or from any plugin. Emails that already have a design are left alone."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:345
+msgid "Whoever the email is for"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:348
+msgid "Subject of the email"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:349
+msgid "Text of the email"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:353
+msgid "Your request was received"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:354
+msgid ""
+"Hello,\n"
+"\n"
+"This is how a plain email from your site looks inside this design.\n"
+"\n"
+"Links stay clickable: https://example.com/\n"
+"\n"
+"Thank you."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:361
+msgid "Title of the new site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:362
+msgid "Link to the new site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:365
+msgid "My new site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:369
+msgid "IP address of the person"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:370
+#: includes/SiteEmails/Types.php:473
+msgid "Link to manage it"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:371
+msgid "Network settings link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:383
+msgid "Activate a new account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:384
+msgid "Sent to a person who signed up on the network, with a link to activate the account."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:386
+msgid "Activate your {{site_name}} account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:389
+#: includes/SiteEmails/Types.php:403
+msgid "Activation link"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:397
+msgid "Activate a new site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:398
+msgid "Sent to a person who signed up for a site on the network, with a link to activate it."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:400
+msgid "Activate your site {{new_site_title}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:409
+msgid "New account is ready"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:410
+msgid "Sent after a person activated their account on the network, with their login details."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:414
+#: includes/SiteEmails/Types.php:427
+msgid "Password"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:422
+msgid "New site is ready"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:423
+msgid "Sent after a new site on the network was activated, with the login details."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:424
+msgid "The owner of the new site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:425
+msgid "Your site {{new_site_title}} is ready"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:433
+msgid "Invitation to a site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:434
+msgid "Sent to a person who already has an account on the network and is added to this site, with a link to accept."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:435
+msgid "The invited user"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:436
+msgid "You are invited to join {{site_name}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:438
+msgid "Role on the site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:439
+msgid "Link to accept"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:442
+msgid "Editor"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:448
+msgid "A person signed up for a site"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:449
+msgid "Sent to the network admin when a site a person signed up for was activated."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:450
+#: includes/SiteEmails/Types.php:459
+#: includes/SiteEmails/Types.php:470
+msgid "The network admin"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:451
+#: includes/SiteEmails/Types.php:471
+msgid "New site on {{site_name}}: {{new_site_title}}"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:457
+msgid "A person signed up for an account"
+msgstr ""
+
+#: includes/SiteEmails/Types.php:458
+msgid "Sent to the network admin when a new account on the network was activated."
+msgstr ""
+
+#: includes/SiteEmails/Types.php:469
+msgid "Sent to the network admin when a site was added in the network admin."
+msgstr ""
+
+#: includes/Templates/Own.php:82
+msgid "Untitled template"
+msgstr ""
+
+#: includes/Templates/Own.php:197
+msgid "That file is not a Smarto Email template."
+msgstr ""
+
+#: includes/Templates/Own.php:250
+msgid "My templates"
+msgstr ""
+
+#: src/blocks/button/index.js:13
+#: src/blocks/media/index.js:131
+#: src/integrations/woocommerce/coupon.js:71
+#: src/integrations/woocommerce/coupon.js:112
+#: src/integrations/woocommerce/products.js:222
+msgid "Button label"
+msgstr ""
+
+#: src/blocks/button/index.js:34
+#: src/blocks/menu/index.js:57
+msgid "Label"
+msgstr ""
+
+#: src/blocks/button/index.js:36
+#: src/blocks/image/index.js:52
+#: src/blocks/media/index.js:137
+#: src/blocks/menu/index.js:52
+#: src/builder/Canvas.js:175
+msgid "Link"
+msgstr ""
+
+#: src/blocks/button/index.js:37
+#: src/integrations/woocommerce/coupon.js:120
+msgid "A web address, or a merge tag such as {{site_url}}."
+msgstr ""
+
+#: src/blocks/button/index.js:43
+msgid "Full width"
+msgstr ""
+
+#: src/blocks/button/index.js:44
+#: src/blocks/countdown/index.js:85
+#: src/blocks/image/index.js:55
+#: src/blocks/media/index.js:119
+#: src/blocks/video/index.js:81
+#: src/integrations/woocommerce/coupon.js:129
+msgid "Corner radius"
+msgstr ""
+
+#: src/blocks/button/index.js:45
+#: src/blocks/countdown/index.js:86
+#: src/blocks/social/index.js:120
+#: src/integrations/woocommerce/coupon.js:130
+msgid "Fill"
+msgstr ""
+
+#: src/blocks/button/index.js:46
+msgid "Label color"
+msgstr ""
+
+#: src/blocks/button/index.js:54
+#: src/editor-blocks/form/index.js:150
+#: src/features/subscribers/SignupForm.js:268
+#: src/integrations/woocommerce/products.js:221
+msgid "Button"
+msgstr ""
+
+#: src/blocks/countdown/index.js:8
+msgid "Leave the block out"
+msgstr ""
+
+#: src/blocks/countdown/index.js:9
+msgid "Show a line of text"
+msgstr ""
+
+#: src/blocks/countdown/index.js:33
+msgid "This date has passed. The email is sent without this block."
+msgstr ""
+
+#: src/blocks/countdown/index.js:72
+msgid "Counts down to"
+msgstr ""
+
+#: src/blocks/countdown/index.js:72
+msgid "In the time zone of the site. The numbers are worked out when each email is sent and stay as they are in the inbox."
+msgstr ""
+
+#: src/blocks/countdown/index.js:76
+msgid "Count live in the inbox"
+msgstr ""
+
+#: src/blocks/countdown/index.js:77
+msgid "The email shows a picture that counts down with seconds from the moment it is opened. The numbers look a little different there. Some inboxes keep the picture they loaded first, and a server without the GD image library sends the still numbers."
+msgstr ""
+
+#: src/blocks/countdown/index.js:81
+msgid "After the date"
+msgstr ""
+
+#: src/blocks/countdown/index.js:82
+msgid "Text after the date"
+msgstr ""
+
+#: src/blocks/countdown/index.js:83
+#: src/blocks/footer/index.js:34
+#: src/blocks/heading/index.js:41
+#: src/blocks/menu/index.js:66
+#: src/blocks/social/index.js:124
+#: src/blocks/table/index.js:104
+#: src/blocks/text/index.js:28
+#: src/features/emails/EmailsScreen.js:157
+#: src/integrations/woocommerce/order-addresses.js:40
+#: src/integrations/woocommerce/order-items.js:46
+#: src/integrations/woocommerce/order-totals.js:28
+#: src/integrations/woocommerce/products.js:223
+msgid "Size"
+msgstr ""
+
+#: src/blocks/countdown/index.js:87
+msgid "Number color"
+msgstr ""
+
+#: src/blocks/countdown/index.js:95
+msgid "Countdown"
+msgstr ""
+
+#: src/blocks/divider/index.js:13
+msgid "Thickness"
+msgstr ""
+
+#: src/blocks/divider/index.js:22
+msgid "Divider"
+msgstr ""
+
+#: src/blocks/footer/index.js:12
+msgid "Company name and address"
+msgstr ""
+
+#: src/blocks/footer/index.js:27
+msgid "Shown in newsletters and automations. Emails of the site itself, such as a password reset, leave it out."
+msgstr ""
+
+#: src/blocks/footer/index.js:32
+msgid "Unsubscribe label"
+msgstr ""
+
+#: src/blocks/footer/index.js:44
+msgid "Footer"
+msgstr ""
+
+#: src/blocks/heading/index.js:19
+msgid "Write a heading"
+msgstr ""
+
+#: src/blocks/heading/index.js:38
+#: src/blocks/heading/index.js:39
+msgid "Level"
+msgstr ""
+
+#: src/blocks/heading/index.js:38
+msgid "Tells screen readers how the email is ordered. It does not change the size."
+msgstr ""
+
+#: src/blocks/heading/index.js:51
+msgid "Heading"
+msgstr ""
+
+#: src/blocks/image/index.js:13
+#: src/blocks/media-library.js:8
+#: src/blocks/media/index.js:26
+msgid "Choose an image"
+msgstr ""
+
+#: src/blocks/image/index.js:30
+#: src/blocks/image/index.js:63
+#: src/blocks/media/index.js:89
+#: src/blocks/posts/index.js:191
+#: src/features/brand/BrandScreen.js:215
+#: src/integrations/woocommerce/products.js:219
+msgid "Image"
+msgstr ""
+
+#: src/blocks/image/index.js:33
+#: src/blocks/media/index.js:92
+#: src/blocks/video/index.js:63
+msgid "Replace"
+msgstr ""
+
+#: src/blocks/image/index.js:33
+#: src/blocks/media/index.js:92
+#: src/blocks/video/index.js:63
+msgid "Choose"
+msgstr ""
+
+#: src/blocks/image/index.js:36
+#: src/blocks/ItemList.js:23
+#: src/blocks/media/index.js:95
+#: src/blocks/video/index.js:66
+#: src/features/settings/Untracked.js:106
+msgid "Remove"
+msgstr ""
+
+#: src/blocks/image/index.js:41
+msgid "Use the brand logo"
+msgstr ""
+
+#: src/blocks/image/index.js:45
+msgid "Image address"
+msgstr ""
+
+#: src/blocks/image/index.js:47
+#: src/blocks/media/index.js:100
+#: src/blocks/video/index.js:71
+msgid "Description"
+msgstr ""
+
+#: src/blocks/image/index.js:48
+#: src/blocks/media/index.js:101
+#: src/blocks/video/index.js:72
+msgid "Read aloud by screen readers and shown when images are off."
+msgstr ""
+
+#: src/blocks/image/index.js:53
+#: src/blocks/video/index.js:79
+msgid "Width"
+msgstr ""
+
+#: src/blocks/ItemList.js:21
+#: src/builder/Canvas.js:224
+#: src/builder/Canvas.js:282
+msgid "Move up"
+msgstr ""
+
+#: src/blocks/ItemList.js:22
+#: src/builder/Canvas.js:225
+#: src/builder/Canvas.js:283
+msgid "Move down"
+msgstr ""
+
+#: src/blocks/media/index.js:11
+msgid "Image left"
+msgstr ""
+
+#: src/blocks/media/index.js:12
+msgid "Image right"
+msgstr ""
+
+#: src/blocks/media/index.js:16
+msgid "Top"
+msgstr ""
+
+#: src/blocks/media/index.js:17
+msgid "Middle"
+msgstr ""
+
+#: src/blocks/media/index.js:37
+msgid "Headline"
+msgstr ""
+
+#: src/blocks/media/index.js:51
+msgid "Write a few words"
+msgstr ""
+
+#: src/blocks/media/index.js:105
+#: src/blocks/media/index.js:106
+#: src/editor-blocks/form/index.js:123
+#: src/editor-blocks/form/index.js:127
+#: src/features/subscribers/SignupForm.js:264
+#: src/features/subscribers/SignupForm.js:265
+#: src/integrations/woocommerce/products.js:211
+#: src/integrations/woocommerce/products.js:212
+msgid "Layout"
+msgstr ""
+
+#: src/blocks/media/index.js:108
+#: src/blocks/media/index.js:109
+msgid "Line up"
+msgstr ""
+
+#: src/blocks/media/index.js:112
+msgid "Image width"
+msgstr ""
+
+#: src/blocks/media/index.js:122
+msgid "Headline size"
+msgstr ""
+
+#: src/blocks/media/index.js:128
+#: src/blocks/posts/index.js:213
+msgid "Text size"
+msgstr ""
+
+#: src/blocks/media/index.js:132
+#: src/integrations/woocommerce/coupon.js:113
+msgid "Leave empty for no button."
+msgstr ""
+
+#: src/blocks/media/index.js:138
+msgid "Opened by the button and the image."
+msgstr ""
+
+#: src/blocks/media/index.js:144
+#: src/builder/Inspector.js:165
+msgid "Stack on small screens"
+msgstr ""
+
+#: src/blocks/media/index.js:145
+msgid "The image goes above the text on phones."
+msgstr ""
+
+#: src/blocks/media/index.js:156
+msgid "Image and text"
+msgstr ""
+
+#: src/blocks/menu/index.js:9
+#: src/blocks/table/index.js:11
+#: src/features/subscribers/SubscribersScreen.js:425
+msgid "None"
+msgstr ""
+
+#: src/blocks/menu/index.js:19
+msgid "Add the links of this menu in the settings on the right."
+msgstr ""
+
+#: src/blocks/menu/index.js:47
+msgid "Links"
+msgstr ""
+
+#: src/blocks/menu/index.js:48
+msgid "An address can be a merge tag such as {{site_url}}."
+msgstr ""
+
+#: src/blocks/menu/index.js:51
+msgid "Add a link"
+msgstr ""
+
+#: src/blocks/menu/index.js:58
+#: src/blocks/social/index.js:108
+#: src/features/brand/BrandScreen.js:270
+#: src/features/campaigns/CampaignsScreen.js:317
+msgid "Address"
+msgstr ""
+
+#: src/blocks/menu/index.js:62
+#: src/blocks/menu/index.js:63
+msgid "Mark between links"
+msgstr ""
+
+#: src/blocks/menu/index.js:67
+#: src/blocks/social/index.js:125
+msgid "Space between"
+msgstr ""
+
+#: src/blocks/menu/index.js:70
+#: src/builder/Canvas.js:171
+msgid "Bold"
+msgstr ""
+
+#: src/blocks/menu/index.js:71
+msgid "Underline"
+msgstr ""
+
+#: src/blocks/menu/index.js:80
+msgid "Menu"
+msgstr ""
+
+#. translators: %s: name of a product.
+#: src/blocks/Picker.js:66
+#, js-format
+msgid "Move %s up"
+msgstr ""
+
+#. translators: %s: name of a product.
+#: src/blocks/Picker.js:75
+#, js-format
+msgid "Move %s down"
+msgstr ""
+
+#. translators: %s: name of a product.
+#: src/blocks/Picker.js:85
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: src/blocks/Picker.js:128
+msgid "Everything found here is already chosen."
+msgstr ""
+
+#: src/blocks/Picker.js:128
+msgid "Nothing found. Try another word."
+msgstr ""
+
+#: src/blocks/Picker.js:130
+msgid "Searching"
+msgstr ""
+
+#: src/blocks/posts/index.js:17
+msgid "Latest posts"
+msgstr ""
+
+#: src/blocks/posts/index.js:18
+msgid "Latest posts of a category"
+msgstr ""
+
+#: src/blocks/posts/index.js:19
+msgid "Posts I choose"
+msgstr ""
+
+#: src/blocks/posts/index.js:23
+#: src/features/subscribers/Segments.js:30
+#: src/features/subscribers/SubscribersScreen.js:323
+#: src/features/subscribers/SubscribersScreen.js:591
+#: src/integrations/woocommerce/products.js:25
+msgid "List"
+msgstr ""
+
+#: src/blocks/posts/index.js:89
+msgid "Loading the posts"
+msgstr ""
+
+#: src/blocks/posts/index.js:95
+msgid "Choose the posts to show in the settings on the right."
+msgstr ""
+
+#: src/blocks/posts/index.js:96
+msgid "No published post fits right now. While that is so, the email is sent without this block."
+msgstr ""
+
+#: src/blocks/posts/index.js:143
+msgid "Not published any more"
+msgstr ""
+
+#: src/blocks/posts/index.js:159
+#: src/blocks/posts/index.js:222
+msgid "Posts"
+msgstr ""
+
+#: src/blocks/posts/index.js:160
+msgid "This is the most posts one block shows. Add another block for more."
+msgstr ""
+
+#: src/blocks/posts/index.js:160
+msgid "Search by title. Only published posts are shown in the email."
+msgstr ""
+
+#: src/blocks/posts/index.js:161
+msgid "Search posts"
+msgstr ""
+
+#: src/blocks/posts/index.js:174
+msgid "Choose a category"
+msgstr ""
+
+#: src/blocks/posts/index.js:179
+#: src/features/templates/TemplatesScreen.js:166
+#: src/integrations/woocommerce/order-extras.js:24
+#: src/integrations/woocommerce/products.js:198
+msgid "Show"
+msgstr ""
+
+#: src/blocks/posts/index.js:180
+msgid "The site fills this list when the email is sent, so it is always up to date."
+msgstr ""
+
+#: src/blocks/posts/index.js:186
+#: src/features/templates/TemplatesScreen.js:182
+#: src/integrations/woocommerce/products.js:207
+msgid "Category"
+msgstr ""
+
+#: src/blocks/posts/index.js:187
+#: src/integrations/woocommerce/products.js:208
+msgid "How many"
+msgstr ""
+
+#: src/blocks/posts/index.js:188
+#: src/blocks/posts/index.js:189
+#: src/blocks/table/index.js:70
+#: src/blocks/table/index.js:71
+#: src/builder/Inspector.js:137
+msgid "Columns"
+msgstr ""
+
+#: src/blocks/posts/index.js:192
+#: src/features/subscribers/SubscriberFields.js:10
+msgid "Date"
+msgstr ""
+
+#: src/blocks/posts/index.js:193
+msgid "Excerpt"
+msgstr ""
+
+#: src/blocks/posts/index.js:196
+msgid "Words in the excerpt"
+msgstr ""
+
+#: src/blocks/posts/index.js:204
+msgid "Link label"
+msgstr ""
+
+#: src/blocks/posts/index.js:204
+msgid "Leave empty for no link below the post. The title always opens the post."
+msgstr ""
+
+#: src/blocks/posts/index.js:207
+msgid "Title size"
+msgstr ""
+
+#: src/blocks/social/index.js:36
+#: src/integrations/woocommerce/coupon.js:14
+msgid "Filled"
+msgstr ""
+
+#: src/blocks/social/index.js:37
+msgid "Icon only"
+msgstr ""
+
+#: src/blocks/social/index.js:41
+msgid "Circle"
+msgstr ""
+
+#: src/blocks/social/index.js:42
+msgid "Rounded"
+msgstr ""
+
+#: src/blocks/social/index.js:43
+msgid "Square"
+msgstr ""
+
+#: src/blocks/social/index.js:48
+msgid "Add your social profiles in the settings on the right."
+msgstr ""
+
+#: src/blocks/social/index.js:68
+msgid "No address yet. It is left out of the email."
+msgstr ""
+
+#: src/blocks/social/index.js:91
+#: src/features/brand/BrandScreen.js:253
+msgid "Profiles"
+msgstr ""
+
+#: src/blocks/social/index.js:92
+msgid "A profile without an address is left out of the email."
+msgstr ""
+
+#: src/blocks/social/index.js:95
+#: src/features/brand/BrandScreen.js:257
+msgid "Add a profile"
+msgstr ""
+
+#: src/blocks/social/index.js:101
+#: src/features/brand/BrandScreen.js:263
+msgid "Network"
+msgstr ""
+
+#: src/blocks/social/index.js:112
+#: src/blocks/social/index.js:113
+#: src/builder/Inspector.js:127
+#: src/builder/Inspector.js:128
+msgid "Style"
+msgstr ""
+
+#: src/blocks/social/index.js:117
+#: src/blocks/social/index.js:118
+msgid "Shape"
+msgstr ""
+
+#: src/blocks/social/index.js:135
+#: src/features/brand/BrandScreen.js:251
+msgid "Social links"
+msgstr ""
+
+#: src/blocks/spacer/index.js:10
+msgid "Height"
+msgstr ""
+
+#: src/blocks/spacer/index.js:15
+msgid "Spacer"
+msgstr ""
+
+#: src/blocks/Spacing.js:7
+msgid "Space above"
+msgstr ""
+
+#: src/blocks/Spacing.js:8
+msgid "Space below"
+msgstr ""
+
+#: src/blocks/table/index.js:12
+#: src/blocks/table/index.js:74
+#: src/builder/LeftPanel.js:64
+#: src/builder/SavedTab.js:11
+msgid "Rows"
+msgstr ""
+
+#: src/blocks/table/index.js:13
+#: src/features/log/LogScreen.js:270
+#: src/features/templates/TemplatesScreen.js:185
+msgid "All"
+msgstr ""
+
+#: src/blocks/table/index.js:22
+msgid "Add the rows of this table in the settings on the right."
+msgstr ""
+
+#: src/blocks/table/index.js:75
+msgid "You can also type right in the table. A row with no text is left out of the email."
+msgstr ""
+
+#: src/blocks/table/index.js:78
+msgid "Add a row"
+msgstr ""
+
+#. translators: %d: number of the column.
+#: src/blocks/table/index.js:90
+#, js-format
+msgid "Column %d"
+msgstr ""
+
+#: src/blocks/table/index.js:98
+msgid "First row is a heading"
+msgstr ""
+
+#: src/blocks/table/index.js:99
+msgid "Shade every second row"
+msgstr ""
+
+#: src/blocks/table/index.js:100
+msgid "Last column on the right"
+msgstr ""
+
+#: src/blocks/table/index.js:100
+msgid "Good for prices and numbers."
+msgstr ""
+
+#: src/blocks/table/index.js:101
+#: src/blocks/table/index.js:102
+#: src/builder/Inspector.js:19
+#: src/features/brand/BrandScreen.js:17
+msgid "Lines"
+msgstr ""
+
+#: src/blocks/table/index.js:112
+msgid "Table"
+msgstr ""
+
+#: src/blocks/text/index.js:11
+msgid "Write your message"
+msgstr ""
+
+#: src/blocks/text/index.js:38
+#: src/builder/Inspector.js:16
+#: src/builder/Inspector.js:133
+#: src/features/brand/BrandScreen.js:14
+#: src/features/subscribers/SubscriberFields.js:8
+msgid "Text"
+msgstr ""
+
+#: src/blocks/video/index.js:11
+#: src/builder/PreviewDialog.js:10
+msgid "Dark"
+msgstr ""
+
+#: src/blocks/video/index.js:12
+msgid "Light"
+msgstr ""
+
+#: src/blocks/video/index.js:20
+msgid "Choose a cover image"
+msgstr ""
+
+#: src/blocks/video/index.js:54
+msgid "Video address"
+msgstr ""
+
+#: src/blocks/video/index.js:55
+msgid "Inboxes do not play videos. The cover image opens this address."
+msgstr ""
+
+#: src/blocks/video/index.js:60
+msgid "Cover image"
+msgstr ""
+
+#: src/blocks/video/index.js:76
+#: src/blocks/video/index.js:77
+msgid "Play button"
+msgstr ""
+
+#: src/blocks/video/index.js:89
+msgid "Video"
+msgstr ""
+
+#: src/builder/Builder.js:131
+msgid "This block needs a plugin that is not active on this site."
+msgstr ""
+
+#: src/builder/Builder.js:154
+msgid "Block copied. Paste it with Ctrl+V."
+msgstr ""
+
+#: src/builder/Builder.js:154
+msgid "Row copied. Paste it with Ctrl+V."
+msgstr ""
+
+#: src/builder/Builder.js:166
+msgid "Version restored. Undo brings back what you had."
+msgstr ""
+
+#: src/builder/Builder.js:271
+msgid "This email could not be opened"
+msgstr ""
+
+#: src/builder/Builder.js:273
+#: src/builder/Toolbar.js:71
+msgid "Back to all emails"
+msgstr ""
+
+#: src/builder/Builder.js:281
+msgid "Opening the email"
+msgstr ""
+
+#: src/builder/Canvas.js:42
+#: src/builder/Extras.js:11
+msgid "Not on phones"
+msgstr ""
+
+#: src/builder/Canvas.js:43
+#: src/builder/Extras.js:12
+msgid "Only on phones"
+msgstr ""
+
+#: src/builder/Canvas.js:44
+msgid "Conditional"
+msgstr ""
+
+#: src/builder/Canvas.js:51
+msgid "Block of an inactive plugin"
+msgstr ""
+
+#: src/builder/Canvas.js:56
+msgid "This block belongs to a plugin that is not active"
+msgstr ""
+
+#: src/builder/Canvas.js:57
+msgid "It is not sent. Activate the plugin to use it again, or delete the block."
+msgstr ""
+
+#: src/builder/Canvas.js:60
+msgid "The settings of this block come back when its plugin is active again. Until then the block stays in the email and is left out when the email is sent."
+msgstr ""
+
+#: src/builder/Canvas.js:116
+msgid "Link address"
+msgstr ""
+
+#: src/builder/Canvas.js:120
+msgid "Select the words first, then add the link. Merge tags such as {{site_url}} work too."
+msgstr ""
+
+#: src/builder/Canvas.js:123
+msgid "Remove link"
+msgstr ""
+
+#: src/builder/Canvas.js:126
+msgid "Apply"
+msgstr ""
+
+#: src/builder/Canvas.js:140
+msgid "Insert a merge tag"
+msgstr ""
+
+#: src/builder/Canvas.js:172
+msgid "Italic"
+msgstr ""
+
+#: src/builder/Canvas.js:221
+#: src/builder/Canvas.js:281
+msgid "Drag to move"
+msgstr ""
+
+#: src/builder/Canvas.js:226
+#: src/builder/Canvas.js:284
+#: src/features/campaigns/CampaignsScreen.js:557
+#: src/features/emails/EmailsScreen.js:186
+msgid "Duplicate"
+msgstr ""
+
+#: src/builder/Canvas.js:227
+#: src/builder/Canvas.js:285
+#: src/builder/SavedTab.js:63
+#: src/builder/SavedTab.js:147
+#: src/features/campaigns/CampaignsScreen.js:558
+#: src/features/emails/EmailsScreen.js:211
+#: src/features/log/LogScreen.js:432
+#: src/features/subscribers/Segments.js:468
+#: src/features/subscribers/SubscribersScreen.js:465
+#: src/features/subscribers/SubscribersScreen.js:628
+#: src/features/templates/TemplatesScreen.js:247
+msgid "Delete"
+msgstr ""
+
+#: src/builder/Canvas.js:254
+msgid "Drop a block here"
+msgstr ""
+
+#: src/builder/Canvas.js:279
+#: src/builder/Canvas.js:280
+#: src/builder/Inspector.js:214
+#: src/builder/Inspector.js:229
+msgid "Row"
+msgstr ""
+
+#: src/builder/Canvas.js:416
+msgid "This email is empty"
+msgstr ""
+
+#: src/builder/Canvas.js:417
+msgid "Drag a block or a row here, or click one in the left panel."
+msgstr ""
+
+#: src/builder/Extras.js:10
+msgid "On every screen"
+msgstr ""
+
+#: src/builder/Extras.js:16
+msgid "has a value"
+msgstr ""
+
+#: src/builder/Extras.js:17
+#: src/features/subscribers/Segments.js:66
+#: src/features/subscribers/Segments.js:71
+msgid "is empty"
+msgstr ""
+
+#: src/builder/Extras.js:18
+#: src/features/subscribers/Segments.js:56
+#: src/features/subscribers/Segments.js:74
+#: src/features/subscribers/Segments.js:81
+#: src/features/subscribers/Segments.js:88
+msgid "is"
+msgstr ""
+
+#: src/builder/Extras.js:19
+#: src/features/subscribers/Segments.js:56
+#: src/features/subscribers/Segments.js:75
+#: src/features/subscribers/Segments.js:82
+msgid "is not"
+msgstr ""
+
+#: src/builder/Extras.js:20
+#: src/features/subscribers/Segments.js:61
+#: src/features/subscribers/Segments.js:76
+msgid "contains"
+msgstr ""
+
+#: src/builder/Extras.js:40
+msgid "Dark mode"
+msgstr ""
+
+#: src/builder/Extras.js:42
+msgid "Own colors in dark mode"
+msgstr ""
+
+#: src/builder/Extras.js:43
+msgid "Inboxes that support it use these colors when the reader has dark mode on. Other inboxes keep the normal colors."
+msgstr ""
+
+#: src/builder/Extras.js:63
+msgid "Always"
+msgstr ""
+
+#: src/builder/Extras.js:69
+#: src/features/pro/AutomationsPreview.js:61
+msgid "Condition"
+msgstr ""
+
+#: src/builder/Extras.js:71
+msgid "When it"
+msgstr ""
+
+#: src/builder/Extras.js:73
+#: src/features/subscribers/Segments.js:159
+msgid "Value"
+msgstr ""
+
+#: src/builder/Extras.js:73
+msgid "Upper and lower case count as the same."
+msgstr ""
+
+#: src/builder/Extras.js:82
+#: src/builder/Extras.js:108
+msgid "Screens"
+msgstr ""
+
+#: src/builder/Extras.js:83
+msgid "Show this row"
+msgstr ""
+
+#: src/builder/Extras.js:85
+msgid "Own spacing on phones"
+msgstr ""
+
+#: src/builder/Extras.js:86
+msgid "A different space above and below this row on small screens."
+msgstr ""
+
+#: src/builder/Extras.js:91
+msgid "Above and below on phones"
+msgstr ""
+
+#: src/builder/Extras.js:97
+msgid "Send this row"
+msgstr ""
+
+#: src/builder/Extras.js:98
+msgid "Choose a merge tag to send the row only to some people. The preview always shows it."
+msgstr ""
+
+#: src/builder/Extras.js:109
+msgid "Show this block"
+msgstr ""
+
+#: src/builder/Extras.js:112
+msgid "Own text size on phones"
+msgstr ""
+
+#: src/builder/Extras.js:115
+msgid "Text size on phones"
+msgstr ""
+
+#: src/builder/Extras.js:116
+msgid "Switch the canvas to the phone size to see it."
+msgstr ""
+
+#: src/builder/Extras.js:129
+msgid "Send this block"
+msgstr ""
+
+#: src/builder/Extras.js:130
+msgid "Choose a merge tag to send the block only to some people. The preview always shows it."
+msgstr ""
+
+#: src/builder/Extras.js:146
+msgid "Saved. It is in the Saved tab on the left."
+msgstr ""
+
+#: src/builder/Extras.js:157
+#: src/builder/SavedTab.js:140
+#: src/features/campaigns/CampaignsScreen.js:98
+#: src/features/emails/EmailsScreen.js:153
+#: src/features/subscribers/Segments.js:64
+#: src/features/subscribers/Segments.js:292
+#: src/features/subscribers/SubscriberFields.js:86
+#: src/features/subscribers/SubscribersScreen.js:540
+msgid "Name"
+msgstr ""
+
+#: src/builder/Extras.js:160
+msgid "Footer row"
+msgstr ""
+
+#: src/builder/Extras.js:160
+msgid "Main button"
+msgstr ""
+
+#: src/builder/Extras.js:161
+msgid "Saved for every email of this site. Later changes here do not change the saved copy."
+msgstr ""
+
+#: src/builder/Extras.js:164
+#: src/builder/Toolbar.js:19
+msgid "Saving"
+msgstr ""
+
+#: src/builder/Extras.js:164
+#: src/builder/SavedTab.js:135
+#: src/builder/Toolbar.js:101
+msgid "Save"
+msgstr ""
+
+#: src/builder/Extras.js:174
+msgid "Reuse"
+msgstr ""
+
+#: src/builder/Extras.js:177
+msgid "Save for later"
+msgstr ""
+
+#: src/builder/Extras.js:180
+#: src/features/subscribers/SignupForm.js:295
+msgid "Copy"
+msgstr ""
+
+#: src/builder/Extras.js:186
+msgid "Paste a copy with Ctrl+V or from the Saved tab, in this email or another one."
+msgstr ""
+
+#: src/builder/HistoryDialog.js:45
+msgid "Loading the versions"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:51
+msgid "No earlier version yet"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:52
+msgid "A version is kept when you press Save, and every few minutes while you work."
+msgstr ""
+
+#: src/builder/HistoryDialog.js:70
+msgid "Version preview"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:72
+#: src/builder/PreviewDialog.js:36
+#: src/features/site-emails/SiteEmailsScreen.js:32
+msgid "Building the preview"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:82
+#: src/builder/Toolbar.js:93
+msgid "Versions"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:86
+msgid "Restoring is one step. Undo brings back what you have now."
+msgstr ""
+
+#: src/builder/HistoryDialog.js:87
+#: src/builder/SavedTab.js:133
+#: src/design-system/overlays.js:115
+#: src/features/brand/BrandScreen.js:80
+#: src/features/campaigns/CampaignsScreen.js:91
+#: src/features/campaigns/CampaignsScreen.js:163
+#: src/features/campaigns/CampaignsScreen.js:206
+#: src/features/site-emails/SiteEmailsScreen.js:90
+#: src/features/subscribers/Segments.js:285
+#: src/features/subscribers/SubscribersScreen.js:54
+#: src/features/subscribers/SubscribersScreen.js:160
+#: src/features/subscribers/SubscribersScreen.js:533
+#: src/features/templates/TemplateDialog.js:40
+msgid "Cancel"
+msgstr ""
+
+#: src/builder/HistoryDialog.js:96
+msgid "Restore this version"
+msgstr ""
+
+#: src/builder/Inspector.js:13
+#: src/features/brand/BrandScreen.js:11
+msgid "Page background"
+msgstr ""
+
+#: src/builder/Inspector.js:14
+#: src/features/brand/BrandScreen.js:12
+msgid "Content background"
+msgstr ""
+
+#: src/builder/Inspector.js:15
+#: src/features/brand/BrandScreen.js:13
+msgid "Tint background"
+msgstr ""
+
+#: src/builder/Inspector.js:17
+#: src/builder/Inspector.js:25
+#: src/features/brand/BrandScreen.js:15
+msgid "Accent"
+msgstr ""
+
+#: src/builder/Inspector.js:18
+#: src/features/brand/BrandScreen.js:16
+msgid "Text on accent"
+msgstr ""
+
+#: src/builder/Inspector.js:23
+msgid "Plain"
+msgstr ""
+
+#: src/builder/Inspector.js:24
+msgid "Tint"
+msgstr ""
+
+#: src/builder/Inspector.js:26
+msgid "Custom"
+msgstr ""
+
+#: src/builder/Inspector.js:40
+msgid "Inbox"
+msgstr ""
+
+#: src/builder/Inspector.js:42
+#: src/builder/PreviewDialog.js:59
+#: src/features/campaigns/CampaignsScreen.js:100
+#: src/features/campaigns/CampaignsScreen.js:267
+#: src/features/emails/EmailsScreen.js:154
+#: src/features/log/LogScreen.js:248
+#: src/features/log/LogScreen.js:371
+#: src/features/site-emails/SiteEmailsScreen.js:55
+msgid "Subject"
+msgstr ""
+
+#: src/builder/Inspector.js:48
+msgid "Preview text"
+msgstr ""
+
+#: src/builder/Inspector.js:49
+msgid "Shown after the subject in most inboxes."
+msgstr ""
+
+#: src/builder/Inspector.js:54
+#: src/features/settings/SettingsScreen.js:104
+msgid "Sender"
+msgstr ""
+
+#: src/builder/Inspector.js:55
+#: src/features/settings/SettingsScreen.js:106
+msgid "From name"
+msgstr ""
+
+#: src/builder/Inspector.js:56
+msgid "From address"
+msgstr ""
+
+#: src/builder/Inspector.js:58
+msgid "Reply-to address"
+msgstr ""
+
+#: src/builder/Inspector.js:59
+msgid "Only for this email. Leave a field empty to use the sender from Settings. An address that is not complete is not saved."
+msgstr ""
+
+#: src/builder/Inspector.js:64
+#: src/features/settings/SettingsScreen.js:172
+msgid "Tracking"
+msgstr ""
+
+#: src/builder/Inspector.js:66
+msgid "Count opens and clicks"
+msgstr ""
+
+#: src/builder/Inspector.js:67
+msgid "Switch this off for an email that should go out untouched. Counting itself is switched on under Settings."
+msgstr ""
+
+#: src/builder/Inspector.js:72
+msgid "Look"
+msgstr ""
+
+#: src/builder/Inspector.js:91
+msgid "A look sets all seven colors at once. You can still change each one below."
+msgstr ""
+
+#: src/builder/Inspector.js:93
+msgid "Type and size"
+msgstr ""
+
+#: src/builder/Inspector.js:94
+#: src/features/brand/BrandScreen.js:247
+msgid "Font"
+msgstr ""
+
+#: src/builder/Inspector.js:96
+msgid "Email width"
+msgstr ""
+
+#: src/builder/Inspector.js:104
+msgid "Colors"
+msgstr ""
+
+#: src/builder/Inspector.js:126
+#: src/builder/Inspector.js:132
+msgid "Background"
+msgstr ""
+
+#: src/builder/Inspector.js:155
+msgid "First column width"
+msgstr ""
+
+#: src/builder/Inspector.js:166
+msgid "Columns go below each other on phones."
+msgstr ""
+
+#: src/builder/Inspector.js:172
+msgid "Spacing"
+msgstr ""
+
+#: src/builder/Inspector.js:173
+msgid "Above and below"
+msgstr ""
+
+#: src/builder/Inspector.js:175
+msgid "Left and right"
+msgstr ""
+
+#: src/builder/Inspector.js:176
+msgid "Phones use at most 20 px."
+msgstr ""
+
+#: src/builder/Inspector.js:191
+msgid "Selection"
+msgstr ""
+
+#: src/builder/LeftPanel.js:11
+msgid "Add"
+msgstr ""
+
+#: src/builder/LeftPanel.js:12
+msgid "Layers"
+msgstr ""
+
+#: src/builder/LeftPanel.js:13
+#: src/builder/Toolbar.js:18
+msgid "Saved"
+msgstr ""
+
+#: src/builder/LeftPanel.js:42
+#: src/builder/SavedTab.js:12
+msgid "Blocks"
+msgstr ""
+
+#: src/builder/LeftPanel.js:73
+msgid "Drag a tile into the email, or click it to add it below what is selected."
+msgstr ""
+
+#: src/builder/LeftPanel.js:86
+msgid "Nothing here yet. Add a block to start."
+msgstr ""
+
+#. translators: %d: position of the row in the email.
+#: src/builder/LeftPanel.js:102
+#, js-format
+msgid "Row %d"
+msgstr ""
+
+#. translators: %d: number of columns.
+#: src/builder/LeftPanel.js:109
+#, js-format
+msgid "%d column"
+msgid_plural "%d columns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/builder/LeftPanel.js:140
+msgid "Blocks and layers"
+msgstr ""
+
+#: src/builder/LeftPanel.js:142
+msgid "Panel"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:8
+#: src/builder/Toolbar.js:13
+#: src/features/site-emails/SiteEmailsScreen.js:9
+msgid "Desktop"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:9
+#: src/builder/Toolbar.js:14
+#: src/features/site-emails/SiteEmailsScreen.js:10
+msgid "Mobile"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:11
+#: src/features/log/LogScreen.js:68
+#: src/features/site-emails/SiteEmailsScreen.js:11
+msgid "Plain text"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:46
+#: src/features/site-emails/SiteEmailsScreen.js:42
+msgid "Email preview"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:55
+#: src/builder/Toolbar.js:95
+#: src/features/site-emails/SiteEmailsScreen.js:227
+#: src/features/subscribers/SignupForm.js:278
+msgid "Preview"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:55
+#: src/features/log/LogScreen.js:102
+#: src/features/log/LogScreen.js:413
+#: src/features/site-emails/SiteEmailsScreen.js:51
+#: src/features/subscribers/SubscribersScreen.js:707
+msgid "View"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:60
+#: src/features/log/LogScreen.js:100
+#: src/features/log/LogScreen.js:389
+#: src/features/site-emails/SiteEmailsScreen.js:56
+msgid "(no subject)"
+msgstr ""
+
+#. translators: 1: size of the email in kilobytes, 2: size limit in kilobytes.
+#: src/builder/PreviewDialog.js:65
+#, js-format
+msgid "%1$s of %2$s KB"
+msgstr ""
+
+#: src/builder/PreviewDialog.js:75
+msgid "How the email looks in an inbox that uses your dark colors. Some inboxes change colors on their own."
+msgstr ""
+
+#: src/builder/PreviewDialog.js:76
+msgid "This email has no own dark colors yet. Turn on \"Dark mode\" in the email settings to choose them."
+msgstr ""
+
+#: src/builder/SavedTab.js:45
+#: src/features/campaigns/CampaignsScreen.js:504
+#: src/features/campaigns/CampaignsScreen.js:533
+#: src/features/emails/EmailsScreen.js:158
+#: src/features/emails/EmailsScreen.js:174
+#: src/features/log/LogScreen.js:378
+#: src/features/log/LogScreen.js:404
+#: src/features/subscribers/Segments.js:421
+#: src/features/subscribers/Segments.js:450
+#: src/features/subscribers/SubscriberFields.js:89
+#: src/features/subscribers/SubscribersScreen.js:410
+#: src/features/subscribers/SubscribersScreen.js:428
+#: src/features/subscribers/SubscribersScreen.js:595
+#: src/features/subscribers/SubscribersScreen.js:610
+msgid "Actions"
+msgstr ""
+
+#: src/builder/SavedTab.js:54
+#: src/builder/SavedTab.js:129
+#: src/features/templates/TemplatesScreen.js:230
+msgid "Rename"
+msgstr ""
+
+#: src/builder/SavedTab.js:95
+msgid "Paste the copied row"
+msgstr ""
+
+#: src/builder/SavedTab.js:95
+msgid "Paste the copied block"
+msgstr ""
+
+#: src/builder/SavedTab.js:97
+msgid "Copy a row or a block in its settings, then paste it here or with Ctrl+V."
+msgstr ""
+
+#: src/builder/SavedTab.js:98
+msgid "Loading"
+msgstr ""
+
+#: src/builder/SavedTab.js:99
+msgid "Nothing saved yet. Select a row or a block and choose \"Save for later\" in its settings."
+msgstr ""
+
+#: src/builder/SavedTab.js:126
+msgid "Click to add it below what is selected, or drag it into the email."
+msgstr ""
+
+#: src/builder/SavedTab.js:145
+msgid "Delete this saved item?"
+msgstr ""
+
+#: src/builder/SavedTab.js:146
+msgid "Emails that already use it keep their copy."
+msgstr ""
+
+#: src/builder/Toolbar.js:20
+msgid "Unsaved changes"
+msgstr ""
+
+#: src/builder/Toolbar.js:21
+msgid "Could not save"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/builder/Toolbar.js:35
+#: src/features/campaigns/CampaignsScreen.js:150
+#: src/features/site-emails/SiteEmailsScreen.js:77
+#, js-format
+msgid "Test sent to %s"
+msgstr ""
+
+#: src/builder/Toolbar.js:46
+msgid "Send a test to"
+msgstr ""
+
+#: src/builder/Toolbar.js:49
+msgid "Merge tags are filled with sample values. The email goes out as it looks now, saved or not."
+msgstr ""
+
+#: src/builder/Toolbar.js:52
+#: src/features/campaigns/CampaignsScreen.js:15
+msgid "Sending"
+msgstr ""
+
+#: src/builder/Toolbar.js:52
+#: src/builder/Toolbar.js:97
+#: src/features/campaigns/CampaignsScreen.js:165
+#: src/features/site-emails/SiteEmailsScreen.js:92
+msgid "Send test"
+msgstr ""
+
+#: src/builder/Toolbar.js:71
+msgid "Back to site emails"
+msgstr ""
+
+#: src/builder/Toolbar.js:75
+msgid "Email name"
+msgstr ""
+
+#: src/builder/Toolbar.js:84
+msgid "Screen size"
+msgstr ""
+
+#: src/builder/Toolbar.js:86
+msgid "Undo"
+msgstr ""
+
+#: src/builder/Toolbar.js:87
+msgid "Redo"
+msgstr ""
+
+#: src/builder/Toolbar.js:89
+msgid "Size of the email as last saved. Some inboxes cut off emails above the limit."
+msgstr ""
+
+#: src/builder/Toolbar.js:100
+msgid "Saves and keeps a version you can go back to"
+msgstr ""
+
+#: src/builder/Toolbar.js:103
+#: src/features/site-emails/SiteEmailsScreen.js:232
+msgid "More actions"
+msgstr ""
+
+#: src/builder/Toolbar.js:112
+#: src/features/emails/EmailsScreen.js:194
+#: src/features/templates/TemplateDialog.js:36
+#: src/features/templates/TemplateDialog.js:42
+msgid "Save as template"
+msgstr ""
+
+#: src/builder/Toolbar.js:132
+#: src/features/pro/ExportPreview.js:15
+msgid "Export code"
+msgstr ""
+
+#: src/design-system/controls.js:152
+msgid "Automatic"
+msgstr ""
+
+#: src/design-system/controls.js:158
+msgid "Use the automatic color"
+msgstr ""
+
+#: src/design-system/controls.js:183
+#: src/integrations/woocommerce/products.js:31
+msgid "Left"
+msgstr ""
+
+#: src/design-system/controls.js:184
+#: src/integrations/woocommerce/products.js:32
+msgid "Center"
+msgstr ""
+
+#: src/design-system/controls.js:185
+msgid "Right"
+msgstr ""
+
+#: src/design-system/controls.js:190
+#: src/design-system/controls.js:191
+#: src/integrations/woocommerce/products.js:215
+#: src/integrations/woocommerce/products.js:216
+msgid "Alignment"
+msgstr ""
+
+#: src/design-system/overlays.js:99
+#: src/features/campaigns/CampaignsScreen.js:259
+msgid "Close"
+msgstr ""
+
+#: src/design-system/pager.js:66
+msgid "Pages"
+msgstr ""
+
+#. translators: 1: number of the first item shown, 2: number of the last item shown, 3: number of all items.
+#: src/design-system/pager.js:70
+#, js-format
+msgid "%1$s to %2$s of %3$s"
+msgstr ""
+
+#: src/design-system/pager.js:77
+msgid "Per page"
+msgstr ""
+
+#: src/design-system/pager.js:88
+msgid "Previous page"
+msgstr ""
+
+#. translators: %d: page number.
+#: src/design-system/pager.js:102
+#, js-format
+msgid "Page %d"
+msgstr ""
+
+#: src/design-system/pager.js:110
+msgid "Next page"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:21
+msgid "Only people who may manage Smarto Email can choose the lists of this form."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:24
+msgid "You have no lists yet. People who sign up are added to your subscribers without a list."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:52
+#: src/features/subscribers/SignupForm.js:234
+msgid "Let people choose the lists"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:53
+#: src/features/subscribers/SignupForm.js:235
+msgid "Shows a tick box for each list. All are ticked at first."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:59
+#: src/editor-blocks/form/index.js:63
+#: src/features/subscribers/SignupForm.js:161
+#: src/features/subscribers/SignupForm.js:162
+#: src/features/subscribers/SubscribersScreen.js:672
+msgid "Fields"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:66
+#: src/features/subscribers/SignupForm.js:10
+msgid "Email address only"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:67
+#: src/features/subscribers/SignupForm.js:11
+msgid "First name and email address"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:68
+#: src/features/subscribers/SignupForm.js:12
+msgid "First name, last name and email address"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:74
+#: src/features/subscribers/SignupForm.js:164
+msgid "Show labels above the fields"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:78
+#: src/features/subscribers/SignupForm.js:171
+msgid "Label of the email field"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:79
+#: src/features/subscribers/SignupForm.js:178
+msgid "Label of the first name"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:80
+#: src/features/subscribers/SignupForm.js:186
+msgid "Label of the last name"
+msgstr ""
+
+#. translators: %s: name of a field.
+#: src/editor-blocks/form/index.js:87
+#, js-format
+msgid "Also ask for: %s"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:95
+#: src/features/subscribers/SignupForm.js:209
+msgid "Texts"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:96
+#: src/features/subscribers/SignupForm.js:210
+msgid "Title"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:97
+#: src/features/subscribers/SignupForm.js:211
+msgid "Text under the title"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:98
+#: src/editor-blocks/form/index.js:151
+#: src/features/subscribers/SignupForm.js:213
+#: src/features/subscribers/SignupForm.js:269
+msgid "Button text"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:101
+#: src/features/subscribers/SignupForm.js:215
+msgid "Message after signing up"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:103
+msgid "Leave empty for the usual message, which says to check the inbox when a confirmation email is sent."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:106
+#: src/features/subscribers/SignupForm.js:243
+msgid "Consent"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:109
+#: src/features/subscribers/SignupForm.js:245
+msgid "Text of the tick box"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:110
+#: src/features/subscribers/SignupForm.js:246
+msgid "With a text here, people must tick the box before they can subscribe. Leave empty for no tick box."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:117
+#: src/features/subscribers/SignupForm.js:254
+msgid "Link to the privacy policy"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:118
+msgid "Uses the privacy policy page chosen under Settings, Privacy."
+msgstr ""
+
+#: src/editor-blocks/form/index.js:130
+msgid "Fields and button in one row"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:131
+msgid "Fields and button under each other"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:138
+#: src/features/subscribers/SignupForm.js:271
+msgid "Rounded corners"
+msgstr ""
+
+#: src/editor-blocks/form/index.js:147
+msgid "Button colors"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:25
+#: src/features/brand/BrandScreen.js:219
+msgid "Choose a logo"
+msgstr ""
+
+#. translators: %d: number of emails.
+#: src/features/brand/BrandScreen.js:40
+#: src/features/emails/EmailsScreen.js:120
+#, js-format
+msgid "%d email"
+msgid_plural "%d emails"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of emails.
+#: src/features/brand/BrandScreen.js:65
+#, js-format
+msgid "Brand applied to %d email"
+msgid_plural "Brand applied to %d emails"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/brand/BrandScreen.js:76
+msgid "Apply the brand to emails"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:82
+msgid "Applying"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:82
+msgid "Apply brand"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:87
+msgid "Sets the saved colors and font, and swaps an earlier logo for the current one. Each changed email keeps a version from before, so you can go back in the builder."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:88
+msgid "Counting emails"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:92
+msgid "Which emails"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:96
+msgid "Emails that use the look \"Your brand\""
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:97
+msgid "All emails and site email designs"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:102
+msgid "Also replace the links of Social links blocks"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:103
+msgid "Every Social links block in these emails gets the links saved here."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:117
+msgid "Your company"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:124
+msgid "Someone asked for a new password for your account."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:164
+msgid "Brand saved"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:178
+msgid "Set your logo, colors and company details once. Site emails and new emails start from them."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:181
+msgid "Save the brand first"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:182
+msgid "Apply to emails"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:185
+msgid "Save brand"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:191
+msgid "Loading your brand"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:197
+msgid "Company"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:200
+msgid "Left empty, the site name is used."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:206
+msgid "Postal address"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:207
+msgid "Shown in the footer. Marketing emails must carry one in many countries."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:214
+msgid "Logo"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:219
+msgid "Replace logo"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:223
+msgid "Remove logo"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:230
+msgid "Logo width"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:232
+msgid "Text for when the image is not shown"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:241
+msgid "Colors and type"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:254
+msgid "A new Social links block starts with these."
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:278
+msgid "Sample"
+msgstr ""
+
+#: src/features/brand/BrandScreen.js:280
+msgid "Emails you already designed keep their own colors until you choose \"Apply to emails\", or pick \"Your brand\" in the builder."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:13
+msgid "Draft"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:14
+msgid "Scheduled"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:16
+msgid "Paused"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:17
+#: src/features/campaigns/CampaignsScreen.js:281
+#: src/features/campaigns/CampaignsScreen.js:501
+#: src/features/log/LogScreen.js:44
+#: src/features/log/LogScreen.js:235
+#: src/features/log/LogScreen.js:271
+msgid "Sent"
+msgstr ""
+
+#. translators: %d: number of people.
+#: src/features/campaigns/CampaignsScreen.js:26
+#, js-format
+msgid "%d person"
+msgid_plural "%d people"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/campaigns/CampaignsScreen.js:74
+msgid "Campaign saved"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:74
+msgid "Campaign added"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:81
+msgid "Choose an email"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:81
+#: src/features/emails/EmailsScreen.js:129
+#: src/features/site-emails/SiteEmailsScreen.js:186
+msgid "Loading emails"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:82
+#: src/features/emails/EmailsScreen.js:166
+msgid "(no name)"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:87
+msgid "Edit campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:87
+#: src/features/campaigns/CampaignsScreen.js:477
+#: src/features/campaigns/CampaignsScreen.js:490
+msgid "New campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:93
+msgid "Save campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:93
+msgid "Add campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:98
+#: src/features/subscribers/Segments.js:292
+#: src/features/subscribers/SubscribersScreen.js:541
+msgid "Only you see this."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:101
+msgid "What people see in their inbox. Merge tags such as {{first_name}} work here."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:106
+msgid "Email design"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:107
+msgid "You have no emails yet. Design one under Emails first."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:107
+msgid "The design is read when the campaign starts, so later changes to it still count."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:113
+#: src/features/site-emails/SiteEmailsScreen.js:98
+msgid "Send to"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:114
+msgid "With no list chosen, the campaign goes to every subscribed person."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:115
+msgid "You have no lists, so the campaign goes to every subscribed person."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:122
+#: src/features/subscribers/Segments.js:418
+#: src/features/subscribers/SubscribersScreen.js:341
+msgid "Segment"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:123
+msgid "With a segment, only the people who fit its rules when the campaign starts get the email."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:124
+#: src/features/subscribers/SubscribersScreen.js:348
+msgid "No segment"
+msgstr ""
+
+#. translators: 1: name of the segment, 2: number of people in it.
+#: src/features/campaigns/CampaignsScreen.js:128
+#, js-format
+msgid "%1$s (%2$s subscribed)"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:172
+msgid "Send the test to"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:173
+msgid "The test goes to this address only and does not count in the report."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:193
+msgid "Campaign scheduled"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:202
+msgid "Schedule campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:208
+#: src/features/campaigns/CampaignsScreen.js:552
+msgid "Schedule"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:215
+msgid "Start sending at"
+msgstr ""
+
+#. translators: %s: name of the time zone of the site, for example Europe/Berlin.
+#: src/features/campaigns/CampaignsScreen.js:218
+#, js-format
+msgid "In the time of your site (%s). People who subscribe before then get it too."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:257
+#: src/features/pro/AutomationsPreview.js:22
+msgid "Report"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:262
+msgid "Loading report"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:271
+msgid "Started"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:272
+#: src/features/campaigns/CampaignsScreen.js:276
+msgid "Not yet"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:275
+msgid "Finished"
+msgstr ""
+
+#. translators: %d: number of emails.
+#: src/features/campaigns/CampaignsScreen.js:281
+#, js-format
+msgid "of %d"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:282
+#: src/features/campaigns/CampaignsScreen.js:313
+#: src/features/log/LogScreen.js:44
+#: src/features/log/LogScreen.js:235
+#: src/features/log/LogScreen.js:272
+msgid "Failed"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:283
+#: src/features/campaigns/CampaignsScreen.js:502
+msgid "Opened"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:284
+#: src/features/campaigns/CampaignsScreen.js:503
+msgid "Clicked"
+msgstr ""
+
+#. translators: %s: number of people.
+#: src/features/campaigns/CampaignsScreen.js:292
+#, js-format
+msgid "%s left out because they unsubscribed or were deleted before their turn."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:300
+msgid "Opens and clicks are not counted right now. Turn on the email log and tracking in Settings before you send to see them here."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:301
+#: src/features/log/LogScreen.js:82
+#: src/features/log/LogScreen.js:302
+#: src/features/subscribers/SignupForm.js:300
+msgid "Open Settings"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:305
+msgid "Opens are an estimate. Some mail apps hide them and others open every email on their own."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:309
+msgid "See the clicks of each link in this campaign."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:318
+msgid "What went wrong"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:325
+msgid "The site could not send it."
+msgstr ""
+
+#. translators: %d: number of failed emails shown.
+#: src/features/campaigns/CampaignsScreen.js:334
+#, js-format
+msgid "The first %d are shown. The email log has them all."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:363
+msgid "Sending progress"
+msgstr ""
+
+#. translators: %d: number of emails.
+#: src/features/campaigns/CampaignsScreen.js:371
+#, js-format
+msgid "%d failed"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:445
+msgid "Add a subject first."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:448
+msgid "Choose an email design first."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:451
+msgid "Nobody is subscribed on the lists of this campaign yet."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:474
+msgid "Send one of your emails to your subscribers, now or at a time you choose."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:483
+msgid "Loading campaigns"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:487
+msgid "No campaigns yet"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:488
+msgid "A campaign sends one of your email designs to your subscribers. Design the email under Emails, then set up the campaign here."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:499
+#: src/features/log/LogScreen.js:19
+msgid "Campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:517
+#: src/features/emails/EmailsScreen.js:169
+msgid "No subject yet"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:548
+#: src/features/emails/EmailsScreen.js:178
+#: src/features/subscribers/Segments.js:459
+#: src/features/subscribers/SubscribersScreen.js:437
+#: src/features/subscribers/SubscribersScreen.js:619
+msgid "Edit"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:549
+msgid "See report"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:551
+#: src/features/campaigns/CampaignsScreen.js:607
+msgid "Send now"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:553
+msgid "Cancel schedule"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:553
+msgid "Schedule cancelled. The campaign is a draft again."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:554
+msgid "Pause"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:554
+msgid "Campaign paused"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:555
+msgid "Go on sending"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:555
+msgid "Campaign is sending again"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:556
+msgid "Try failed again"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:556
+msgid "Trying the failed emails again"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:557
+msgid "Campaign duplicated"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:600
+msgid "Send this campaign now?"
+msgstr ""
+
+#. translators: 1: name of the campaign, 2: number of people.
+#: src/features/campaigns/CampaignsScreen.js:603
+#, js-format
+msgid "\"%1$s\" goes to %2$s. Sending starts within a minute and cannot be taken back for emails that already left."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:609
+msgid "Campaign is sending"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:615
+msgid "Delete this campaign?"
+msgstr ""
+
+#. translators: %s: name of the campaign.
+#: src/features/campaigns/CampaignsScreen.js:618
+#, js-format
+msgid "\"%s\" and its report will be deleted for good. Emails that were already sent stay in the email log."
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:620
+msgid "Delete campaign"
+msgstr ""
+
+#: src/features/campaigns/CampaignsScreen.js:622
+msgid "Campaign deleted"
+msgstr ""
+
+#. translators: %s: number of emails.
+#: src/features/emails/EmailsScreen.js:18
+#, js-format
+msgid "%s sent"
+msgstr ""
+
+#. translators: %d: percentage of the emails.
+#: src/features/emails/EmailsScreen.js:21
+#, js-format
+msgid "%d%% opened"
+msgstr ""
+
+#. translators: %d: percentage of the emails.
+#: src/features/emails/EmailsScreen.js:23
+#, js-format
+msgid "%d%% clicked"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:64
+msgid "Email duplicated"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:82
+msgid "Email deleted"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:99
+msgid "Every email you design is kept here."
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:102
+#: src/features/emails/EmailsScreen.js:136
+msgid "New email"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:111
+#: src/features/emails/EmailsScreen.js:112
+msgid "Search emails"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:133
+msgid "No emails yet"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:134
+msgid "Start from a template or a blank page. Your design saves as you work."
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:143
+msgid "No email matches that search"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:144
+msgid "Search looks at email names. Try a shorter word."
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:145
+msgid "Clear search"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:155
+msgid "Results"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:156
+#: src/features/site-emails/SiteEmailsScreen.js:216
+msgid "Edited"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:170
+msgid "Not sent yet"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:202
+#: src/features/templates/TemplatesScreen.js:238
+msgid "Download as a file"
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:229
+msgid "Delete this email?"
+msgstr ""
+
+#. translators: %s: name of the email.
+#: src/features/emails/EmailsScreen.js:232
+#, js-format
+msgid "\"%s\" will be deleted for good. This cannot be undone."
+msgstr ""
+
+#: src/features/emails/EmailsScreen.js:234
+msgid "Delete email"
+msgstr ""
+
+#: src/features/log/LogScreen.js:13
+msgid "WordPress email"
+msgstr ""
+
+#: src/features/log/LogScreen.js:14
+msgid "WooCommerce email"
+msgstr ""
+
+#: src/features/log/LogScreen.js:15
+msgid "Plain email, designed"
+msgstr ""
+
+#: src/features/log/LogScreen.js:16
+msgid "Test"
+msgstr ""
+
+#: src/features/log/LogScreen.js:17
+msgid "Sent again"
+msgstr ""
+
+#: src/features/log/LogScreen.js:18
+msgid "Alert"
+msgstr ""
+
+#: src/features/log/LogScreen.js:20
+msgid "Confirmation"
+msgstr ""
+
+#: src/features/log/LogScreen.js:21
+msgid "Automation"
+msgstr ""
+
+#: src/features/log/LogScreen.js:32
+msgid "Goes along when you send the email again."
+msgstr ""
+
+#: src/features/log/LogScreen.js:35
+msgid "No longer on the server, so \"Send again\" sends the email without it."
+msgstr ""
+
+#. translators: 1: number of files still there, 2: number of attachments.
+#: src/features/log/LogScreen.js:38
+#, js-format
+msgid "%1$d of %2$d are still on the server and go along when you send the email again."
+msgstr ""
+
+#: src/features/log/LogScreen.js:70
+msgid "Headers"
+msgstr ""
+
+#: src/features/log/LogScreen.js:72
+msgid "Loading the email"
+msgstr ""
+
+#: src/features/log/LogScreen.js:76
+msgid "This email has no extra headers."
+msgstr ""
+
+#: src/features/log/LogScreen.js:80
+msgid "The content was not kept"
+msgstr ""
+
+#: src/features/log/LogScreen.js:81
+msgid "The log keeps who, what subject and the result. To also see and send again the emails from now on, switch on \"Keep the content of emails\" in Settings."
+msgstr ""
+
+#: src/features/log/LogScreen.js:92
+msgid "Email content"
+msgstr ""
+
+#: src/features/log/LogScreen.js:107
+#: src/features/log/LogScreen.js:422
+msgid "Send again"
+msgstr ""
+
+#: src/features/log/LogScreen.js:115
+#: src/features/log/LogScreen.js:246
+#: src/features/log/LogScreen.js:309
+#: src/features/log/LogScreen.js:370
+msgid "Result"
+msgstr ""
+
+#: src/features/log/LogScreen.js:121
+#: src/features/log/LogScreen.js:247
+#: src/features/log/LogScreen.js:372
+msgid "To"
+msgstr ""
+
+#: src/features/log/LogScreen.js:126
+#: src/features/log/LogScreen.js:249
+msgid "From"
+msgstr ""
+
+#: src/features/log/LogScreen.js:131
+#: src/features/log/LogScreen.js:377
+msgid "Time"
+msgstr ""
+
+#: src/features/log/LogScreen.js:135
+#: src/features/log/LogScreen.js:250
+#: src/features/log/LogScreen.js:373
+msgid "Source"
+msgstr ""
+
+#: src/features/log/LogScreen.js:140
+#: src/features/log/LogScreen.js:252
+msgid "Attachments"
+msgstr ""
+
+#: src/features/log/LogScreen.js:149
+#: src/features/log/LogScreen.js:251
+msgid "Reason"
+msgstr ""
+
+#: src/features/log/LogScreen.js:156
+msgid "See when this email was opened and which links were clicked."
+msgstr ""
+
+#. translators: 1: recipient addresses, 2: number of attachments.
+#: src/features/log/LogScreen.js:218
+#, js-format
+msgid "Sent again to %1$s, without %2$d attachment that is no longer on the server"
+msgid_plural "Sent again to %1$s, without %2$d attachments that are no longer on the server"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: recipient addresses.
+#: src/features/log/LogScreen.js:223
+#, js-format
+msgid "Sent again to %s"
+msgstr ""
+
+#: src/features/log/LogScreen.js:245
+msgid "Time (UTC)"
+msgstr ""
+
+#. translators: %d: number of log entries.
+#: src/features/log/LogScreen.js:259
+#, js-format
+msgid "Downloaded the newest %d entries"
+msgstr ""
+
+#. translators: %d: number of log entries.
+#: src/features/log/LogScreen.js:261
+#, js-format
+msgid "Downloaded %d entry"
+msgid_plural "Downloaded %d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/log/LogScreen.js:285
+msgid "Every email this site sends, and whether it went out."
+msgstr ""
+
+#: src/features/log/LogScreen.js:290
+msgid "Download as CSV"
+msgstr ""
+
+#: src/features/log/LogScreen.js:292
+#: src/features/log/LogScreen.js:468
+msgid "Delete all entries"
+msgstr ""
+
+#: src/features/log/LogScreen.js:300
+msgid "The log is switched off."
+msgstr ""
+
+#: src/features/log/LogScreen.js:300
+msgid "New emails are not written down until you switch it on in Settings."
+msgstr ""
+
+#: src/features/log/LogScreen.js:320
+#: src/features/log/LogScreen.js:321
+msgid "Search subject or recipient"
+msgstr ""
+
+#. translators: %d: number of log entries.
+#: src/features/log/LogScreen.js:329
+#, js-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/log/LogScreen.js:338
+msgid "Loading the log"
+msgstr ""
+
+#: src/features/log/LogScreen.js:342
+msgid "No emails logged yet"
+msgstr ""
+
+#: src/features/log/LogScreen.js:345
+msgid "The next email this site sends shows up here: a password reset, a comment notice, an order email or a test."
+msgstr ""
+
+#: src/features/log/LogScreen.js:346
+msgid "Switch the log on in Settings to see what your site sends."
+msgstr ""
+
+#: src/features/log/LogScreen.js:353
+msgid "No entry matches"
+msgstr ""
+
+#: src/features/log/LogScreen.js:354
+msgid "Search looks at subjects and recipient addresses. Try a shorter word or another filter."
+msgstr ""
+
+#: src/features/log/LogScreen.js:361
+msgid "Show all entries"
+msgstr ""
+
+#: src/features/log/LogScreen.js:452
+msgid "Delete this entry?"
+msgstr ""
+
+#: src/features/log/LogScreen.js:453
+msgid "Only the log entry is deleted. The email itself was already handled."
+msgstr ""
+
+#: src/features/log/LogScreen.js:454
+msgid "Delete entry"
+msgstr ""
+
+#: src/features/log/LogScreen.js:457
+msgid "Entry deleted"
+msgstr ""
+
+#: src/features/log/LogScreen.js:463
+msgid "Delete all entries?"
+msgstr ""
+
+#. translators: %d: number of log entries.
+#: src/features/log/LogScreen.js:466
+#, js-format
+msgid "This deletes %d entry of the log. It cannot be undone."
+msgid_plural "This deletes all %d entries of the log. It cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/log/LogScreen.js:472
+msgid "All entries deleted"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:10
+msgid "Starts"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:11
+msgid "Someone subscribes or leaves a list, a user registers or gets a role, a link is clicked, a date is reached, someone matches a segment."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:14
+msgid "Steps"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:15
+msgid "Send an email, wait for a time or until a day and hour, check a condition, split test two paths, add to or take off a list, call a webhook."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:18
+msgid "Goals"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:19
+msgid "The automation ends early for a person who opened, clicked or joined a list."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:23
+msgid "Sent, opened and clicked for every email, and how many people are at each step."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:26
+msgid "Your plugins"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:27
+msgid "More starts for your store, forms, bookings, members and courses when their plugins are active."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:46
+msgid "Send an email"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:51
+msgid "Example of an automation: someone subscribes and gets a welcome email. Two days later, people who opened it get a getting started email and the others get a reminder."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:56
+msgid "Example"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:58
+msgid "Start"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:58
+msgid "Someone subscribes"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:59
+msgid "Welcome"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:60
+msgid "Wait"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:60
+msgid "2 days"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:61
+msgid "Opened \"Welcome\""
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:64
+msgid "Yes"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:65
+msgid "Getting started"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:68
+msgid "No"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:69
+msgid "A short reminder"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:87
+msgid "Emails that go out on their own when something happens on your site."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:93
+msgid "Set it up once, it runs for every person"
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:95
+msgid "An automation is a start and the steps that follow it. Automations are part of Smarto Email Pro and use the emails, lists and segments you already have here."
+msgstr ""
+
+#: src/features/pro/AutomationsPreview.js:108
+msgid "Hide this page in Settings"
+msgstr ""
+
+#: src/features/pro/ExportPreview.js:8
+msgid "The email as HTML, MJML or plain text."
+msgstr ""
+
+#: src/features/pro/ExportPreview.js:9
+msgid "Merge tags turned into the codes of the email service you send with."
+msgstr ""
+
+#: src/features/pro/ExportPreview.js:10
+msgid "Copy the code or download it as a file."
+msgstr ""
+
+#: src/features/pro/ExportPreview.js:16
+msgid "Take the code of this email to another tool. Export is part of Smarto Email Pro."
+msgstr ""
+
+#: src/features/pro/LibraryPreview.js:8
+msgid "More templates, sorted by category, with a search."
+msgstr ""
+
+#: src/features/pro/LibraryPreview.js:9
+msgid "See the whole email before you pick it."
+msgstr ""
+
+#: src/features/pro/LibraryPreview.js:10
+msgid "One click opens it in the builder, with its pictures copied to your media library."
+msgstr ""
+
+#: src/features/pro/LibraryPreview.js:17
+msgid "Template library"
+msgstr ""
+
+#: src/features/pro/LibraryPreview.js:21
+msgid "A growing set of ready emails made for this builder. The library is part of Smarto Email Pro. The templates on this site stay free."
+msgstr ""
+
+#: src/features/pro/ProLink.js:10
+#: src/features/pro/ProNote.js:16
+msgid "Activate your Pro license"
+msgstr ""
+
+#: src/features/pro/ProLink.js:16
+#: src/features/pro/ProNote.js:19
+msgid "See Smarto Email Pro"
+msgstr ""
+
+#: src/features/pro/ProLink.js:18
+#: src/features/pro/ProNote.js:20
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/features/pro/ProMark.js:9
+msgid "Pro"
+msgstr ""
+
+#: src/features/settings/AiApps.js:12
+msgid "Install Smart MCP, a free plugin by the same team, to connect Claude, ChatGPT, Cursor and other AI apps. They can then design emails and templates in the builder format, manage subscribers and prepare campaigns. Risky steps, like sending a campaign, wait for your approval."
+msgstr ""
+
+#: src/features/settings/AiApps.js:14
+msgid "Install Smart MCP"
+msgstr ""
+
+#: src/features/settings/AiApps.js:18
+msgid "Smart MCP is active, so the AI apps you connect there can design emails and templates, manage subscribers and prepare campaigns. Risky steps, like sending a campaign, wait for your approval."
+msgstr ""
+
+#: src/features/settings/AiApps.js:19
+msgid "Connect an AI app"
+msgstr ""
+
+#: src/features/settings/AiApps.js:24
+msgid "Design emails with AI apps"
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:28
+msgid "Confirmation email"
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:31
+msgid "The built-in email is sent: a short text with a confirm button, in the look of your brand kit."
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:33
+msgid "Design my own"
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:40
+msgid "Your own design is sent:"
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:44
+msgid "This design has no confirmation link, or it is not published. Until a button or link in it leads to {{confirm_url}}, the built-in email is sent so nobody gets stuck."
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:48
+msgid "Edit the design"
+msgstr ""
+
+#: src/features/settings/ConfirmationEmail.js:50
+msgid "Use the built-in email"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:13
+msgid "7 days"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:14
+msgid "14 days"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:15
+msgid "30 days"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:16
+msgid "90 days"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:17
+msgid "1 year"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:18
+msgid "Until I delete them"
+msgstr ""
+
+#. translators: %d: number of emails.
+#: src/features/settings/SettingsScreen.js:24
+#: src/features/settings/SettingsScreen.js:84
+#, js-format
+msgid "Up to %d emails a minute"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:57
+msgid "Settings saved"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/features/settings/SettingsScreen.js:72
+#, js-format
+msgid "%d days"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:94
+msgid "Changes save as you make them."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:99
+msgid "Loading settings"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:105
+msgid "Who the emails of this site come from. Left empty, nothing changes."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:109
+msgid "From email"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:110
+msgid "Use an address on the domain of this site, or one your mail service is allowed to send from. Other addresses often land in spam."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:115
+msgid "Use this sender for every email"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:116
+msgid "When this is off, only the WordPress default sender is replaced and a sender another plugin set stays. When it is on, every email of the site comes from the name and address above."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:122
+msgid "Reply-to email"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:123
+msgid "Where replies go. Added to emails that do not set a reply address themselves."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:132
+msgid "Keep a log of every email"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:133
+msgid "Writes down the recipient, subject, time and result of each email this site sends."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:140
+msgid "Keep the content of emails"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:141
+msgid "Lets you read an email in the log and send it again. Emails can hold password reset links and personal details, and they are stored in your database as they were sent."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:146
+msgid "Keep entries for"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:147
+msgid "Older entries are deleted once a day."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:155
+msgid "Email me when an email fails"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:156
+msgid "One alert an hour at most. It goes through the mail setup of this site, so it cannot arrive when the site cannot send any email at all."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:163
+msgid "Send the alert to"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:164
+msgid "Left empty, the admin email of the site gets it."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:175
+msgid "Off by default. Tracking tells you what recipients do with an email, so check what the privacy rules that apply to you ask for, such as consent or a line in your privacy policy. Only counts and times are stored, nothing about the person or their device."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:176
+msgid "Tracking shows its numbers in the email log. Switch the log on above to use it."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:181
+msgid "Count opens"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:182
+msgid "Adds a tiny invisible image to HTML emails. Some mail apps block images and others load them on their own, so read opens as an estimate."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:187
+msgid "Count clicks"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:188
+msgid "Links in HTML emails pass through this site on the way to their address. Sign-in, password and other private links are never changed."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:200
+msgid "Ask new subscribers to confirm"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:201
+msgid "Someone who signs up through the form gets an email with a confirm button first and is only subscribed after pressing it. This keeps mistyped and unwanted addresses off your lists."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:217
+msgid "Campaign sending speed"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:218
+msgid "Many hosts limit how many emails a site may send in an hour. Choose a speed that stays below the limit of yours."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:226
+msgid "Newsletter pages"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:228
+msgid "The pages people see after they press the confirm button or the unsubscribe link in an email."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:231
+msgid "Use the look of my brand kit"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:232
+msgid "Shows your logo and uses the colors of the brand kit. When off, the pages keep their plain look."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:237
+msgid "Text after confirming"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:244
+msgid "Text before unsubscribing"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:247
+msgid "this site"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:254
+msgid "Text after unsubscribing"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:255
+msgid "Left empty, the usual text is shown. A button to subscribe again follows this text."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:263
+msgid "Look at a page:"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:265
+msgid "After confirming"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:279
+msgid "Data"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:281
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:282
+msgid "When this is on, deleting the plugin also deletes every email, the log and every setting. When it is off, they stay in the database."
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:290
+msgid "Smarto Email Pro"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:292
+msgid "Show previews of Pro features"
+msgstr ""
+
+#: src/features/settings/SettingsScreen.js:293
+msgid "Shows the Automations page, the \"Export code\" item of the builder, the Library on the Templates screen and short notes in the email log and campaign reports, each about what Pro adds. The menu changes the next time a page loads."
+msgstr ""
+
+#. translators: %s: version number.
+#: src/features/settings/SettingsScreen.js:305
+#, js-format
+msgid "Smarto Email %s"
+msgstr ""
+
+#: src/features/settings/Untracked.js:43
+msgid "Address added"
+msgstr ""
+
+#: src/features/settings/Untracked.js:57
+msgid "Address removed"
+msgstr ""
+
+#: src/features/settings/Untracked.js:67
+msgid "People who are not tracked"
+msgstr ""
+
+#: src/features/settings/Untracked.js:69
+msgid "Emails to these addresses go out without the open image and with their links unchanged. Subscribers can add themselves on the unsubscribe page."
+msgstr ""
+
+#: src/features/settings/Untracked.js:76
+msgid "name@example.com"
+msgstr ""
+
+#: src/features/settings/Untracked.js:77
+msgid "Email address to leave untracked"
+msgstr ""
+
+#: src/features/settings/Untracked.js:82
+msgid "Add address"
+msgstr ""
+
+#: src/features/settings/Untracked.js:90
+#: src/features/settings/Untracked.js:91
+msgid "Search addresses"
+msgstr ""
+
+#: src/features/settings/Untracked.js:97
+msgid "No address matches that search."
+msgstr ""
+
+#: src/features/settings/Untracked.js:97
+msgid "Nobody is on this list yet."
+msgstr ""
+
+#: src/features/settings/Untracked.js:104
+msgid "Asked for it"
+msgstr ""
+
+#: src/features/settings/Untracked.js:104
+msgid "Added here"
+msgstr ""
+
+#. translators: %d: number of addresses.
+#: src/features/settings/Untracked.js:117
+#, js-format
+msgid "%d address"
+msgid_plural "%d addresses"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/settings/Untracked.js:125
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages.
+#: src/features/settings/Untracked.js:130
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: src/features/settings/Untracked.js:134
+msgid "Next"
+msgstr ""
+
+#: src/features/settings/UserSync.js:27
+msgid "No list"
+msgstr ""
+
+#: src/features/settings/UserSync.js:54
+msgid "WordPress users"
+msgstr ""
+
+#: src/features/settings/UserSync.js:56
+msgid "Add the users of this site to my subscribers"
+msgstr ""
+
+#: src/features/settings/UserSync.js:57
+msgid "New users are added as they register, without a confirmation email. Someone who unsubscribed is never added again. Check that you are allowed to email your users before you switch this on."
+msgstr ""
+
+#: src/features/settings/UserSync.js:64
+#: src/features/settings/UserSync.js:65
+msgid "Roles"
+msgstr ""
+
+#: src/features/settings/UserSync.js:64
+msgid "With no role ticked, users of every role are added."
+msgstr ""
+
+#: src/features/settings/UserSync.js:77
+msgid "Put them on the list"
+msgstr ""
+
+#: src/features/settings/UserSync.js:83
+msgid "Users you already have"
+msgstr ""
+
+#: src/features/settings/UserSync.js:84
+msgid "Adds the users with the roles above who are not on your subscribers yet. You can run it again at any time."
+msgstr ""
+
+#. translators: 1: users done, 2: all users.
+#: src/features/settings/UserSync.js:89
+#, js-format
+msgid "Adding, %1$d of %2$d"
+msgstr ""
+
+#: src/features/settings/UserSync.js:93
+msgid "Add them now"
+msgstr ""
+
+#. translators: 1: added users, 2: users who were subscribers already, 3: users left out.
+#: src/features/settings/UserSync.js:99
+#, js-format
+msgid "Added: %1$d. Subscribed already: %2$d. Left out (unsubscribed, waiting to confirm or no valid address): %3$d."
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:58
+msgid "Filled with sample values"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:99
+msgid "The email is filled with sample values, so no real account is touched."
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:133
+msgid "Your design is now sent"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:133
+msgid "The default email is sent again"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:165
+msgid "Design reset"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:180
+msgid "The emails your site and its plugins send on their own. Switch one on to send your design in place of the default."
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:182
+msgid "Edit brand"
+msgstr ""
+
+#. translators: 1: number of emails switched on, 2: number of emails.
+#: src/features/site-emails/SiteEmailsScreen.js:192
+#, js-format
+msgid "%1$d of %2$d switched on"
+msgstr ""
+
+#. translators: %s: name of the email.
+#: src/features/site-emails/SiteEmailsScreen.js:209
+#, js-format
+msgid "Send your design for: %s"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:230
+msgid "Edit design"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:251
+#: src/features/site-emails/SiteEmailsScreen.js:274
+msgid "Reset design"
+msgstr ""
+
+#: src/features/site-emails/SiteEmailsScreen.js:269
+msgid "Reset this design?"
+msgstr ""
+
+#. translators: %s: name of the email.
+#: src/features/site-emails/SiteEmailsScreen.js:272
+#, js-format
+msgid "Your changes to \"%s\" are deleted and the starting design is used again. This cannot be undone."
+msgstr ""
+
+#: src/features/subscribers/ListPicker.js:9
+msgid "You have no lists yet."
+msgstr ""
+
+#: src/features/subscribers/Segments.js:24
+#: src/features/subscribers/Segments.js:446
+msgid "Every rule fits"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:25
+#: src/features/subscribers/Segments.js:446
+msgid "At least one rule fits"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:32
+msgid "is on"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:32
+msgid "is not on"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:38
+msgid "in the last"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:39
+msgid "more than"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:40
+#: src/features/subscribers/Segments.js:89
+msgid "after"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:41
+#: src/features/subscribers/Segments.js:90
+msgid "before"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:43
+msgid "days ago"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:46
+msgid "One campaign"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:49
+msgid "got"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:50
+msgid "did not get"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:54
+msgid "Came from"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:61
+#: src/features/subscribers/Segments.js:77
+msgid "does not contain"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:66
+#: src/features/subscribers/Segments.js:71
+msgid "is filled in"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:83
+msgid "is more than"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:84
+msgid "is less than"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:109
+msgid "A deleted field"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:118
+msgid "A rule of Smarto Email Pro"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:120
+msgid "fits nobody while Pro is not active"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:147
+msgid "a deleted list"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:149
+msgid "a deleted campaign"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:169
+msgid "Choose a list"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:169
+msgid "You have no lists yet"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:172
+msgid "Choose a campaign"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:172
+msgid "You have no campaigns yet"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:176
+msgid "Choose where from"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:176
+msgid "Nothing to choose from yet"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:203
+msgid "Number of days"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:217
+msgid "for example @company.com"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:261
+msgid "Segment saved"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:261
+msgid "Segment added"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:271
+msgid "Edit segment"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:271
+#: src/features/subscribers/Segments.js:399
+#: src/features/subscribers/Segments.js:410
+msgid "New segment"
+msgstr ""
+
+#. translators: 1: number of people who fit, 2: number of all subscribed people.
+#: src/features/subscribers/Segments.js:279
+#, js-format
+msgid "%1$s of %2$s subscribed people fit"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:283
+msgid "Finish a rule to see how many people fit"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:287
+msgid "Save segment"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:287
+msgid "Add segment"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:293
+msgid "A person is in this segment when"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:294
+msgid "How the rules count"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:302
+msgid "What to look at"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:315
+msgid "How to compare"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:333
+msgid "Remove this rule"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:341
+msgid "Add rule"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:344
+msgid "A segment is worked out again each time it is used, so people move in and out of it by themselves. Only subscribed people get a campaign."
+msgstr ""
+
+#: src/features/subscribers/Segments.js:373
+msgid "Segment deleted"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:387
+msgid "Loading segments"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:396
+msgid "A segment picks people by rules, such as everyone who signed up this month. Choose it when you set up a campaign."
+msgstr ""
+
+#: src/features/subscribers/Segments.js:407
+msgid "No segments yet"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:408
+msgid "A segment picks people by rules, such as everyone who signed up this month or everyone who got your last campaign. It keeps itself up to date."
+msgstr ""
+
+#: src/features/subscribers/Segments.js:419
+msgid "Rules"
+msgstr ""
+
+#: src/features/subscribers/Segments.js:420
+msgid "Subscribed people"
+msgstr ""
+
+#. translators: %d: number of rules.
+#: src/features/subscribers/Segments.js:441
+#, js-format
+msgid "and %d more rule"
+msgid_plural "and %d more rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/subscribers/Segments.js:497
+msgid "Delete this segment?"
+msgstr ""
+
+#. translators: %s: name of the segment.
+#: src/features/subscribers/Segments.js:500
+#, js-format
+msgid "The segment \"%s\" will be deleted. The people in it stay in your subscribers."
+msgstr ""
+
+#: src/features/subscribers/Segments.js:502
+msgid "Delete segment"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:15
+msgid "One row"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:16
+msgid "Under each other"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:149
+msgid "Could not copy. Select the shortcode and copy it by hand."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:151
+msgid "Shortcode copied"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:165
+msgid "When off, the label is shown inside each field until someone types."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:193
+#: src/features/subscribers/SignupForm.js:196
+msgid "Also ask for"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:193
+msgid "These are filled in by choice. Add more under Fields."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:194
+msgid "Add your own fields, such as a company or a birthday, under Fields. Then you can ask for them here."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:216
+msgid "The usual message"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:226
+msgid "Add people who sign up to"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:227
+msgid "With no list chosen, people are added to your subscribers without a list."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:247
+msgid "I agree to get emails from this site."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:255
+msgid "Uses the privacy policy page chosen under Settings, Privacy in WordPress."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:262
+msgid "Design"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:280
+msgid "Start over"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:285
+msgid "The form takes the fonts and text colors of your theme, so it can look a little different on the site."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:288
+msgid "Shortcode"
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:290
+msgid "Paste it into any page, post or widget. In the block editor you can add the block \"Newsletter sign-up form\" instead."
+msgstr ""
+
+#: src/features/subscribers/SignupForm.js:299
+msgid "Whether new people get a confirmation email first is set under Newsletter in Settings."
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:9
+msgid "Number"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:24
+msgid "Loading fields"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:40
+msgid "Fields saved"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:54
+msgid "Fields hold more about each subscriber, such as a company or a birthday. Use them in sign-up forms, segments and as merge tags in your emails."
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:57
+#: src/features/subscribers/SubscriberFields.js:77
+msgid "Add field"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:60
+#: src/features/subscribers/SubscriberFields.js:73
+msgid "Save fields"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:68
+msgid "No fields yet"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:69
+msgid "Every subscriber has an email address and a name. Add fields to keep more, such as a company or a birthday, and use them in sign-up forms, segments and emails."
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:87
+msgid "Holds"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:88
+msgid "Merge tag"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:100
+msgid "Name of the field"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:101
+msgid "for example Company"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:107
+msgid "What the field holds"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:115
+msgid "Made when you save"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:117
+msgid "Delete this field"
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:127
+msgid "A number or date field only keeps values that fit, so changing what a field holds takes away the values that do not fit. The merge tag of a field stays the same when you rename it."
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:133
+msgid "Delete this field?"
+msgid_plural "Delete these fields?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: names of fields, comma separated.
+#: src/features/subscribers/SubscriberFields.js:136
+#, js-format
+msgid "You took away: %s. What is stored there for every subscriber is deleted for good. Forms stop asking for it and its merge tag shows nothing."
+msgstr ""
+
+#: src/features/subscribers/SubscriberFields.js:139
+msgid "Delete and save"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:14
+#: src/features/subscribers/SubscribersScreen.js:593
+msgid "Subscribed"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:15
+msgid "Not confirmed"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:41
+msgid "Subscriber saved"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:41
+msgid "Subscriber added"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:50
+msgid "Edit subscriber"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:56
+msgid "Save subscriber"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:56
+#: src/features/subscribers/SubscribersScreen.js:362
+#: src/features/subscribers/SubscribersScreen.js:379
+msgid "Add subscriber"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:74
+msgid "People you add here are subscribed right away, without a confirmation email. Only add people who agreed to get your emails."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:131
+msgid "Import finished"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:131
+msgid "Done"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:134
+msgid "Added"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:138
+msgid "Already there, updated"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:142
+msgid "Unsubscribed before, left alone"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:146
+msgid "Not a valid address"
+msgstr ""
+
+#. translators: 1: number of people done, 2: number of people in total.
+#: src/features/subscribers/SubscribersScreen.js:164
+#, js-format
+msgid "Importing %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of people.
+#: src/features/subscribers/SubscribersScreen.js:166
+#, js-format
+msgid "Import %d person"
+msgid_plural "Import %d people"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/features/subscribers/SubscribersScreen.js:171
+msgid "Choose a CSV file or paste addresses, one per line. A file may have the columns email, first name and last name. Only import people who agreed to get your emails. Anyone who unsubscribed before stays unsubscribed."
+msgstr ""
+
+#. translators: %s: names of fields, comma separated.
+#: src/features/subscribers/SubscribersScreen.js:176
+#, js-format
+msgid "A file may also have a column for each of your fields: %s. For people who are already there, only empty fields are filled."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:181
+msgid "CSV file"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:182
+#: src/integrations/woocommerce/order-addresses.js:48
+msgid "Addresses"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:183
+msgid "Add them to"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:233
+msgid "Subscribed again"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:244
+msgid "Subscriber deleted"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:299
+msgid "Search by address or name"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:300
+msgid "Search subscribers"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:313
+#: src/features/subscribers/SubscribersScreen.js:594
+msgid "Everyone"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:330
+msgid "All lists"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:358
+msgid "Export"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:360
+#: src/features/subscribers/SubscribersScreen.js:377
+msgid "Import"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:370
+msgid "Loading subscribers"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:374
+msgid "No subscribers yet"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:375
+msgid "Put the sign-up form on your site, import a file, or add people one by one."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:387
+msgid "Nobody matches"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:388
+msgid "Try another search, status, list or segment."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:397
+msgid "Show everyone"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:406
+msgid "Subscriber"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:495
+msgid "Delete this subscriber?"
+msgstr ""
+
+#. translators: %s: email address.
+#: src/features/subscribers/SubscribersScreen.js:498
+#, js-format
+msgid "%s will be deleted for good. If they unsubscribed, that is forgotten too, so a later import could add them again. To only stop the emails, unsubscribe them instead."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:500
+msgid "Delete subscriber"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:520
+msgid "List saved"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:520
+msgid "List added"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:529
+msgid "Edit list"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:529
+msgid "Add a list"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:535
+msgid "Save list"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:535
+#: src/features/subscribers/SubscribersScreen.js:572
+#: src/features/subscribers/SubscribersScreen.js:583
+msgid "Add list"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:541
+#: src/features/subscribers/SubscribersScreen.js:592
+msgid "Note"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:557
+msgid "List deleted"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:569
+msgid "Lists group your subscribers, so a campaign can go to some of them."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:580
+msgid "No lists yet"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:581
+msgid "You can send to all subscribers without lists. Add lists when different people should get different emails."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:653
+msgid "Delete this list?"
+msgstr ""
+
+#. translators: %s: name of the list.
+#: src/features/subscribers/SubscribersScreen.js:656
+#, js-format
+msgid "The list \"%s\" will be deleted. The people on it stay in your subscribers."
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:658
+msgid "Delete list"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:671
+msgid "Segments"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:673
+msgid "Sign-up form"
+msgstr ""
+
+#: src/features/subscribers/SubscribersScreen.js:705
+msgid "The people who get your campaigns."
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:22
+msgid "Template saved"
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:22
+msgid "Saved as a template. Find it under Templates."
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:36
+msgid "Rename template"
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:42
+msgid "Save template"
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:47
+msgid "The template is a copy. Later changes to this email do not change it."
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:48
+msgid "Template name"
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:49
+msgid "Short description"
+msgstr ""
+
+#: src/features/templates/TemplateDialog.js:49
+msgid "Shown under the name on the Templates screen."
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:100
+msgid "That file could not be read. Choose a template file saved from Smarto Email."
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:105
+msgid "Template imported"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:124
+msgid "Template deleted"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:155
+msgid "Pick a starting point. Every part can be changed in the builder."
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:158
+msgid "Import a template"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:170
+msgid "On this site"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:171
+msgid "Library"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:191
+msgid "Loading templates"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:202
+#: src/features/templates/TemplatesScreen.js:215
+msgid "Creating"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:202
+msgid "Blank email"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:203
+msgid "Start with an empty page."
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:221
+msgid "Template actions"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:272
+msgid "Delete this template?"
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:273
+msgid "Emails made from it stay as they are."
+msgstr ""
+
+#: src/features/templates/TemplatesScreen.js:274
+msgid "Delete template"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:12
+msgid "Dashed line"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:13
+msgid "Thin line"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:37
+#: src/integrations/woocommerce/coupon.js:109
+msgid "Line above the code"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:45
+msgid "CODE"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:61
+#: src/integrations/woocommerce/coupon.js:110
+msgid "Line below the code"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:96
+msgid "Use a coupon of the store"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:97
+msgid "Fills in the code and what it gives. Everybody who gets the email sees this same code."
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:98
+msgid "Search coupons"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:104
+msgid "Code"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:105
+msgid "A code, or a merge tag that holds one. The block is left out of the email when this is empty."
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:119
+msgid "Button link"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:126
+msgid "Frame"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:128
+msgid "Code size"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:131
+msgid "Code color"
+msgstr ""
+
+#: src/integrations/woocommerce/coupon.js:139
+msgid "Coupon"
+msgstr ""
+
+#: src/integrations/woocommerce/email-content.js:17
+msgid "Shows what WooCommerce or one of its extensions wrote for this email, in the look of your design. Use it for emails that have no blocks of their own."
+msgstr ""
+
+#: src/integrations/woocommerce/email-content.js:25
+msgid "Original content"
+msgstr ""
+
+#: src/integrations/woocommerce/order-addresses.js:16
+msgid "Both addresses are hidden."
+msgstr ""
+
+#: src/integrations/woocommerce/order-addresses.js:36
+msgid "Left out by itself when the order needs no shipping."
+msgstr ""
+
+#: src/integrations/woocommerce/order-extras.js:8
+msgid "Pay instructions, such as bank details"
+msgstr ""
+
+#: src/integrations/woocommerce/order-extras.js:9
+msgid "Download links and extra order details"
+msgstr ""
+
+#: src/integrations/woocommerce/order-extras.js:16
+msgid "Download links and details that other plugins add to the order show here. Empty when there are none."
+msgstr ""
+
+#: src/integrations/woocommerce/order-extras.js:23
+msgid "Keeps what payment methods and other plugins add to order emails. It takes no room when they add nothing."
+msgstr ""
+
+#: src/integrations/woocommerce/order-extras.js:32
+msgid "Payment and extras"
+msgstr ""
+
+#: src/integrations/woocommerce/order-items.js:43
+msgid "Shows the products of the order the email is about. The builder shows a sample order."
+msgstr ""
+
+#: src/integrations/woocommerce/order-items.js:44
+msgid "Product images"
+msgstr ""
+
+#: src/integrations/woocommerce/order-items.js:45
+msgid "SKU"
+msgstr ""
+
+#: src/integrations/woocommerce/order-items.js:54
+msgid "Order items"
+msgstr ""
+
+#: src/integrations/woocommerce/order-totals.js:27
+msgid "Shows the totals WooCommerce lists for the order: subtotal, shipping, taxes, payment method and total."
+msgstr ""
+
+#: src/integrations/woocommerce/order-totals.js:36
+msgid "Order totals"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:17
+msgid "Newest products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:18
+msgid "Products on sale"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:19
+msgid "Featured products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:20
+msgid "Best selling products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:21
+msgid "Products I choose"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:109
+msgid "Loading the products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:115
+msgid "Choose the products to show in the settings on the right."
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:116
+msgid "No product of the store fits right now. While that is so, the email is sent without this block."
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:163
+msgid "Not in the store any more"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:179
+#: src/integrations/woocommerce/products.js:231
+msgid "Products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:180
+msgid "This is the most products one block shows. Add another block for more."
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:180
+msgid "Search by name or SKU. Only published products are shown in the email."
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:181
+msgid "Search products"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:193
+msgid "All categories"
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:199
+msgid "The store fills this list when the email is sent, so it is always up to date. Products that are out of stock are left out."
+msgstr ""
+
+#: src/integrations/woocommerce/products.js:220
+msgid "Price"
+msgstr ""
+
+#: src/lib/api.js:137
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: src/lib/format.js:15
+msgid "Just now"
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: src/lib/format.js:19
+#, js-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours.
+#: src/lib/format.js:24
+#, js-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of days.
+#: src/lib/format.js:29
+#, js-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block title"
+msgid "Newsletter sign-up form"
+msgstr ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block description"
+msgid "A form that adds people to your subscribers in Smarto Email."
+msgstr ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: src/editor-blocks/form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""

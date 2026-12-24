@@ -1,0 +1,15 @@
+{
+	"name": "button",
+	"title": "Button",
+	"attributes": {
+		"label": { "type": "string", "default": "Open the page" },
+		"url": { "type": "url", "default": "{{site_url}}" },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "left" },
+		"radius": { "type": "int", "min": 0, "max": 40, "default": 6 },
+		"bg": { "type": "color", "default": "" },
+		"color": { "type": "color", "default": "" },
+		"full_width": { "type": "bool", "default": false },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

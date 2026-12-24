@@ -1,0 +1,305 @@
+{
+	"title": "Newsletter",
+	"category": "Newsletter",
+	"order": 20,
+	"description": "A lead story, two short reads and one call to action.",
+	"subject": "This month at {{site_name}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "ink",
+			"preheader": "One lead story, two short reads and a thing to try.",
+			"colors": {
+				"page": "#ebebe7",
+				"surface": "#ffffff",
+				"tint": "#f1f1ee",
+				"text": "#1a1c20",
+				"accent": "#1a1c20",
+				"on_accent": "#ffffff",
+				"line": "#dcdcd6"
+			}
+		},
+		"rows": [
+			{
+				"id": "r5",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 60,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 18,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c4",
+						"width": 40,
+						"blocks": [
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Monthly notes",
+									"size": 13,
+									"align": "right",
+									"padding_top": 4,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r11",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b6",
+								"type": "divider",
+								"attrs": {
+									"thickness": 2,
+									"padding_top": 0,
+									"padding_bottom": 28
+								}
+							},
+							{
+								"id": "b7",
+								"type": "heading",
+								"attrs": {
+									"text": "The lead story goes here, in one clear sentence.",
+									"size": 34,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b8",
+								"type": "text",
+								"attrs": {
+									"html": "Open with the most useful thing you have to say this month. Two or three sentences are enough to earn the click, so keep the detail for the page you link to.",
+									"size": 17,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "<a href=\"{{site_url}}\">Read the full story</a>",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r20",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c15",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 24,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b13",
+								"type": "heading",
+								"attrs": {
+									"text": "A second read",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 8
+								}
+							},
+							{
+								"id": "b14",
+								"type": "text",
+								"attrs": {
+									"html": "A short summary that says what the reader will learn. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c19",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 24,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b17",
+								"type": "heading",
+								"attrs": {
+									"text": "A third read",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 8
+								}
+							},
+							{
+								"id": "b18",
+								"type": "text",
+								"attrs": {
+									"html": "Another short summary, about the same length as the first. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r23",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 0,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c22",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b21",
+								"type": "spacer",
+								"attrs": {
+									"height": 24
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r28",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c27",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b24",
+								"type": "heading",
+								"attrs": {
+									"text": "One thing to try this week",
+									"level": "h2",
+									"size": 24,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b25",
+								"type": "text",
+								"attrs": {
+									"html": "Give readers a single, small action. One button works better than three.",
+									"size": 16,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b26",
+								"type": "button",
+								"attrs": {
+									"label": "Try it now",
+									"url": "{{site_url}}",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r32",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c31",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b29",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b30",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

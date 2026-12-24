@@ -1,0 +1,7 @@
+{
+	"name": "spacer",
+	"title": "Spacer",
+	"attributes": {
+		"height": { "type": "int", "min": 4, "max": 160, "default": 24 }
+	}
+}

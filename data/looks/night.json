@@ -1,0 +1,13 @@
+{
+	"title": "Night",
+	"order": 70,
+	"colors": {
+		"page": "#101216",
+		"surface": "#181b21",
+		"tint": "#20242c",
+		"text": "#eceef1",
+		"accent": "#e8c468",
+		"on_accent": "#181b21",
+		"line": "#2c313b"
+	}
+}

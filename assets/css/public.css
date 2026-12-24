@@ -1,0 +1,134 @@
+.smarto-email-page {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	margin: 0;
+	padding: 24px;
+	box-sizing: border-box;
+	background: var(--smarto-email-page, #f1f2f4);
+	color: var(--smarto-email-text, #16181d);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-size: 16px;
+	line-height: 26px;
+}
+
+.smarto-email-card {
+	width: 100%;
+	max-width: 460px;
+	padding: 40px;
+	box-sizing: border-box;
+	border: 1px solid var(--smarto-email-line, #dcdfe4);
+	border-radius: 10px;
+	background: var(--smarto-email-surface, #fff);
+}
+
+.smarto-email-site {
+	margin: 0 0 24px;
+	color: #5b616e;
+	font-size: 13px;
+	line-height: 18px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.smarto-email-card h1 {
+	margin: 0 0 12px;
+	font-size: 26px;
+	line-height: 34px;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+.smarto-email-text {
+	margin: 0 0 24px;
+	color: #3a3f4a;
+}
+
+.smarto-email-card form {
+	margin: 0 0 24px;
+}
+
+.smarto-email-button {
+	min-height: 44px;
+	padding: 10px 20px;
+	border: 1px solid var(--smarto-email-accent, #16181d);
+	border-radius: 6px;
+	background: var(--smarto-email-accent, #16181d);
+	color: var(--smarto-email-on-accent, #fff);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.smarto-email-button:hover {
+	background: #2b2f38;
+}
+
+.smarto-email-button.is-quiet {
+	border-color: var(--smarto-email-text, #16181d);
+	background: var(--smarto-email-surface, #fff);
+	color: var(--smarto-email-text, #16181d);
+}
+
+.smarto-email-button.is-quiet:hover {
+	background: #f1f2f4;
+}
+
+.smarto-email-button:focus-visible,
+.smarto-email-back a:focus-visible {
+	outline: 2px solid var(--smarto-email-text, #16181d);
+	outline-offset: 2px;
+}
+
+.smarto-email-back {
+	margin: 0;
+	font-size: 14px;
+	line-height: 22px;
+}
+
+.smarto-email-back a {
+	color: #5b616e;
+}
+
+.smarto-email-logo {
+	display: block;
+	max-width: 180px;
+	max-height: 64px;
+	width: auto;
+	height: auto;
+}
+
+.smarto-email-note {
+	margin: 0 0 24px;
+	color: #5b616e;
+	font-size: 14px;
+	line-height: 22px;
+}
+
+.is-brand .smarto-email-text {
+	color: inherit;
+}
+
+.is-brand .smarto-email-site,
+.is-brand .smarto-email-note,
+.is-brand .smarto-email-back a {
+	color: inherit;
+	opacity: 0.72;
+}
+
+.is-brand .smarto-email-button:hover {
+	background: var(--smarto-email-accent, #16181d);
+	filter: brightness(0.92);
+}
+
+.is-brand .smarto-email-button.is-quiet:hover {
+	background: var(--smarto-email-surface, #fff);
+}
+
+@media (max-width: 480px) {
+	.smarto-email-card {
+		padding: 28px 24px;
+	}
+}

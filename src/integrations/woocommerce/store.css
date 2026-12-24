@@ -1,0 +1,9 @@
+.se-app .se-store-empty {
+	padding: 20px 16px;
+	border: 1px dashed var(--se-line-strong);
+	border-radius: var(--se-radius);
+	color: var(--se-ink-3);
+	font-size: 13px;
+	line-height: 20px;
+	text-align: center;
+}

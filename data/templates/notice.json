@@ -1,0 +1,161 @@
+{
+	"title": "Account notice",
+	"category": "Account",
+	"order": 40,
+	"description": "A calm, plain message for account and security notices.",
+	"subject": "A change to your {{site_name}} account",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "slate",
+			"preheader": "Please check this change to your account.",
+			"colors": {
+				"page": "#eef1f3",
+				"surface": "#ffffff",
+				"tint": "#e6ebee",
+				"text": "#1f2d36",
+				"accent": "#35586b",
+				"on_accent": "#ffffff",
+				"line": "#d2dade"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 18,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r11",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 40,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "A change was made to your account",
+									"level": "h2",
+									"size": 26,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Hi {{first_name|there}},",
+									"size": 16,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "We are writing to let you know that a setting on your account was changed. If you made this change, there is nothing more to do.",
+									"size": 16,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b7",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>Account:</strong> {{user_email}}",
+									"size": 15,
+									"padding_bottom": 24
+								}
+							},
+							{
+								"id": "b8",
+								"type": "button",
+								"attrs": {
+									"label": "Review your account",
+									"url": "{{site_url}}",
+									"radius": 6,
+									"padding_top": 0,
+									"padding_bottom": 24
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "If this was not you, reply to this email or write to <a href=\"mailto:{{admin_email}}\">{{admin_email}}</a> and we will help.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r15",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c14",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b13",
+								"type": "text",
+								"attrs": {
+									"html": "This is a service message about your account at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

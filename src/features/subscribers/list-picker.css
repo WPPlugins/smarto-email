@@ -1,0 +1,36 @@
+.se-app .se-checks {
+	max-height: 168px;
+	overflow: auto;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+}
+
+.se-app .se-check {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 12px;
+	border-bottom: 1px solid var(--se-line);
+	color: var(--se-ink);
+	font-size: 14px;
+	line-height: 22px;
+	cursor: pointer;
+}
+
+.se-app .se-check:last-child {
+	border-bottom: 0;
+}
+
+.se-app .se-check input {
+	margin: 0;
+}
+
+.se-app .se-check-count {
+	margin-left: auto;
+	color: var(--se-ink-3);
+	font-size: 12px;
+}
+
+.se-app .se-checks-empty {
+	margin: 0;
+}

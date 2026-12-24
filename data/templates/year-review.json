@@ -1,0 +1,310 @@
+{
+	"title": "Year in review",
+	"category": "Seasonal",
+	"order": 82,
+	"description": "The year in four numbers, three highlights and a look ahead.",
+	"subject": "Our year in four numbers",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "marine",
+			"preheader": "What we did this year, and what comes next.",
+			"colors": {
+				"page": "#eef1f7",
+				"surface": "#ffffff",
+				"tint": "#e9eef8",
+				"text": "#14254f",
+				"accent": "#2743c4",
+				"on_accent": "#ffffff",
+				"line": "#d5dcec"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r7",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c6",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "Our year in four numbers",
+									"size": 36,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Before the year ends, a short look at what we got done together.",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r14",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b8",
+								"type": "heading",
+								"attrs": {
+									"text": "1,240",
+									"level": "h2",
+									"size": 38,
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "orders sent",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c13",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b11",
+								"type": "heading",
+								"attrs": {
+									"text": "38",
+									"level": "h2",
+									"size": 38,
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b12",
+								"type": "text",
+								"attrs": {
+									"html": "countries reached",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r21",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c17",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b15",
+								"type": "heading",
+								"attrs": {
+									"text": "16",
+									"level": "h2",
+									"size": 38,
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b16",
+								"type": "text",
+								"attrs": {
+									"html": "new products",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c20",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b18",
+								"type": "heading",
+								"attrs": {
+									"text": "4.8",
+									"level": "h2",
+									"size": 38,
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b19",
+								"type": "text",
+								"attrs": {
+									"html": "average review, out of 5",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r28",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c27",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b22",
+								"type": "heading",
+								"attrs": {
+									"text": "Three highlights",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b23",
+								"type": "text",
+								"attrs": {
+									"html": "• The thing you are most proud of this year<br>• Something customers asked for that you delivered<br>• A moment worth remembering",
+									"size": 16,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b24",
+								"type": "heading",
+								"attrs": {
+									"text": "Next year",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b25",
+								"type": "text",
+								"attrs": {
+									"html": "Say in two sentences what you are working on, so readers have a reason to stay tuned.",
+									"size": 16,
+									"padding_bottom": 22
+								}
+							},
+							{
+								"id": "b26",
+								"type": "button",
+								"attrs": {
+									"label": "Read the full review",
+									"url": "{{site_url}}",
+									"radius": 6,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r32",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c31",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b29",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b30",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

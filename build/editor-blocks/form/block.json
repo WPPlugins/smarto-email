@@ -1,0 +1,123 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "smarto-email/form",
+  "title": "Newsletter sign-up form",
+  "category": "widgets",
+  "description": "A form that adds people to your subscribers in Smarto Email.",
+  "keywords": [
+    "newsletter",
+    "subscribe",
+    "email",
+    "form"
+  ],
+  "textdomain": "smarto-email",
+  "attributes": {
+    "lists": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "integer"
+      }
+    },
+    "names": {
+      "type": "string",
+      "default": "none",
+      "enum": [
+        "none",
+        "first",
+        "both"
+      ]
+    },
+    "layout": {
+      "type": "string",
+      "default": "inline",
+      "enum": [
+        "inline",
+        "stack"
+      ]
+    },
+    "labels": {
+      "type": "string",
+      "default": "hidden",
+      "enum": [
+        "hidden",
+        "shown"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "text": {
+      "type": "string",
+      "default": ""
+    },
+    "button": {
+      "type": "string",
+      "default": ""
+    },
+    "emailLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "firstLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "lastLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "fields": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "string"
+      }
+    },
+    "choose": {
+      "type": "boolean",
+      "default": false
+    },
+    "consent": {
+      "type": "string",
+      "default": ""
+    },
+    "privacy": {
+      "type": "boolean",
+      "default": false
+    },
+    "success": {
+      "type": "string",
+      "default": ""
+    },
+    "color": {
+      "type": "string",
+      "default": ""
+    },
+    "textColor": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "left",
+      "center",
+      "right",
+      "wide"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "smarto-email-form"
+}

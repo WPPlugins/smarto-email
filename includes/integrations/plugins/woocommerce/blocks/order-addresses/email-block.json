@@ -1,0 +1,11 @@
+{
+	"name": "wc-order-addresses",
+	"title": "Addresses",
+	"attributes": {
+		"show_billing": { "type": "bool", "default": true },
+		"show_shipping": { "type": "bool", "default": true },
+		"size": { "type": "int", "min": 12, "max": 20, "default": 14 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

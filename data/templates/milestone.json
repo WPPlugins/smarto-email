@@ -1,0 +1,297 @@
+{
+	"title": "Anniversary",
+	"category": "Customers",
+	"order": 76,
+	"description": "Marks a year together with a few numbers and a gift.",
+	"subject": "One year together",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "pine",
+			"preheader": "A look back at your first year with us.",
+			"colors": {
+				"page": "#f1efe8",
+				"surface": "#ffffff",
+				"tint": "#efe9dc",
+				"text": "#1d3a2f",
+				"accent": "#1d3a2f",
+				"on_accent": "#ffffff",
+				"line": "#ddd6c6"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r8",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 48,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c7",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "ONE YEAR",
+									"size": 12,
+									"align": "center",
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b5",
+								"type": "heading",
+								"attrs": {
+									"text": "A year already, {{first_name|friend}}.",
+									"size": 38,
+									"align": "center",
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "You joined us a year ago today. Thank you for staying.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r18",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b9",
+								"type": "heading",
+								"attrs": {
+									"text": "12",
+									"level": "h2",
+									"size": 40,
+									"align": "center",
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b10",
+								"type": "text",
+								"attrs": {
+									"html": "months with us",
+									"size": 14,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c14",
+						"width": 34,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "heading",
+								"attrs": {
+									"text": "8",
+									"level": "h2",
+									"size": 40,
+									"align": "center",
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b13",
+								"type": "text",
+								"attrs": {
+									"html": "orders placed",
+									"size": 14,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c17",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b15",
+								"type": "heading",
+								"attrs": {
+									"text": "3",
+									"level": "h2",
+									"size": 40,
+									"align": "center",
+									"padding_bottom": 2
+								}
+							},
+							{
+								"id": "b16",
+								"type": "text",
+								"attrs": {
+									"html": "friends invited",
+									"size": 14,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r23",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c22",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b19",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 28
+								}
+							},
+							{
+								"id": "b20",
+								"type": "text",
+								"attrs": {
+									"html": "To say thanks, here is a gift for your next order. It is on your account already, so there is no code to remember.",
+									"size": 16,
+									"align": "center",
+									"padding_bottom": 22
+								}
+							},
+							{
+								"id": "b21",
+								"type": "button",
+								"attrs": {
+									"label": "Use your gift",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r26",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 0,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c25",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b24",
+								"type": "spacer",
+								"attrs": {
+									"height": 20
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r30",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c29",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b27",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b28",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you are a customer of <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

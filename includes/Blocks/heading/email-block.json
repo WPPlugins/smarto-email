@@ -1,0 +1,13 @@
+{
+	"name": "heading",
+	"title": "Heading",
+	"attributes": {
+		"text": { "type": "html", "default": "Write a heading" },
+		"level": { "type": "enum", "options": [ "h1", "h2", "h3" ], "default": "h1" },
+		"size": { "type": "int", "min": 14, "max": 64, "default": 30 },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "left" },
+		"color": { "type": "color", "default": "" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 12 }
+	}
+}

@@ -1,0 +1,222 @@
+{
+	"title": "Webinar",
+	"category": "Event",
+	"order": 52,
+	"description": "An online session with what people will learn and the agenda in a table.",
+	"subject": "Live session: a practical guide in 45 minutes",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "lagoon",
+			"preheader": "Free, online and recorded. Save your place.",
+			"colors": {
+				"page": "#ebf3f2",
+				"surface": "#ffffff",
+				"tint": "#dff0ee",
+				"text": "#0f3b3a",
+				"accent": "#0f6e6a",
+				"on_accent": "#ffffff",
+				"line": "#c5dfdc"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r9",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 44,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c8",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "LIVE ONLINE SESSION",
+									"size": 12,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b5",
+								"type": "heading",
+								"attrs": {
+									"text": "A practical guide, in 45 minutes.",
+									"size": 36,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "Tuesday 9 June at 16:00. Free to join, and everyone who signs up gets the recording.",
+									"size": 17,
+									"padding_bottom": 24
+								}
+							},
+							{
+								"id": "b7",
+								"type": "button",
+								"attrs": {
+									"label": "Save my place",
+									"url": "{{site_url}}",
+									"radius": 6,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r15",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c14",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "heading",
+								"attrs": {
+									"text": "You will learn",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b11",
+								"type": "text",
+								"attrs": {
+									"html": "• The first thing people will be able to do afterwards<br>• A second skill, put as plainly as the first<br>• One mistake to avoid, and what to do instead",
+									"size": 16,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b12",
+								"type": "heading",
+								"attrs": {
+									"text": "Agenda",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b13",
+								"type": "table",
+								"attrs": {
+									"rows": [
+										{
+											"c1": "Time",
+											"c2": "Topic",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "16:00",
+											"c2": "Welcome and the plan for the session",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "16:05",
+											"c2": "The guide, step by step",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "16:35",
+											"c2": "Your questions",
+											"c3": "",
+											"c4": ""
+										}
+									],
+									"columns": 2,
+									"last_right": false
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c18",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

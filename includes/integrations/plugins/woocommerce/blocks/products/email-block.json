@@ -1,0 +1,19 @@
+{
+	"name": "wc-products",
+	"title": "Products",
+	"attributes": {
+		"source": { "type": "enum", "options": [ "picked", "newest", "sale", "featured", "best" ], "default": "newest" },
+		"ids": { "type": "ids", "max": 12, "default": [] },
+		"category": { "type": "int", "min": 0, "max": 2000000000, "default": 0 },
+		"count": { "type": "int", "min": 1, "max": 12, "default": 3 },
+		"columns": { "type": "int", "min": 1, "max": 3, "default": 3 },
+		"show_image": { "type": "bool", "default": true },
+		"show_price": { "type": "bool", "default": true },
+		"show_button": { "type": "bool", "default": true },
+		"button_label": { "type": "string", "default": "View product" },
+		"align": { "type": "enum", "options": [ "left", "center" ], "default": "left" },
+		"size": { "type": "int", "min": 13, "max": 18, "default": 15 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

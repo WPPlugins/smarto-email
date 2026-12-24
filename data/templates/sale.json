@@ -1,0 +1,219 @@
+{
+	"title": "Sale",
+	"category": "Sale",
+	"order": 30,
+	"description": "A bold offer, the terms in two columns and a code to copy.",
+	"subject": "20% off everything, 48 hours only",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "clay",
+			"preheader": "Ends Sunday at midnight. The code is inside.",
+			"colors": {
+				"page": "#f6efe9",
+				"surface": "#ffffff",
+				"tint": "#fbeee6",
+				"text": "#3b1f14",
+				"accent": "#c8502e",
+				"on_accent": "#ffffff",
+				"line": "#ead9cd"
+			}
+		},
+		"rows": [
+			{
+				"id": "r6",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 56,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c5",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "48 HOURS ONLY",
+									"size": 12,
+									"align": "center",
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b2",
+								"type": "heading",
+								"attrs": {
+									"text": "20% off everything.",
+									"size": 46,
+									"align": "center",
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Every product, no minimum order. The sale ends Sunday at midnight.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 28
+								}
+							},
+							{
+								"id": "b4",
+								"type": "button",
+								"attrs": {
+									"label": "Shop the sale",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 999,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r10",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c9",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b7",
+								"type": "text",
+								"attrs": {
+									"html": "Use this code at checkout",
+									"size": 13,
+									"align": "center",
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b8",
+								"type": "heading",
+								"attrs": {
+									"text": "WEEKEND20",
+									"level": "h2",
+									"size": 28,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r17",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c13",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b11",
+								"type": "heading",
+								"attrs": {
+									"text": "What is included",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b12",
+								"type": "text",
+								"attrs": {
+									"html": "Everything in the shop, including new arrivals and items already reduced.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c16",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b14",
+								"type": "heading",
+								"attrs": {
+									"text": "Good to know",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b15",
+								"type": "text",
+								"attrs": {
+									"html": "One use per customer. Free returns for 30 days, as always.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r21",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c20",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b18",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b19",
+								"type": "text",
+								"attrs": {
+									"html": "You get offers from <a href=\"{{site_url}}\">{{site_name}}</a> because you asked for them.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

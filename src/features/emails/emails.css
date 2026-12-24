@@ -1,0 +1,73 @@
+.se-app .se-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+	line-height: 22px;
+}
+
+.se-app .se-table th {
+	padding: 12px 20px;
+	border-bottom: 1px solid var(--se-line);
+	color: var(--se-ink-3);
+	font-family: var(--se-mono);
+	font-size: 11px;
+	line-height: 16px;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-align: left;
+	text-transform: uppercase;
+}
+
+.se-app .se-table td {
+	padding: 12px 20px;
+	border-bottom: 1px solid var(--se-line);
+	vertical-align: middle;
+}
+
+.se-app .se-table tr:last-child td {
+	border-bottom: 0;
+}
+
+.se-app .se-table tbody tr:hover td {
+	background: var(--se-paper);
+}
+
+.se-app .se-table tbody tr:last-child td:first-child {
+	border-bottom-left-radius: var(--se-radius-lg);
+}
+
+.se-app .se-table tbody tr:last-child td:last-child {
+	border-bottom-right-radius: var(--se-radius-lg);
+}
+
+.se-app .se-table .is-num {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.se-app .se-table .is-actions {
+	width: 1%;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	text-align: right;
+}
+
+.se-app .se-table-title {
+	color: var(--se-ink);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.se-app .se-table-title:hover {
+	color: var(--se-accent);
+	text-decoration: underline;
+}
+
+@media (max-width: 782px) {
+	.se-app .se-table th:nth-child(2),
+	.se-app .se-table td:nth-child(2),
+	.se-app .se-table th:nth-child(4),
+	.se-app .se-table td:nth-child(4) {
+		display: none;
+	}
+}

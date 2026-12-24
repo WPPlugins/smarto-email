@@ -1,0 +1,19 @@
+{
+	"name": "wc-coupon",
+	"title": "Coupon",
+	"attributes": {
+		"label": { "type": "string", "default": "Your coupon code" },
+		"code": { "type": "string", "default": "SAVE10" },
+		"note": { "type": "string", "default": "Enter the code at checkout." },
+		"button_label": { "type": "string", "default": "Shop now" },
+		"url": { "type": "url", "default": "{{site_url}}" },
+		"frame": { "type": "enum", "options": [ "dashed", "solid", "filled" ], "default": "dashed" },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"code_size": { "type": "int", "min": 18, "max": 40, "default": 26 },
+		"radius": { "type": "int", "min": 0, "max": 24, "default": 8 },
+		"bg": { "type": "color", "default": "" },
+		"color": { "type": "color", "default": "" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

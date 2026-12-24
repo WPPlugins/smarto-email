@@ -1,0 +1,132 @@
+.se-app .se-log-notice {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 16px;
+	padding: 14px 20px;
+	background: var(--se-warn-tint);
+}
+
+.se-app .se-log-notice p {
+	margin: 0;
+	color: var(--se-ink);
+}
+
+.se-app .se-log-open {
+	display: block;
+	max-width: 100%;
+	padding: 0;
+	border: 0;
+	background: none;
+	font: inherit;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+}
+
+.se-app .se-log-open:hover {
+	text-decoration: underline;
+}
+
+.se-app .se-log-error {
+	display: block;
+	color: var(--se-bad);
+	font-size: 12px;
+	line-height: 18px;
+}
+
+.se-app .se-log-to {
+	max-width: 240px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.se-app .se-log-time {
+	white-space: nowrap;
+}
+
+.se-app .se-log-meta {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px 24px;
+	margin: 0 0 16px;
+}
+
+.se-app .se-log-meta .is-wide {
+	grid-column: 1 / -1;
+}
+
+.se-app .se-log-meta dt {
+	margin: 0 0 2px;
+	color: var(--se-ink-3);
+	font-family: var(--se-mono);
+	font-size: 11px;
+	line-height: 16px;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.se-app .se-log-meta dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+	color: var(--se-ink);
+	font-size: 14px;
+	line-height: 22px;
+}
+
+.se-app .se-log-meta dd.se-log-error {
+	color: var(--se-bad);
+	font-size: 14px;
+	line-height: 22px;
+}
+
+.se-app .se-log-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.se-app .se-log-sub {
+	display: block;
+	color: var(--se-ink-3);
+	font-size: 12px;
+	line-height: 18px;
+}
+
+.se-app .se-log-links {
+	margin: 0 0 16px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+}
+
+.se-app .se-log-url {
+	overflow-wrap: anywhere;
+	font-family: var(--se-mono);
+	font-size: 12px;
+	line-height: 18px;
+}
+
+.se-app .se-log-nocontent {
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-sunken);
+}
+
+@media (max-width: 782px) {
+	.se-app .se-log-notice {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.se-app .se-log-meta {
+		grid-template-columns: 1fr;
+	}
+
+	.se-app .se-log-table th:nth-child(4),
+	.se-app .se-log-table td:nth-child(4) {
+		display: none;
+	}
+}

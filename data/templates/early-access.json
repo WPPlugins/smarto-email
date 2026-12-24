@@ -1,0 +1,194 @@
+{
+	"title": "Early access",
+	"category": "Sale",
+	"order": 32,
+	"description": "Gives subscribers a head start on a sale, with the hours and a code.",
+	"subject": "Your early access starts now",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "berry",
+			"preheader": "Subscribers shop 24 hours before everyone else.",
+			"colors": {
+				"page": "#f6eef1",
+				"surface": "#ffffff",
+				"tint": "#f8e8ee",
+				"text": "#4a1230",
+				"accent": "#a02c64",
+				"on_accent": "#ffffff",
+				"line": "#ead3dc"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r9",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 48,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c8",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "SUBSCRIBERS ONLY",
+									"size": 12,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b5",
+								"type": "heading",
+								"attrs": {
+									"text": "You are in a day early.",
+									"size": 40,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "The sale opens to everyone tomorrow. Until then it is yours alone, with the full range still in stock.",
+									"size": 17,
+									"padding_bottom": 24
+								}
+							},
+							{
+								"id": "b7",
+								"type": "button",
+								"attrs": {
+									"label": "Shop before everyone else",
+									"url": "{{site_url}}",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r12",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "table",
+								"attrs": {
+									"rows": [
+										{
+											"c1": "Early access",
+											"c2": "Today, all day",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Public sale",
+											"c2": "From tomorrow, 9:00",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Your code",
+											"c2": "EARLY15",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Saving",
+											"c2": "15% on every order",
+											"c3": "",
+											"c4": ""
+										}
+									],
+									"columns": 2,
+									"header": false,
+									"size": 15
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r16",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c15",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b13",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b14",
+								"type": "text",
+								"attrs": {
+									"html": "You get offers from <a href=\"{{site_url}}\">{{site_name}}</a> because you asked for them.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

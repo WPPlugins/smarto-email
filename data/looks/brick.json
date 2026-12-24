@@ -1,0 +1,13 @@
+{
+	"title": "Brick",
+	"order": 100,
+	"colors": {
+		"page": "#f5ecea",
+		"surface": "#ffffff",
+		"tint": "#f6e4df",
+		"text": "#3a1512",
+		"accent": "#9c2f24",
+		"on_accent": "#ffffff",
+		"line": "#e8cfc8"
+	}
+}

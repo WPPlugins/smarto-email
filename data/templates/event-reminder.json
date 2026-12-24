@@ -1,0 +1,202 @@
+{
+	"title": "Event reminder",
+	"category": "Event",
+	"order": 54,
+	"description": "A short reminder the day before, with the practical details.",
+	"subject": "Tomorrow: your seat is waiting",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "sun",
+			"preheader": "Doors open at 18:30. Here is what you need.",
+			"colors": {
+				"page": "#f6f3e4",
+				"surface": "#ffffff",
+				"tint": "#fff4bf",
+				"text": "#111111",
+				"accent": "#111111",
+				"on_accent": "#ffffff",
+				"line": "#e6dfb9"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r7",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 40,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c6",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "See you tomorrow, {{first_name|friend}}.",
+									"size": 34,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Your seat is booked. Here is everything you need for the evening.",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r13",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c12",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b8",
+								"type": "table",
+								"attrs": {
+									"rows": [
+										{
+											"c1": "Date",
+											"c2": "Thursday 14 May",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Doors open",
+											"c2": "18:30",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Place",
+											"c2": "The Old Print Hall, 12 Market Street",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Bring",
+											"c2": "This email, on your phone or printed",
+											"c3": "",
+											"c4": ""
+										}
+									],
+									"columns": 2,
+									"header": false,
+									"size": 15,
+									"last_right": false
+								}
+							},
+							{
+								"id": "b9",
+								"type": "spacer",
+								"attrs": {
+									"height": 16
+								}
+							},
+							{
+								"id": "b10",
+								"type": "button",
+								"attrs": {
+									"label": "Get directions",
+									"url": "{{site_url}}",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b11",
+								"type": "text",
+								"attrs": {
+									"html": "Plans changed? <a href=\"{{site_url}}\">Give your seat to someone else</a>.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r17",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c16",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b14",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b15",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you booked a seat at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

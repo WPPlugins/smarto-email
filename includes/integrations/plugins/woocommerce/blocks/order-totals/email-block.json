@@ -1,0 +1,9 @@
+{
+	"name": "wc-order-totals",
+	"title": "Order totals",
+	"attributes": {
+		"size": { "type": "int", "min": 12, "max": 20, "default": 15 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 24 }
+	}
+}

@@ -1,0 +1,132 @@
+{
+	"title": "Plain letter",
+	"category": "Newsletter",
+	"order": 24,
+	"description": "A personal note in plain type, signed by one person.",
+	"subject": "A short note from {{site_name}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "ink",
+			"preheader": "A few words from me, and one request.",
+			"colors": {
+				"page": "#ebebe7",
+				"surface": "#ffffff",
+				"tint": "#f1f1ee",
+				"text": "#1a1c20",
+				"accent": "#1a1c20",
+				"on_accent": "#ffffff",
+				"line": "#dcdcd6"
+			}
+		},
+		"rows": [
+			{
+				"id": "r8",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 48,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c7",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "Hi {{first_name|there}},",
+									"size": 17,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b2",
+								"type": "text",
+								"attrs": {
+									"html": "Start with why you are writing today. A letter works best when it sounds like one person talking to one reader, so write the way you speak.",
+									"size": 17,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Use the second paragraph for the news itself. Say what changed, what it means for the reader and when it happens.",
+									"size": 17,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "Close with one request, such as a reply, a visit or a look at something new. <a href=\"{{site_url}}\">Here is the link</a>.",
+									"size": 17,
+									"padding_bottom": 24
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Thank you for reading,",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>Your name</strong><br>{{site_name}}",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r12",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b9",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b10",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

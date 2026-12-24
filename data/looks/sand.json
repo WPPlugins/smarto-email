@@ -1,0 +1,13 @@
+{
+	"title": "Sand",
+	"order": 120,
+	"colors": {
+		"page": "#f4efe4",
+		"surface": "#ffffff",
+		"tint": "#f3ead9",
+		"text": "#3a2f1c",
+		"accent": "#a0691a",
+		"on_accent": "#ffffff",
+		"line": "#e3d6bd"
+	}
+}

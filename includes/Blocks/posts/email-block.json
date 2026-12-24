@@ -1,0 +1,20 @@
+{
+	"name": "posts",
+	"title": "Posts",
+	"attributes": {
+		"source": { "type": "enum", "options": [ "latest", "category", "picked" ], "default": "latest" },
+		"ids": { "type": "ids", "max": 12, "default": [] },
+		"category": { "type": "int", "min": 0, "max": 2000000000, "default": 0 },
+		"count": { "type": "int", "min": 1, "max": 12, "default": 3 },
+		"columns": { "type": "int", "min": 0, "max": 3, "default": 0 },
+		"show_image": { "type": "bool", "default": true },
+		"show_date": { "type": "bool", "default": false },
+		"show_excerpt": { "type": "bool", "default": true },
+		"excerpt_words": { "type": "int", "min": 5, "max": 60, "default": 20 },
+		"link_label": { "type": "string", "default": "Read more" },
+		"title_size": { "type": "int", "min": 14, "max": 28, "default": 18 },
+		"size": { "type": "int", "min": 12, "max": 18, "default": 14 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

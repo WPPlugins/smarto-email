@@ -1,0 +1,68 @@
+.se-app .se-seg-rules {
+	display: grid;
+	gap: 8px;
+	margin: 4px 0 12px;
+}
+
+.se-app .se-seg-rule {
+	display: grid;
+	grid-template-columns: minmax(0, 150px) minmax(0, 1.2fr) minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 8px;
+	padding: 8px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-sunken);
+}
+
+.se-app .se-seg-rule .se-select,
+.se-app .se-seg-rule .se-input {
+	width: 100%;
+	min-width: 0;
+	background: var(--se-surface);
+}
+
+.se-app .se-seg-days {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.se-app .se-seg-days .se-input {
+	width: 88px;
+	flex: none;
+}
+
+.se-app .se-seg-note {
+	margin: 16px 0 0;
+}
+
+.se-app .se-seg-count {
+	margin-right: auto;
+	color: var(--se-ink-2);
+	font-size: 13px;
+}
+
+.se-app .se-seg-summary {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.se-app .se-seg-summary li {
+	margin: 0;
+}
+
+@media (max-width: 720px) {
+	.se-app .se-seg-rule {
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+
+	.se-app .se-seg-rule .se-seg-field {
+		grid-column: 1 / -1;
+	}
+
+	.se-app .se-seg-rule .se-seg-op {
+		grid-column: 1 / -1;
+	}
+}

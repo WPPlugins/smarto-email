@@ -1,0 +1,465 @@
+{
+	"title": "Weekly digest",
+	"category": "Newsletter",
+	"order": 22,
+	"description": "Five short links in a numbered list, quick to write every week.",
+	"subject": "Five things worth your time this week",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "moss",
+			"preheader": "Five short reads, picked by hand.",
+			"colors": {
+				"page": "#eef0e6",
+				"surface": "#ffffff",
+				"tint": "#e6ebd6",
+				"text": "#2a3319",
+				"accent": "#55702a",
+				"on_accent": "#ffffff",
+				"line": "#d3dabd"
+			}
+		},
+		"rows": [
+			{
+				"id": "r5",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 18,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 60,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c4",
+						"width": 40,
+						"blocks": [
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Weekly digest",
+									"size": 13,
+									"align": "right",
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r9",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c8",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b6",
+								"type": "heading",
+								"attrs": {
+									"text": "Five things worth your time this week",
+									"size": 30,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b7",
+								"type": "text",
+								"attrs": {
+									"html": "A short note that sets the scene in one or two sentences, then straight to the links.",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r16",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 12,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>01</strong>",
+									"size": 15,
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c15",
+						"width": 88,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "heading",
+								"attrs": {
+									"text": "The first link, with a headline that says what it is",
+									"level": "h3",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b13",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence on why it is worth a click. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 14,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b14",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r23",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c18",
+						"width": 12,
+						"blocks": [
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>02</strong>",
+									"size": 15,
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c22",
+						"width": 88,
+						"blocks": [
+							{
+								"id": "b19",
+								"type": "heading",
+								"attrs": {
+									"text": "The second link",
+									"level": "h3",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b20",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence on why it is worth a click. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 14,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b21",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r30",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c25",
+						"width": 12,
+						"blocks": [
+							{
+								"id": "b24",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>03</strong>",
+									"size": 15,
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c29",
+						"width": 88,
+						"blocks": [
+							{
+								"id": "b26",
+								"type": "heading",
+								"attrs": {
+									"text": "The third link",
+									"level": "h3",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b27",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence on why it is worth a click. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 14,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b28",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r37",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c32",
+						"width": 12,
+						"blocks": [
+							{
+								"id": "b31",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>04</strong>",
+									"size": 15,
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c36",
+						"width": 88,
+						"blocks": [
+							{
+								"id": "b33",
+								"type": "heading",
+								"attrs": {
+									"text": "The fourth link",
+									"level": "h3",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b34",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence on why it is worth a click. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 14,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b35",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r44",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 8,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c39",
+						"width": 12,
+						"blocks": [
+							{
+								"id": "b38",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>05</strong>",
+									"size": 15,
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c43",
+						"width": 88,
+						"blocks": [
+							{
+								"id": "b40",
+								"type": "heading",
+								"attrs": {
+									"text": "The fifth link",
+									"level": "h3",
+									"size": 17,
+									"padding_bottom": 4
+								}
+							},
+							{
+								"id": "b41",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence on why it is worth a click. <a href=\"{{site_url}}\">Read it</a>",
+									"size": 14,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b42",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r47",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c46",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b45",
+								"type": "text",
+								"attrs": {
+									"html": "Found something we should share next week? Reply and tell us.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r51",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c50",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b48",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b49",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

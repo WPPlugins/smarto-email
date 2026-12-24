@@ -1,0 +1,10 @@
+{
+	"name": "divider",
+	"title": "Divider",
+	"attributes": {
+		"color": { "type": "color", "default": "" },
+		"thickness": { "type": "int", "min": 1, "max": 8, "default": 1 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 24 }
+	}
+}

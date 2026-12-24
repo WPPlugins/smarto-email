@@ -1,0 +1,15 @@
+{
+	"name": "video",
+	"title": "Video",
+	"attributes": {
+		"url": { "type": "url", "default": "" },
+		"image": { "type": "url", "default": "" },
+		"alt": { "type": "string", "default": "" },
+		"play": { "type": "enum", "options": [ "dark", "light" ], "default": "dark" },
+		"width": { "type": "int", "min": 30, "max": 100, "default": 100 },
+		"radius": { "type": "int", "min": 0, "max": 40, "default": 0 },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

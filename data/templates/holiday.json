@@ -1,0 +1,186 @@
+{
+	"title": "Season greetings",
+	"category": "Seasonal",
+	"order": 80,
+	"description": "A warm end of year message with opening hours over the holidays.",
+	"subject": "Warm wishes from all of us at {{site_name}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "brick",
+			"preheader": "Thank you for this year, and our hours over the holidays.",
+			"colors": {
+				"page": "#f5ecea",
+				"surface": "#ffffff",
+				"tint": "#f6e4df",
+				"text": "#3a1512",
+				"accent": "#9c2f24",
+				"on_accent": "#ffffff",
+				"line": "#e8cfc8"
+			}
+		},
+		"rows": [
+			{
+				"id": "r5",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 60,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c4",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "{{site_name}}",
+									"size": 14,
+									"align": "center",
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b2",
+								"type": "heading",
+								"attrs": {
+									"text": "Warm wishes for the season.",
+									"size": 42,
+									"align": "center",
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Thank you for being with us this year. We wish you a calm holiday and a good start to the new year.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r11",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b6",
+								"type": "heading",
+								"attrs": {
+									"text": "Our hours over the holidays",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b7",
+								"type": "table",
+								"attrs": {
+									"rows": [
+										{
+											"c1": "24 December",
+											"c2": "Open until 13:00",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "25 and 26 December",
+											"c2": "Closed",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "27 to 30 December",
+											"c2": "10:00 to 16:00",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "31 December and 1 January",
+											"c2": "Closed",
+											"c3": "",
+											"c4": ""
+										}
+									],
+									"columns": 2,
+									"header": false,
+									"size": 15
+								}
+							},
+							{
+								"id": "b8",
+								"type": "spacer",
+								"attrs": {
+									"height": 12
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "Orders placed before 20 December arrive in time. Later orders ship from 2 January.",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r15",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c14",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b13",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

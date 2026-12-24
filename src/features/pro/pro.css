@@ -1,0 +1,341 @@
+.se-app .se-pro-mark {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	height: 20px;
+	padding: 0 8px;
+	border-radius: 999px;
+	background: var(--se-accent-tint);
+	color: var(--se-accent);
+	font-size: 11px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	white-space: nowrap;
+}
+
+.se-app .se-pro-heading {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.se-app .se-pro-preview {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	overflow: hidden;
+}
+
+.se-app .se-pro-copy {
+	padding: 40px;
+}
+
+.se-app .se-pro-lead {
+	max-width: 520px;
+	margin-top: 8px;
+	color: var(--se-ink-2);
+}
+
+.se-app .se-pro-parts {
+	margin: 28px 0 0;
+	border-top: 1px solid var(--se-line);
+}
+
+.se-app .se-pro-parts > div {
+	display: grid;
+	grid-template-columns: 112px minmax(0, 1fr);
+	gap: 16px;
+	padding: 12px 0;
+	border-bottom: 1px solid var(--se-line);
+}
+
+.se-app .se-pro-parts dt {
+	font-weight: 600;
+}
+
+.se-app .se-pro-parts dd {
+	margin: 0;
+	color: var(--se-ink-2);
+}
+
+.se-app .se-pro-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 20px;
+	margin-top: 28px;
+}
+
+.se-app .se-pro-actions .se-btn {
+	height: 40px;
+	padding: 0 16px;
+	font-size: 14px;
+}
+
+.se-app .se-pro-hide {
+	color: var(--se-ink-3);
+	font-size: 13px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.se-app .se-pro-hide:hover {
+	color: var(--se-ink);
+}
+
+/* The example flow: a picture, nothing in it can be used. */
+.se-app .se-pro-flow {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 56px 32px 40px;
+	border-left: 1px solid var(--se-line);
+	background-color: var(--se-paper);
+	background-image: radial-gradient(var(--se-line-strong) 1px, transparent 1px);
+	background-size: 16px 16px;
+	user-select: none;
+}
+
+.se-app .se-pro-flow-tag {
+	position: absolute;
+	top: 16px;
+	left: 20px;
+	padding: 2px 8px;
+	border: 1px solid var(--se-line);
+	border-radius: 4px;
+	background: var(--se-surface);
+	color: var(--se-ink-3);
+	font-size: 11px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.se-app .se-pro-flow-steps {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+	max-width: 460px;
+}
+
+.se-app .se-pro-node {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	width: 100%;
+	max-width: 260px;
+	margin-bottom: 24px;
+	padding: 10px 12px;
+	border: 1px solid var(--se-line-strong);
+	border-radius: var(--se-radius-lg);
+	background: var(--se-surface);
+}
+
+.se-app .se-pro-node::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	width: 1px;
+	height: 25px;
+	margin-top: 1px;
+	background: var(--se-line-strong);
+}
+
+.se-app .se-pro-node-icon {
+	display: flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	border-radius: var(--se-radius);
+	background: var(--se-sunken);
+	color: var(--se-ink-2);
+}
+
+.se-app .se-pro-node.is-start .se-pro-node-icon {
+	background: var(--se-accent);
+	color: #ffffff;
+}
+
+.se-app .se-pro-node-text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.se-app .se-pro-node-kind {
+	color: var(--se-ink-3);
+	font-size: 12px;
+	line-height: 16px;
+}
+
+.se-app .se-pro-node strong {
+	overflow: hidden;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.se-app .se-pro-paths {
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	width: 100%;
+}
+
+.se-app .se-pro-paths::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: calc(25% - 4px);
+	left: calc(25% - 4px);
+	height: 1px;
+	background: var(--se-line-strong);
+}
+
+.se-app .se-pro-path {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: 16px;
+}
+
+.se-app .se-pro-path::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 50%;
+	width: 1px;
+	height: 16px;
+	background: var(--se-line-strong);
+}
+
+.se-app .se-pro-path-name {
+	position: relative;
+	margin-bottom: 12px;
+	padding: 1px 8px;
+	border: 1px solid var(--se-line-strong);
+	border-radius: 999px;
+	background: var(--se-surface);
+	color: var(--se-ink-2);
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 500;
+}
+
+.se-app .se-pro-path-name::after {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	width: 1px;
+	height: 13px;
+	margin-top: 1px;
+	background: var(--se-line-strong);
+}
+
+.se-app .se-pro-path .se-pro-node {
+	margin-bottom: 0;
+}
+
+.se-app .se-pro-path .se-pro-node::after {
+	content: none;
+}
+
+/* The note in place of the template library. */
+.se-app .se-pro-library {
+	max-width: 640px;
+	padding: 32px;
+}
+
+/* The note in the builder. */
+.se-app .se-pro-points {
+	display: grid;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.se-app .se-pro-points li {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	color: var(--se-ink);
+}
+
+.se-app .se-pro-points svg {
+	flex: none;
+	margin-top: 4px;
+	color: var(--se-accent);
+}
+
+.se-app .se-dialog-head .se-pro-mark {
+	margin-right: auto;
+}
+
+@media (max-width: 960px) {
+	.se-app .se-pro-preview {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.se-app .se-pro-flow {
+		border-top: 1px solid var(--se-line);
+		border-left: 0;
+	}
+}
+
+@media (max-width: 600px) {
+	.se-app .se-pro-copy {
+		padding: 24px 20px;
+	}
+
+	.se-app .se-pro-parts > div {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 2px;
+	}
+
+	.se-app .se-pro-flow {
+		padding: 56px 16px 32px;
+	}
+
+	.se-app .se-pro-paths {
+		gap: 8px;
+	}
+
+	.se-app .se-pro-node {
+		gap: 8px;
+		padding: 8px;
+	}
+}
+
+.se-app .se-pro-note {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 16px 0 0;
+	padding: 12px 14px;
+	border: 1px dashed var(--se-line-strong);
+	border-radius: var(--se-radius);
+	color: var(--se-ink-2);
+	font-size: 13px;
+	line-height: 18px;
+}
+
+.se-app .se-pro-note a {
+	margin-left: auto;
+	color: var(--se-accent);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.se-app .se-pro-note a:hover {
+	text-decoration: underline;
+}

@@ -1,0 +1,28 @@
+{
+	"name": "menu",
+	"title": "Menu",
+	"attributes": {
+		"items": {
+			"type": "items",
+			"max": 8,
+			"fields": {
+				"label": { "type": "string", "default": "" },
+				"url": { "type": "url", "default": "" }
+			},
+			"default": [
+				{ "label": "Shop", "url": "{{site_url}}" },
+				{ "label": "About", "url": "{{site_url}}" },
+				{ "label": "Contact", "url": "{{site_url}}" }
+			]
+		},
+		"separator": { "type": "enum", "options": [ "none", "dot", "bar" ], "default": "none" },
+		"size": { "type": "int", "min": 11, "max": 22, "default": 14 },
+		"gap": { "type": "int", "min": 4, "max": 32, "default": 12 },
+		"bold": { "type": "bool", "default": true },
+		"underline": { "type": "bool", "default": false },
+		"color": { "type": "color", "default": "" },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 4 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 4 }
+	}
+}

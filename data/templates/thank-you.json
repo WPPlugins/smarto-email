@@ -1,0 +1,245 @@
+{
+	"title": "Thank you",
+	"category": "Customers",
+	"order": 70,
+	"description": "A warm thanks after a first order, with what happens next.",
+	"subject": "Thank you, {{first_name|friend}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "sand",
+			"preheader": "Your order means a lot to a small team.",
+			"colors": {
+				"page": "#f4efe4",
+				"surface": "#ffffff",
+				"tint": "#f3ead9",
+				"text": "#3a2f1c",
+				"accent": "#a0691a",
+				"on_accent": "#ffffff",
+				"line": "#e3d6bd"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r7",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c6",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "Thank you, {{first_name|friend}}.",
+									"size": 40,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Your order means a lot to us. Every parcel is packed by hand by a small team, and we hope it shows when it arrives.",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r17",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b8",
+								"type": "heading",
+								"attrs": {
+									"text": "Now",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "We are getting your order ready.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c13",
+						"width": 34,
+						"blocks": [
+							{
+								"id": "b11",
+								"type": "heading",
+								"attrs": {
+									"text": "Next",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b12",
+								"type": "text",
+								"attrs": {
+									"html": "You get an email with tracking when it ships.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c16",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b14",
+								"type": "heading",
+								"attrs": {
+									"text": "After",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b15",
+								"type": "text",
+								"attrs": {
+									"html": "Not right? Send it back within 30 days.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r21",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c20",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b18",
+								"type": "text",
+								"attrs": {
+									"html": "If you have a question about your order, reply to this email. A person reads every message.",
+									"size": 16,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b19",
+								"type": "button",
+								"attrs": {
+									"label": "See your order",
+									"url": "{{site_url}}",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r25",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c24",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b22",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b23",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you are a customer of <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

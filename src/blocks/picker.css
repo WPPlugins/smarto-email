@@ -1,0 +1,137 @@
+.se-app .se-pick-list {
+	display: grid;
+	gap: 4px;
+	margin: 0 0 8px;
+	padding: 0;
+	list-style: none;
+}
+
+.se-app .se-pick-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 40px;
+	margin: 0;
+	padding: 4px 4px 4px 6px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-surface);
+}
+
+.se-app .se-pick-thumb {
+	display: block;
+	flex: none;
+	width: 28px;
+	height: 28px;
+	border-radius: 4px;
+	background: var(--se-sunken);
+	object-fit: cover;
+}
+
+.se-app .se-pick-name {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	color: var(--se-ink);
+	font-size: 13px;
+	line-height: 20px;
+	text-align: left;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.se-app .se-pick-note {
+	flex: none;
+	max-width: 45%;
+	overflow: hidden;
+	color: var(--se-ink-3);
+	font-size: 12px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.se-app .se-pick-act {
+	display: grid;
+	flex: none;
+	width: 24px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--se-radius);
+	background: none;
+	color: var(--se-ink-3);
+	cursor: pointer;
+	place-items: center;
+}
+
+.se-app .se-pick-act:hover:not(:disabled) {
+	background: var(--se-sunken);
+	color: var(--se-ink);
+}
+
+.se-app .se-pick-act:disabled {
+	opacity: 0.35;
+	cursor: default;
+}
+
+.se-app .se-pick-remove:hover:not(:disabled) {
+	color: var(--se-bad);
+}
+
+.se-app .se-pick-act:focus-visible,
+.se-app .se-pick-found-item:focus-visible {
+	outline: 2px solid var(--se-accent);
+	outline-offset: 1px;
+}
+
+.se-app .se-pick-find {
+	position: relative;
+}
+
+.se-app .se-pick-find-icon {
+	position: absolute;
+	top: 50%;
+	left: 10px;
+	display: grid;
+	color: var(--se-ink-3);
+	transform: translateY(-50%);
+	pointer-events: none;
+}
+
+.se-app .se-pick-find .se-input {
+	width: 100%;
+	padding-left: 34px;
+}
+
+.se-app .se-pick-found {
+	display: grid;
+	max-height: 248px;
+	margin-top: 4px;
+	padding: 4px;
+	overflow-y: auto;
+	border: 1px solid var(--se-line-strong);
+	border-radius: var(--se-radius);
+	background: var(--se-surface);
+}
+
+.se-app .se-pick-found-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 38px;
+	padding: 4px 8px;
+	border: 0;
+	border-radius: var(--se-radius);
+	background: none;
+	cursor: pointer;
+}
+
+.se-app .se-pick-found-item:hover {
+	background: var(--se-accent-tint);
+}
+
+.se-app .se-pick-empty {
+	margin: 0;
+	padding: 8px;
+	color: var(--se-ink-3);
+}

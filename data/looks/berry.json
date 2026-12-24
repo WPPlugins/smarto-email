@@ -1,0 +1,13 @@
+{
+	"title": "Berry",
+	"order": 50,
+	"colors": {
+		"page": "#f6eef1",
+		"surface": "#ffffff",
+		"tint": "#f8e8ee",
+		"text": "#4a1230",
+		"accent": "#a02c64",
+		"on_accent": "#ffffff",
+		"line": "#ead3dc"
+	}
+}

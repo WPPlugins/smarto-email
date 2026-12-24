@@ -1,0 +1,16 @@
+{
+  "name": "smarto-email",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Admin app for the Smarto Email plugin.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.0.0",
+    "@fontsource-variable/jetbrains-mono": "^5.0.0",
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

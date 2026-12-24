@@ -1,0 +1,56 @@
+.se-app .se-signup {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: start;
+	gap: 16px;
+}
+
+.se-app .se-signup-side {
+	position: sticky;
+	top: 48px;
+}
+
+.se-app .se-signup-pair {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 0 16px;
+}
+
+.se-app .se-signup-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.se-app .se-signup-preview {
+	min-height: 96px;
+	margin-bottom: 12px;
+	padding: 24px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: #fff;
+	color: #16181d;
+	font-size: 15px;
+	line-height: 24px;
+}
+
+.se-app .se-signup-preview p {
+	color: inherit;
+}
+
+.se-app .se-signup-preview input[type="checkbox"] {
+	min-width: 0;
+	box-shadow: none;
+}
+
+@media (max-width: 1100px) {
+	.se-app .se-signup {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.se-app .se-signup-side {
+		position: static;
+		order: -1;
+	}
+}

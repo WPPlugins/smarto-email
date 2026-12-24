@@ -1,0 +1,14 @@
+{
+	"name": "footer",
+	"title": "Footer",
+	"attributes": {
+		"html": { "type": "html", "default": "{{company_name}}<br>{{company_address}}" },
+		"unsubscribe": { "type": "bool", "default": true },
+		"unsubscribe_label": { "type": "string", "default": "Unsubscribe" },
+		"size": { "type": "int", "min": 10, "max": 16, "default": 12 },
+		"color": { "type": "color", "default": "" },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

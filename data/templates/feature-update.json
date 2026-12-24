@@ -1,0 +1,237 @@
+{
+	"title": "What is new",
+	"category": "Product",
+	"order": 62,
+	"description": "A product update with one main change and a list of smaller ones.",
+	"subject": "What is new at {{site_name}} this month",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "slate",
+			"preheader": "One big change and four small ones.",
+			"colors": {
+				"page": "#eef1f3",
+				"surface": "#ffffff",
+				"tint": "#e6ebee",
+				"text": "#1f2d36",
+				"accent": "#35586b",
+				"on_accent": "#ffffff",
+				"line": "#d2dade"
+			}
+		},
+		"rows": [
+			{
+				"id": "r5",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 60,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c4",
+						"width": 40,
+						"blocks": [
+							{
+								"id": "b3",
+								"type": "text",
+								"attrs": {
+									"html": "Product update",
+									"size": 13,
+									"align": "right",
+									"padding_top": 2,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r11",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 40,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "THE BIG ONE",
+									"size": 12,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b7",
+								"type": "heading",
+								"attrs": {
+									"text": "Name the main change in plain words",
+									"size": 30,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b8",
+								"type": "text",
+								"attrs": {
+									"html": "Say what people can do now that they could not do last month, and where to find it.",
+									"size": 16,
+									"padding_bottom": 22
+								}
+							},
+							{
+								"id": "b9",
+								"type": "button",
+								"attrs": {
+									"label": "Try it",
+									"url": "{{site_url}}",
+									"radius": 6,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r17",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c16",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "heading",
+								"attrs": {
+									"text": "Also new",
+									"level": "h2",
+									"size": 20,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b13",
+								"type": "table",
+								"attrs": {
+									"rows": [
+										{
+											"c1": "New",
+											"c2": "A smaller feature, in a few words",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Improved",
+											"c2": "Something that now works better",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Improved",
+											"c2": "A second thing that got quicker",
+											"c3": "",
+											"c4": ""
+										},
+										{
+											"c1": "Fixed",
+											"c2": "A problem people reported",
+											"c3": "",
+											"c4": ""
+										}
+									],
+									"columns": 2,
+									"header": false,
+									"last_right": false
+								}
+							},
+							{
+								"id": "b14",
+								"type": "spacer",
+								"attrs": {
+									"height": 12
+								}
+							},
+							{
+								"id": "b15",
+								"type": "text",
+								"attrs": {
+									"html": "<a href=\"{{site_url}}\">Read the full list of changes</a>",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r21",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c20",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b18",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b19",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you are a customer of <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

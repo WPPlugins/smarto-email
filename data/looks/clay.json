@@ -1,0 +1,13 @@
+{
+	"title": "Clay",
+	"order": 20,
+	"colors": {
+		"page": "#f6efe9",
+		"surface": "#ffffff",
+		"tint": "#fbeee6",
+		"text": "#3b1f14",
+		"accent": "#c8502e",
+		"on_accent": "#ffffff",
+		"line": "#ead9cd"
+	}
+}

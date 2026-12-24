@@ -1,0 +1,8 @@
+{
+	"name": "wc-email-content",
+	"title": "Original content",
+	"attributes": {
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

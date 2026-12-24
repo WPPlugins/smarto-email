@@ -1,0 +1,31 @@
+{
+	"name": "social",
+	"title": "Social links",
+	"attributes": {
+		"items": {
+			"type": "items",
+			"max": 12,
+			"fields": {
+				"network": {
+					"type": "enum",
+					"options": [ "facebook", "instagram", "x", "linkedin", "youtube", "tiktok", "pinterest", "whatsapp", "telegram", "threads", "github", "discord", "reddit", "snapchat", "vimeo", "spotify", "medium", "mastodon", "rss", "website", "email" ],
+					"default": "website"
+				},
+				"url": { "type": "url", "default": "" }
+			},
+			"default": [
+				{ "network": "facebook", "url": "" },
+				{ "network": "instagram", "url": "" },
+				{ "network": "x", "url": "" }
+			]
+		},
+		"style": { "type": "enum", "options": [ "solid", "plain" ], "default": "solid" },
+		"shape": { "type": "enum", "options": [ "circle", "rounded", "square" ], "default": "circle" },
+		"size": { "type": "int", "min": 20, "max": 48, "default": 32 },
+		"gap": { "type": "int", "min": 2, "max": 32, "default": 10 },
+		"bg": { "type": "color", "default": "" },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

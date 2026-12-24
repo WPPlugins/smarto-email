@@ -1,0 +1,12 @@
+{
+	"name": "text",
+	"title": "Text",
+	"attributes": {
+		"html": { "type": "html", "default": "Write your message here." },
+		"size": { "type": "int", "min": 11, "max": 28, "default": 16 },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "left" },
+		"color": { "type": "color", "default": "" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

@@ -1,0 +1,172 @@
+{
+	"title": "Feedback request",
+	"category": "Customers",
+	"order": 72,
+	"description": "Asks one question and shows how the answers are used.",
+	"subject": "One question, one minute",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "berry",
+			"preheader": "Your answer decides what we work on next.",
+			"colors": {
+				"page": "#f6eef1",
+				"surface": "#ffffff",
+				"tint": "#f8e8ee",
+				"text": "#4a1230",
+				"accent": "#a02c64",
+				"on_accent": "#ffffff",
+				"line": "#ead3dc"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r8",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c7",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "How did we do?",
+									"size": 38,
+									"align": "center",
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "One question, one minute. Your answer decides what we work on next.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 26
+								}
+							},
+							{
+								"id": "b6",
+								"type": "button",
+								"attrs": {
+									"label": "Answer the question",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 999,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r12",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b9",
+								"type": "heading",
+								"attrs": {
+									"text": "What we changed after the last round",
+									"level": "h2",
+									"size": 19,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b10",
+								"type": "text",
+								"attrs": {
+									"html": "• A change you made because customers asked<br>• A second change, as short as the first<br>• Something you stopped doing",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r16",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c15",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b13",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b14",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you are a customer of <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"title": "Moss",
+	"order": 80,
+	"colors": {
+		"page": "#eef0e6",
+		"surface": "#ffffff",
+		"tint": "#e6ebd6",
+		"text": "#2a3319",
+		"accent": "#55702a",
+		"on_accent": "#ffffff",
+		"line": "#d3dabd"
+	}
+}

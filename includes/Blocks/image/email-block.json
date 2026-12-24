@@ -1,0 +1,14 @@
+{
+	"name": "image",
+	"title": "Image",
+	"attributes": {
+		"url": { "type": "url", "default": "" },
+		"alt": { "type": "string", "default": "" },
+		"width": { "type": "int", "min": 10, "max": 100, "default": 100 },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"link": { "type": "url", "default": "" },
+		"radius": { "type": "int", "min": 0, "max": 40, "default": 0 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

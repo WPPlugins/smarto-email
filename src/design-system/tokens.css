@@ -1,0 +1,91 @@
+.se-app {
+	--se-paper: #f5f3ee;
+	--se-surface: #ffffff;
+	--se-sunken: #eeebe4;
+	--se-line: #e2ded5;
+	--se-line-strong: #cfcabe;
+	--se-ink: #14161a;
+	--se-ink-2: #4a4e55;
+	--se-ink-3: #7b7f86;
+	--se-accent: #1e5b46;
+	--se-accent-tint: #e2eee8;
+	--se-good: #3a7a2a;
+	--se-good-tint: #e8f1e0;
+	--se-warn: #8a6100;
+	--se-warn-tint: #f7eed2;
+	--se-bad: #ad2b1f;
+	--se-bad-tint: #fae7e3;
+	--se-font: "Hanken Grotesk", -apple-system, "Segoe UI", Roboto, sans-serif;
+	--se-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+	--se-shadow: 0 8px 24px rgba(20, 22, 26, 0.1);
+	--se-radius: 6px;
+	--se-radius-lg: 10px;
+
+	color: var(--se-ink);
+	font-family: var(--se-font);
+	font-size: 14px;
+	line-height: 22px;
+	-webkit-font-smoothing: antialiased;
+}
+
+.se-app *,
+.se-app *::before,
+.se-app *::after {
+	box-sizing: border-box;
+}
+
+.se-app :where(h1, h2, h3, p, ul, ol, figure) {
+	margin: 0;
+	padding: 0;
+}
+
+.se-app :where(h1, h2, h3) {
+	color: inherit;
+}
+
+.se-app :where(p) {
+	font-size: inherit;
+	line-height: inherit;
+}
+
+.se-app :where(ul, ol) {
+	list-style: none;
+}
+
+.se-app :where(button, input, select, textarea) {
+	font-family: inherit;
+}
+
+.se-app :focus-visible {
+	outline: 2px solid var(--se-accent);
+	outline-offset: 2px;
+}
+
+.se-app a:focus {
+	box-shadow: none;
+}
+
+body.smarto-email-screen {
+	background: #f5f3ee;
+}
+
+body.smarto-email-screen #wpcontent {
+	padding-left: 0;
+}
+
+body.smarto-email-screen #wpfooter {
+	display: none;
+}
+
+body.smarto-email-builder {
+	overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.se-app *,
+	.se-app *::before,
+	.se-app *::after {
+		transition: none !important;
+		animation: none !important;
+	}
+}

@@ -1,0 +1,136 @@
+.se-app .se-settings {
+	max-width: 720px;
+}
+
+.se-app .se-settings-card {
+	margin-bottom: 16px;
+	padding: 24px;
+}
+
+.se-app .se-settings-card .se-title {
+	margin-bottom: 16px;
+}
+
+.se-app .se-settings-lead {
+	margin: -8px 0 16px;
+	color: var(--se-ink-2);
+}
+
+.se-app .se-settings-card > :last-child {
+	margin-bottom: 0;
+}
+
+.se-app .se-settings-version {
+	margin-top: 16px;
+}
+
+.se-app .se-untracked {
+	margin-top: 24px;
+	padding-top: 20px;
+	border-top: 1px solid var(--se-line);
+}
+
+.se-app .se-untracked-title {
+	margin: 0 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--se-ink);
+}
+
+.se-app .se-untracked-add {
+	display: flex;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.se-app .se-untracked-add .se-input {
+	flex: 1;
+	min-width: 0;
+}
+
+.se-app .se-untracked-search {
+	width: 100%;
+	margin-bottom: 8px;
+}
+
+.se-app .se-untracked-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.se-app .se-untracked-list li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--se-line);
+}
+
+.se-app .se-untracked-email {
+	flex: 1;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	font-family: var(--se-mono);
+	font-size: 13px;
+}
+
+.se-app .se-untracked-count {
+	margin-top: 8px;
+}
+
+.se-app .se-confirm {
+	margin: 0 0 20px;
+	padding: 16px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-sunken);
+}
+
+.se-app .se-confirm-title {
+	margin: 0 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--se-ink);
+}
+
+.se-app .se-confirm .se-small {
+	margin: 0 0 12px;
+}
+
+.se-app .se-confirm-warn {
+	margin: 0 0 12px;
+	padding: 10px 12px;
+	border-radius: var(--se-radius);
+	background: var(--se-warn-tint);
+	color: var(--se-ink);
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.se-app .se-confirm-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.se-app .se-confirm-links a {
+	margin-right: 12px;
+}
+
+.se-app .se-confirm .se-sync-result {
+	margin: 12px 0 0;
+}
+
+.se-app .se-settings-card > .se-small {
+	max-width: 560px;
+	margin: 8px 0 0;
+}
+
+.se-app .se-settings-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 16px;
+}

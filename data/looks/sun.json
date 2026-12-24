@@ -1,0 +1,13 @@
+{
+	"title": "Sun",
+	"order": 40,
+	"colors": {
+		"page": "#f6f3e4",
+		"surface": "#ffffff",
+		"tint": "#fff4bf",
+		"text": "#111111",
+		"accent": "#111111",
+		"on_accent": "#ffffff",
+		"line": "#e6dfb9"
+	}
+}

@@ -1,0 +1,254 @@
+{
+	"title": "Product launch",
+	"category": "Product",
+	"order": 60,
+	"description": "A dark, bold announcement with three reasons to care.",
+	"subject": "It is here: meet the new arrival",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "night",
+			"preheader": "New today. Here is what makes it different.",
+			"colors": {
+				"page": "#101216",
+				"surface": "#181b21",
+				"tint": "#20242c",
+				"text": "#eceef1",
+				"accent": "#e8c468",
+				"on_accent": "#181b21",
+				"line": "#2c313b"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r9",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 40,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c8",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "NEW TODAY",
+									"size": 12,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "heading",
+								"attrs": {
+									"text": "Meet the new arrival.",
+									"size": 48,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "One sentence that says what it is and who it is for. Keep the detail for the three points below.",
+									"size": 18,
+									"padding_bottom": 28
+								}
+							},
+							{
+								"id": "b7",
+								"type": "button",
+								"attrs": {
+									"label": "See it now",
+									"url": "{{site_url}}",
+									"radius": 999,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c12",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "heading",
+								"attrs": {
+									"text": "Faster",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b11",
+								"type": "text",
+								"attrs": {
+									"html": "Say what got quicker, with a number if you have one.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c15",
+						"width": 34,
+						"blocks": [
+							{
+								"id": "b13",
+								"type": "heading",
+								"attrs": {
+									"text": "Simpler",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b14",
+								"type": "text",
+								"attrs": {
+									"html": "Name the step people no longer have to take.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c18",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "heading",
+								"attrs": {
+									"text": "Built to last",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "Give one fact about quality or support.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r22",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 28,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c21",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b20",
+								"type": "text",
+								"attrs": {
+									"html": "Available from today. Existing customers get it at the launch price for the first week.",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r26",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c25",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b23",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b24",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

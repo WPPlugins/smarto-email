@@ -1,0 +1,9 @@
+{
+	"name": "wc-order-extras",
+	"title": "Payment and extra details",
+	"attributes": {
+		"part": { "type": "enum", "options": [ "before", "after" ], "default": "before" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 16 }
+	}
+}

@@ -1,0 +1,259 @@
+{
+	"title": "We miss you",
+	"category": "Customers",
+	"order": 74,
+	"description": "Brings a quiet customer back with what is new and a small offer.",
+	"subject": "It has been a while, {{first_name|friend}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "clay",
+			"preheader": "Here is what changed, and something to welcome you back.",
+			"colors": {
+				"page": "#f6efe9",
+				"surface": "#ffffff",
+				"tint": "#fbeee6",
+				"text": "#3b1f14",
+				"accent": "#c8502e",
+				"on_accent": "#ffffff",
+				"line": "#ead9cd"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r7",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 44,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c6",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "It has been a while.",
+									"size": 40,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "A lot has changed since your last visit, {{first_name|friend}}. Here is the short version, and a small thank you for coming back.",
+									"size": 17,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r14",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c10",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b8",
+								"type": "heading",
+								"attrs": {
+									"text": "New since you left",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b9",
+								"type": "text",
+								"attrs": {
+									"html": "Name one or two things that are better now.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c13",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b11",
+								"type": "heading",
+								"attrs": {
+									"text": "Still the same",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b12",
+								"type": "text",
+								"attrs": {
+									"html": "Remind people what they liked the first time.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c18",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b15",
+								"type": "text",
+								"attrs": {
+									"html": "Welcome back offer",
+									"size": 13,
+									"align": "center",
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b16",
+								"type": "heading",
+								"attrs": {
+									"text": "15% off with HELLOAGAIN",
+									"level": "h2",
+									"size": 26,
+									"align": "center",
+									"padding_bottom": 18
+								}
+							},
+							{
+								"id": "b17",
+								"type": "button",
+								"attrs": {
+									"label": "Take a look",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 999,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r22",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c21",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b20",
+								"type": "text",
+								"attrs": {
+									"html": "Not interested any more? No hard feelings. Reply and we will stop writing.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r26",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c25",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b23",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b24",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you are a customer of <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

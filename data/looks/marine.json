@@ -1,0 +1,13 @@
+{
+	"title": "Marine",
+	"order": 30,
+	"colors": {
+		"page": "#eef1f7",
+		"surface": "#ffffff",
+		"tint": "#e9eef8",
+		"text": "#14254f",
+		"accent": "#2743c4",
+		"on_accent": "#ffffff",
+		"line": "#d5dcec"
+	}
+}

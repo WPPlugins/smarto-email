@@ -1,0 +1,91 @@
+.se-app .se-tgrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+	gap: 24px;
+}
+
+.se-app .se-tcard {
+	display: block;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.se-app .se-titem {
+	position: relative;
+}
+
+.se-app .se-titem-menu {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-surface);
+}
+
+.se-app .se-tcard:disabled {
+	cursor: progress;
+}
+
+.se-app .se-thumb {
+	display: block;
+	height: 280px;
+	overflow: hidden;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius-lg);
+	background: var(--se-sunken);
+	transition: border-color 120ms;
+}
+
+.se-app .se-tcard:hover .se-thumb,
+.se-app .se-tcard:focus-visible .se-thumb {
+	border-color: var(--se-ink);
+}
+
+.se-app .se-thumb.is-blank {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-style: dashed;
+	border-color: var(--se-line-strong);
+	background: transparent;
+	color: var(--se-ink-3);
+}
+
+.se-app .se-thumb-frame {
+	display: block;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+}
+
+.se-app .se-thumb-frame iframe {
+	display: block;
+	border: 0;
+	transform-origin: 0 0;
+	pointer-events: none;
+}
+
+.se-app .se-tmeta {
+	display: block;
+	padding: 12px 2px 0;
+}
+
+.se-app .se-tmeta strong {
+	display: block;
+	font-size: 14px;
+	line-height: 22px;
+	font-weight: 600;
+}
+
+.se-app .se-tmeta span {
+	display: block;
+	color: var(--se-ink-2);
+	font-size: 13px;
+	line-height: 18px;
+}

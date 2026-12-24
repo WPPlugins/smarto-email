@@ -1,0 +1,13 @@
+{
+	"title": "Lagoon",
+	"order": 110,
+	"colors": {
+		"page": "#ebf3f2",
+		"surface": "#ffffff",
+		"tint": "#dff0ee",
+		"text": "#0f3b3a",
+		"accent": "#0f6e6a",
+		"on_accent": "#ffffff",
+		"line": "#c5dfdc"
+	}
+}

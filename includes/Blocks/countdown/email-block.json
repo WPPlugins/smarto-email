@@ -1,0 +1,17 @@
+{
+	"name": "countdown",
+	"title": "Countdown",
+	"attributes": {
+		"date": { "type": "date", "default": "" },
+		"live": { "type": "bool", "default": false },
+		"expired": { "type": "enum", "options": [ "hide", "text" ], "default": "hide" },
+		"expired_text": { "type": "string", "default": "This offer has ended." },
+		"size": { "type": "int", "min": 18, "max": 48, "default": 28 },
+		"bg": { "type": "color", "default": "" },
+		"color": { "type": "color", "default": "" },
+		"radius": { "type": "int", "min": 0, "max": 24, "default": 6 },
+		"align": { "type": "enum", "options": [ "left", "center", "right" ], "default": "center" },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

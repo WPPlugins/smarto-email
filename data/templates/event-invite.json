@@ -1,0 +1,277 @@
+{
+	"title": "Event invitation",
+	"category": "Event",
+	"order": 50,
+	"description": "The date, the place and one button to reserve a seat.",
+	"subject": "You are invited: an evening with {{site_name}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "marine",
+			"preheader": "Thursday 14 May, 18:30. Seats are limited.",
+			"colors": {
+				"page": "#eef1f7",
+				"surface": "#ffffff",
+				"tint": "#e9eef8",
+				"text": "#14254f",
+				"accent": "#2743c4",
+				"on_accent": "#ffffff",
+				"line": "#d5dcec"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r9",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 52,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c8",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "text",
+								"attrs": {
+									"html": "YOU ARE INVITED",
+									"size": 12,
+									"align": "center",
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "heading",
+								"attrs": {
+									"text": "An evening with {{site_name}}",
+									"size": 40,
+									"align": "center",
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b6",
+								"type": "text",
+								"attrs": {
+									"html": "Talks, good company and a first look at what we have been working on.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 28
+								}
+							},
+							{
+								"id": "b7",
+								"type": "button",
+								"attrs": {
+									"label": "Reserve your seat",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 999,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c12",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "heading",
+								"attrs": {
+									"text": "When",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b11",
+								"type": "text",
+								"attrs": {
+									"html": "Thursday 14 May<br>18:30 to 21:00",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c15",
+						"width": 34,
+						"blocks": [
+							{
+								"id": "b13",
+								"type": "heading",
+								"attrs": {
+									"text": "Where",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b14",
+								"type": "text",
+								"attrs": {
+									"html": "The Old Print Hall<br>12 Market Street",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c18",
+						"width": 33,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "heading",
+								"attrs": {
+									"text": "Entry",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "Free for members<br>Bring one guest",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r24",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 36,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c23",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b20",
+								"type": "heading",
+								"attrs": {
+									"text": "What to expect",
+									"level": "h2",
+									"size": 22,
+									"padding_bottom": 10
+								}
+							},
+							{
+								"id": "b21",
+								"type": "text",
+								"attrs": {
+									"html": "Doors open at 18:30 with drinks. The talks start at 19:00 and run for an hour, with time for questions after each one.",
+									"size": 16,
+									"padding_bottom": 12
+								}
+							},
+							{
+								"id": "b22",
+								"type": "text",
+								"attrs": {
+									"html": "Cannot make it? Reply to this email and we will send you the recording.",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r28",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c27",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b25",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b26",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you subscribed at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

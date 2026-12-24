@@ -1,0 +1,13 @@
+{
+	"title": "Pine",
+	"order": 10,
+	"colors": {
+		"page": "#f1efe8",
+		"surface": "#ffffff",
+		"tint": "#efe9dc",
+		"text": "#1d3a2f",
+		"accent": "#1d3a2f",
+		"on_accent": "#ffffff",
+		"line": "#ddd6c6"
+	}
+}

@@ -1,0 +1,95 @@
+.se-app .se-site-emails {
+	max-width: 1040px;
+}
+
+.se-app .se-site-count {
+	margin: 0 0 8px;
+}
+
+.se-app .se-site-group {
+	margin-top: 24px;
+}
+
+.se-app .se-site-group-title {
+	margin: 0 0 8px;
+	color: var(--se-ink-3);
+	font-family: var(--se-mono);
+	font-size: 11px;
+	line-height: 16px;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.se-app .se-site-row {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 16px 20px;
+	border-bottom: 1px solid var(--se-line);
+}
+
+.se-app .se-site-row:last-child {
+	border-bottom: 0;
+}
+
+.se-app .se-site-row .se-toggle {
+	flex: none;
+}
+
+.se-app .se-site-main {
+	flex: 1;
+	min-width: 0;
+}
+
+.se-app .se-site-main p {
+	margin: 0;
+}
+
+.se-app .se-site-name {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 15px;
+	line-height: 22px;
+}
+
+.se-app .se-site-notice {
+	margin-top: 4px;
+	color: var(--se-warn, var(--se-ink-2));
+}
+
+.se-app .se-site-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	margin-top: 4px;
+}
+
+.se-app .se-site-meta .se-mono {
+	overflow: hidden;
+	font-size: 12px;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.se-app .se-site-actions {
+	display: flex;
+	flex: none;
+	align-items: center;
+	gap: 8px;
+}
+
+@media (max-width: 960px) {
+	.se-app .se-site-row {
+		flex-wrap: wrap;
+	}
+
+	.se-app .se-site-main {
+		flex-basis: calc(100% - 80px);
+	}
+
+	.se-app .se-site-actions {
+		margin-left: 56px;
+	}
+}

@@ -1,0 +1,197 @@
+{
+	"title": "Back in stock",
+	"category": "Product",
+	"order": 64,
+	"description": "Tells people a wanted item is available again, briefly.",
+	"subject": "Back in stock, and it will not last",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "serif",
+			"look": "moss",
+			"preheader": "It sold out in four days last time.",
+			"colors": {
+				"page": "#eef0e6",
+				"surface": "#ffffff",
+				"tint": "#e6ebd6",
+				"text": "#2a3319",
+				"accent": "#55702a",
+				"on_accent": "#ffffff",
+				"line": "#d3dabd"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r8",
+				"tone": "accent",
+				"bg": "",
+				"color": "",
+				"padding_y": 52,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c7",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "It is back.",
+									"size": 46,
+									"align": "center",
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "The item you were waiting for is on the shelf again. Last time it sold out in four days.",
+									"size": 17,
+									"align": "center",
+									"padding_bottom": 26
+								}
+							},
+							{
+								"id": "b6",
+								"type": "button",
+								"attrs": {
+									"label": "Get yours",
+									"url": "{{site_url}}",
+									"align": "center",
+									"radius": 4,
+									"padding_top": 0,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r15",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c11",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b9",
+								"type": "heading",
+								"attrs": {
+									"text": "Same as before",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b10",
+								"type": "text",
+								"attrs": {
+									"html": "Same materials, same price, same guarantee.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c14",
+						"width": 50,
+						"blocks": [
+							{
+								"id": "b12",
+								"type": "heading",
+								"attrs": {
+									"text": "Delivery",
+									"level": "h3",
+									"size": 16,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b13",
+								"type": "text",
+								"attrs": {
+									"html": "Orders placed before 14:00 leave the same day.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c18",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "You get this email because you asked us to tell you when it was back at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

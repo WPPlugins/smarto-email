@@ -1,0 +1,147 @@
+.se-app .se-brand {
+	max-width: 1040px;
+}
+
+.se-app .se-brand-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 360px;
+	gap: 24px;
+	align-items: start;
+}
+
+.se-app .se-brand-form {
+	display: grid;
+	gap: 16px;
+}
+
+.se-app .se-brand-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.se-app .se-brand-card {
+	padding: 24px;
+}
+
+.se-app .se-brand-card .se-title {
+	margin-bottom: 16px;
+}
+
+.se-app .se-brand-card .se-field:last-child {
+	margin-bottom: 0;
+}
+
+.se-app .se-brand-colors {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0 16px;
+}
+
+.se-app .se-brand-logo {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.se-app .se-brand-logo img {
+	max-width: 120px;
+	max-height: 48px;
+	margin-right: 8px;
+	padding: 6px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius);
+	background: var(--se-surface);
+}
+
+.se-app .se-brand-aside {
+	position: sticky;
+	top: 56px;
+}
+
+.se-app .se-brand-aside-label {
+	margin: 0 0 8px;
+	color: var(--se-ink-3);
+	font-family: var(--se-mono);
+	font-size: 11px;
+	line-height: 16px;
+	font-weight: 500;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.se-app .se-brand-aside .se-small {
+	margin: 12px 0 0;
+}
+
+.se-app .se-brand-sample {
+	padding: 20px;
+	border: 1px solid var(--se-line);
+	border-radius: var(--se-radius-lg);
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.se-app .se-brand-sample-body {
+	padding: 24px;
+}
+
+.se-app .se-brand-sample-body img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.se-app .se-brand-sample-name {
+	font-size: 15px;
+}
+
+.se-app .se-brand-sample-body hr {
+	margin: 16px 0 20px;
+	border: 0;
+	border-top: 1px solid;
+}
+
+.se-app .se-brand-sample-body h3 {
+	margin: 0 0 8px;
+	font-family: inherit;
+	font-size: 20px;
+	line-height: 26px;
+	font-weight: 700;
+}
+
+.se-app .se-brand-sample-body p {
+	margin: 0 0 16px;
+	color: inherit;
+	font-size: inherit;
+}
+
+.se-app .se-brand-sample-button {
+	display: inline-block;
+	padding: 9px 16px;
+	border-radius: 6px;
+	font-weight: 600;
+}
+
+.se-app .se-brand-sample-foot {
+	display: grid;
+	gap: 2px;
+	padding: 16px 24px;
+	font-size: 11px;
+	line-height: 16px;
+}
+
+.se-app .se-brand-sample-address {
+	white-space: pre-line;
+}
+
+@media (max-width: 960px) {
+	.se-app .se-brand-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.se-app .se-brand-aside {
+		position: static;
+	}
+}

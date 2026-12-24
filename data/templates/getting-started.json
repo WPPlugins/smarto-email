@@ -1,0 +1,315 @@
+{
+	"title": "Getting started guide",
+	"category": "Welcome",
+	"order": 15,
+	"description": "Three numbered steps that take a new member from sign-up to first result.",
+	"subject": "Three steps to get going with {{site_name}}",
+	"document": {
+		"schema_version": 1,
+		"settings": {
+			"width": 600,
+			"font": "sans",
+			"look": "lagoon",
+			"preheader": "It takes about five minutes. Start with step one.",
+			"colors": {
+				"page": "#ebf3f2",
+				"surface": "#ffffff",
+				"tint": "#dff0ee",
+				"text": "#0f3b3a",
+				"accent": "#0f6e6a",
+				"on_accent": "#ffffff",
+				"line": "#c5dfdc"
+			}
+		},
+		"rows": [
+			{
+				"id": "r3",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 20,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c2",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b1",
+								"type": "text",
+								"attrs": {
+									"html": "<strong>{{site_name}}</strong>",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r7",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c6",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b4",
+								"type": "heading",
+								"attrs": {
+									"text": "Three steps, about five minutes.",
+									"size": 34,
+									"padding_bottom": 14
+								}
+							},
+							{
+								"id": "b5",
+								"type": "text",
+								"attrs": {
+									"html": "Hi {{first_name|there}}, here is the shortest way to get something useful out of your new account.",
+									"size": 16,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r13",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c9",
+						"width": 15,
+						"blocks": [
+							{
+								"id": "b8",
+								"type": "heading",
+								"attrs": {
+									"text": "1",
+									"level": "h2",
+									"size": 40,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c12",
+						"width": 85,
+						"blocks": [
+							{
+								"id": "b10",
+								"type": "heading",
+								"attrs": {
+									"text": "Set up your profile",
+									"level": "h3",
+									"size": 18,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b11",
+								"type": "text",
+								"attrs": {
+									"html": "Add your name and choose what you want to hear about. <a href=\"{{site_url}}\">Open your profile</a>",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r19",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c15",
+						"width": 15,
+						"blocks": [
+							{
+								"id": "b14",
+								"type": "heading",
+								"attrs": {
+									"text": "2",
+									"level": "h2",
+									"size": 40,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c18",
+						"width": 85,
+						"blocks": [
+							{
+								"id": "b16",
+								"type": "heading",
+								"attrs": {
+									"text": "Try the main thing once",
+									"level": "h3",
+									"size": 18,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b17",
+								"type": "text",
+								"attrs": {
+									"html": "Describe the one action that shows what your product is for, in a single sentence.",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r25",
+				"tone": "tint",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": false,
+				"columns": [
+					{
+						"id": "c21",
+						"width": 15,
+						"blocks": [
+							{
+								"id": "b20",
+								"type": "heading",
+								"attrs": {
+									"text": "3",
+									"level": "h2",
+									"size": 40,
+									"padding_bottom": 0
+								}
+							}
+						]
+					},
+					{
+						"id": "c24",
+						"width": 85,
+						"blocks": [
+							{
+								"id": "b22",
+								"type": "heading",
+								"attrs": {
+									"text": "Save it for next time",
+									"level": "h3",
+									"size": 18,
+									"padding_bottom": 6
+								}
+							},
+							{
+								"id": "b23",
+								"type": "text",
+								"attrs": {
+									"html": "Tell readers how to come back to their work, and what they can do after that.",
+									"size": 15,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r29",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 32,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c28",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b26",
+								"type": "button",
+								"attrs": {
+									"label": "Start with step one",
+									"url": "{{site_url}}",
+									"radius": 6,
+									"padding_top": 0,
+									"padding_bottom": 16
+								}
+							},
+							{
+								"id": "b27",
+								"type": "text",
+								"attrs": {
+									"html": "Stuck on a step? Reply to this email and we will help.",
+									"size": 14,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			},
+			{
+				"id": "r33",
+				"tone": "surface",
+				"bg": "",
+				"color": "",
+				"padding_y": 24,
+				"padding_x": 40,
+				"stack": true,
+				"columns": [
+					{
+						"id": "c32",
+						"width": 100,
+						"blocks": [
+							{
+								"id": "b30",
+								"type": "divider",
+								"attrs": {
+									"padding_top": 0,
+									"padding_bottom": 20
+								}
+							},
+							{
+								"id": "b31",
+								"type": "text",
+								"attrs": {
+									"html": "You are receiving this because you created an account at <a href=\"{{site_url}}\">{{site_name}}</a>.<br>© {{current_year}} {{site_name}}",
+									"size": 12,
+									"padding_bottom": 0
+								}
+							}
+						]
+					}
+				]
+			}
+		]
+	}
+}

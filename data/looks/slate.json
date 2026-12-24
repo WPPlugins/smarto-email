@@ -1,0 +1,13 @@
+{
+	"title": "Slate",
+	"order": 90,
+	"colors": {
+		"page": "#eef1f3",
+		"surface": "#ffffff",
+		"tint": "#e6ebee",
+		"text": "#1f2d36",
+		"accent": "#35586b",
+		"on_accent": "#ffffff",
+		"line": "#d2dade"
+	}
+}

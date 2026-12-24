@@ -1,0 +1,11 @@
+{
+	"name": "wc-order-items",
+	"title": "Order items",
+	"attributes": {
+		"show_images": { "type": "bool", "default": true },
+		"show_sku": { "type": "bool", "default": false },
+		"size": { "type": "int", "min": 12, "max": 20, "default": 15 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 0 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}

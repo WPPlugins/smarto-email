@@ -1,0 +1,13 @@
+{
+	"title": "Ink",
+	"order": 60,
+	"colors": {
+		"page": "#ebebe7",
+		"surface": "#ffffff",
+		"tint": "#f1f1ee",
+		"text": "#1a1c20",
+		"accent": "#1a1c20",
+		"on_accent": "#ffffff",
+		"line": "#dcdcd6"
+	}
+}

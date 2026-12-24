@@ -1,0 +1,29 @@
+{
+	"name": "table",
+	"title": "Table",
+	"attributes": {
+		"rows": {
+			"type": "items",
+			"max": 30,
+			"fields": {
+				"c1": { "type": "string", "default": "" },
+				"c2": { "type": "string", "default": "" },
+				"c3": { "type": "string", "default": "" },
+				"c4": { "type": "string", "default": "" }
+			},
+			"default": [
+				{ "c1": "Plan", "c2": "Price", "c3": "", "c4": "" },
+				{ "c1": "Starter", "c2": "$9", "c3": "", "c4": "" },
+				{ "c1": "Team", "c2": "$29", "c3": "", "c4": "" }
+			]
+		},
+		"columns": { "type": "int", "min": 2, "max": 4, "default": 2 },
+		"header": { "type": "bool", "default": true },
+		"striped": { "type": "bool", "default": false },
+		"border": { "type": "enum", "options": [ "none", "rows", "all" ], "default": "rows" },
+		"last_right": { "type": "bool", "default": true },
+		"size": { "type": "int", "min": 12, "max": 18, "default": 14 },
+		"padding_top": { "type": "int", "min": 0, "max": 80, "default": 8 },
+		"padding_bottom": { "type": "int", "min": 0, "max": 80, "default": 8 }
+	}
+}
